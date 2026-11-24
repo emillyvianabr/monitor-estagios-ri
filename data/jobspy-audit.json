@@ -1,15 +1,15 @@
 {
-  "checkedAt": "2026-11-16T22:17:28.899456+00:00",
+  "checkedAt": "2026-11-24T00:02:04.897713+00:00",
   "queries": [
     {
       "source": "gupy",
       "term": "estágio",
       "scope": "public",
-      "received": 232,
+      "received": 226,
       "rejected": {
         "sem evidência de RI, cursos abertos ou área afim": 170,
-        "banco de talentos": 22,
-        "data fora da janela": 11,
+        "banco de talentos": 21,
+        "data fora da janela": 10,
         "não confirmado como estágio": 1
       },
       "warnings": []
@@ -18,9 +18,9 @@
       "source": "99jobs",
       "term": "estágio",
       "scope": "public",
-      "received": 3,
+      "received": 5,
       "rejected": {
-        "sem evidência de RI, cursos abertos ou área afim": 2
+        "sem evidência de RI, cursos abertos ou área afim": 3
       },
       "warnings": []
     },
@@ -28,10 +28,10 @@
       "source": "ciee",
       "term": "estágio",
       "scope": "public",
-      "received": 2118,
+      "received": 1903,
       "rejected": {
-        "sem evidência de RI, cursos abertos ou área afim": 1063,
-        "localização ou modalidade fora do recorte/insuficiente": 938
+        "sem evidência de RI, cursos abertos ou área afim": 929,
+        "localização ou modalidade fora do recorte/insuficiente": 870
       },
       "warnings": []
     },
@@ -54,7 +54,8 @@
       "scope": "remote",
       "received": 10,
       "rejected": {
-        "localização ou modalidade fora do recorte/insuficiente": 7,
+        "não confirmado como estágio": 1,
+        "localização ou modalidade fora do recorte/insuficiente": 6,
         "sem evidência de RI, cursos abertos ou área afim": 1,
         "banco de talentos": 2
       },
@@ -66,9 +67,8 @@
       "scope": "rio",
       "received": 10,
       "rejected": {
-        "localização ou modalidade fora do recorte/insuficiente": 4,
         "não confirmado como estágio": 2,
-        "sem evidência de RI, cursos abertos ou área afim": 1,
+        "localização ou modalidade fora do recorte/insuficiente": 3,
         "data fora da janela": 1
       },
       "warnings": []
@@ -90,7 +90,7 @@
       "received": 10,
       "rejected": {
         "localização ou modalidade fora do recorte/insuficiente": 3,
-        "sem evidência de RI, cursos abertos ou área afim": 3,
+        "sem evidência de RI, cursos abertos ou área afim": 4,
         "data fora da janela": 1
       },
       "warnings": []
@@ -111,9 +111,9 @@
       "scope": "rio",
       "received": 10,
       "rejected": {
-        "localização ou modalidade fora do recorte/insuficiente": 3,
+        "localização ou modalidade fora do recorte/insuficiente": 2,
         "sem evidência de RI, cursos abertos ou área afim": 3,
-        "data fora da janela": 3
+        "data fora da janela": 4
       },
       "warnings": []
     },
@@ -138,7 +138,7 @@
       "received": 10,
       "rejected": {
         "sem evidência de RI, cursos abertos ou área afim": 8,
-        "data fora da janela": 2
+        "localização ou modalidade fora do recorte/insuficiente": 1
       },
       "warnings": []
     },
@@ -148,8 +148,8 @@
       "scope": "remote",
       "received": 10,
       "rejected": {
-        "sem evidência de RI, cursos abertos ou área afim": 8,
-        "localização ou modalidade fora do recorte/insuficiente": 2
+        "sem evidência de RI, cursos abertos ou área afim": 9,
+        "localização ou modalidade fora do recorte/insuficiente": 1
       },
       "warnings": []
     },
@@ -170,8 +170,8 @@
       "scope": "remote",
       "received": 10,
       "rejected": {
-        "sem evidência de RI, cursos abertos ou área afim": 9,
-        "localização ou modalidade fora do recorte/insuficiente": 1
+        "localização ou modalidade fora do recorte/insuficiente": 3,
+        "sem evidência de RI, cursos abertos ou área afim": 7
       },
       "warnings": []
     },
@@ -181,8 +181,8 @@
       "scope": "rio",
       "received": 10,
       "rejected": {
-        "localização ou modalidade fora do recorte/insuficiente": 6,
-        "data fora da janela": 3
+        "localização ou modalidade fora do recorte/insuficiente": 7,
+        "data fora da janela": 2
       },
       "warnings": []
     },
@@ -202,7 +202,7 @@
       "scope": "rio",
       "received": 10,
       "rejected": {
-        "sem evidência de RI, cursos abertos ou área afim": 3,
+        "sem evidência de RI, cursos abertos ou área afim": 4,
         "localização ou modalidade fora do recorte/insuficiente": 5,
         "data fora da janela": 1
       },
@@ -225,8 +225,8 @@
       "scope": "rio",
       "received": 10,
       "rejected": {
-        "não confirmado como estágio": 2,
-        "sem evidência de RI, cursos abertos ou área afim": 8
+        "sem evidência de RI, cursos abertos ou área afim": 9,
+        "não confirmado como estágio": 1
       },
       "warnings": []
     },
@@ -247,8 +247,8 @@
       "scope": "rio",
       "received": 10,
       "rejected": {
-        "localização ou modalidade fora do recorte/insuficiente": 2,
-        "sem evidência de RI, cursos abertos ou área afim": 2
+        "sem evidência de RI, cursos abertos ou área afim": 4,
+        "localização ou modalidade fora do recorte/insuficiente": 2
       },
       "warnings": []
     },
@@ -258,86 +258,53 @@
       "scope": "remote",
       "received": 10,
       "rejected": {
-        "localização ou modalidade fora do recorte/insuficiente": 9,
-        "sem evidência de RI, cursos abertos ou área afim": 1
-      },
-      "warnings": []
-    },
-    {
-      "source": "linkedin",
-      "term": "marketing",
-      "scope": "rio",
-      "received": 10,
-      "rejected": {
-        "localização ou modalidade fora do recorte/insuficiente": 7,
-        "data fora da janela": 1
-      },
-      "warnings": []
-    },
-    {
-      "source": "linkedin",
-      "term": "marketing",
-      "scope": "remote",
-      "received": 10,
-      "rejected": {
-        "localização ou modalidade fora do recorte/insuficiente": 9,
-        "sem evidência de RI, cursos abertos ou área afim": 1
-      },
-      "warnings": []
-    },
-    {
-      "source": "linkedin",
-      "term": "logística",
-      "scope": "rio",
-      "received": 10,
-      "rejected": {
-        "localização ou modalidade fora do recorte/insuficiente": 8
-      },
-      "warnings": []
-    },
-    {
-      "source": "linkedin",
-      "term": "logística",
-      "scope": "remote",
-      "received": 10,
-      "rejected": {
-        "localização ou modalidade fora do recorte/insuficiente": 9
-      },
-      "warnings": []
-    },
-    {
-      "source": "linkedin",
-      "term": "inteligência de mercado",
-      "scope": "rio",
-      "received": 10,
-      "rejected": {
-        "localização ou modalidade fora do recorte/insuficiente": 1,
-        "sem evidência de RI, cursos abertos ou área afim": 4,
-        "banco de talentos": 2,
-        "data fora da janela": 1
-      },
-      "warnings": []
-    },
-    {
-      "source": "linkedin",
-      "term": "inteligência de mercado",
-      "scope": "remote",
-      "received": 10,
-      "rejected": {
         "localização ou modalidade fora do recorte/insuficiente": 8,
-        "sem evidência de RI, cursos abertos ou área afim": 2
+        "sem evidência de RI, cursos abertos ou área afim": 1,
+        "banco de talentos": 1
       },
       "warnings": []
+    },
+    {
+      "source": "linkedin",
+      "term": "marketing",
+      "scope": "rio",
+      "received": 10,
+      "rejected": {
+        "localização ou modalidade fora do recorte/insuficiente": 7
+      },
+      "warnings": []
+    },
+    {
+      "source": "linkedin",
+      "term": "marketing",
+      "scope": "remote",
+      "received": 10,
+      "rejected": {
+        "localização ou modalidade fora do recorte/insuficiente": 9,
+        "sem evidência de RI, cursos abertos ou área afim": 1
+      },
+      "warnings": []
+    },
+    {
+      "source": "linkedin",
+      "term": "logística",
+      "scope": "rio",
+      "received": 0,
+      "rejected": {},
+      "warnings": [
+        "LinkedIn: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=est%C3%A1gio+log%C3%ADstica&location=Rio+de+Janeiro%2C+Brazil&distance=5&pageNum=0&start=0 (Caused by ResponseError('too many 429 error responses'))"
+      ]
     },
     {
       "source": "indeed",
       "term": "relações internacionais",
       "scope": "rio",
-      "received": 19,
+      "received": 23,
       "rejected": {
-        "localização ou modalidade fora do recorte/insuficiente": 2,
-        "sem evidência de RI, cursos abertos ou área afim": 2,
-        "data fora da janela": 8,
+        "sem evidência de RI, cursos abertos ou área afim": 5,
+        "link inválido": 2,
+        "localização ou modalidade fora do recorte/insuficiente": 3,
+        "data fora da janela": 7,
         "não confirmado como estágio": 1
       },
       "warnings": []
@@ -346,9 +313,9 @@
       "source": "indeed",
       "term": "relações internacionais",
       "scope": "remote",
-      "received": 8,
+      "received": 5,
       "rejected": {
-        "sem evidência de RI, cursos abertos ou área afim": 6,
+        "sem evidência de RI, cursos abertos ou área afim": 3,
         "data fora da janela": 2
       },
       "warnings": []
@@ -357,7 +324,7 @@
       "source": "indeed",
       "term": "comércio exterior",
       "scope": "rio",
-      "received": 6,
+      "received": 9,
       "rejected": {
         "localização ou modalidade fora do recorte/insuficiente": 1,
         "data fora da janela": 2
@@ -376,8 +343,10 @@
       "source": "indeed",
       "term": "cooperação internacional",
       "scope": "rio",
-      "received": 1,
-      "rejected": {},
+      "received": 2,
+      "rejected": {
+        "sem evidência de RI, cursos abertos ou área afim": 1
+      },
       "warnings": []
     },
     {
@@ -394,10 +363,8 @@
       "source": "indeed",
       "term": "relações governamentais",
       "scope": "rio",
-      "received": 1,
-      "rejected": {
-        "não confirmado como estágio": 1
-      },
+      "received": 0,
+      "rejected": {},
       "warnings": []
     },
     {
@@ -414,9 +381,9 @@
       "scope": "rio",
       "received": 25,
       "rejected": {
-        "sem evidência de RI, cursos abertos ou área afim": 17,
-        "localização ou modalidade fora do recorte/insuficiente": 3,
-        "não confirmado como estágio": 1
+        "sem evidência de RI, cursos abertos ou área afim": 14,
+        "localização ou modalidade fora do recorte/insuficiente": 2,
+        "data fora da janela": 2
       },
       "warnings": []
     },
@@ -426,9 +393,8 @@
       "scope": "remote",
       "received": 25,
       "rejected": {
+        "sem evidência de RI, cursos abertos ou área afim": 16,
         "localização ou modalidade fora do recorte/insuficiente": 1,
-        "sem evidência de RI, cursos abertos ou área afim": 14,
-        "não confirmado como estágio": 4,
         "data fora da janela": 1
       },
       "warnings": []
@@ -439,8 +405,8 @@
       "scope": "rio",
       "received": 25,
       "rejected": {
-        "sem evidência de RI, cursos abertos ou área afim": 15,
-        "data fora da janela": 2
+        "sem evidência de RI, cursos abertos ou área afim": 12,
+        "data fora da janela": 4
       },
       "warnings": []
     },
@@ -451,70 +417,71 @@
       "received": 25,
       "rejected": {
         "sem evidência de RI, cursos abertos ou área afim": 19,
-        "data fora da janela": 1
-      },
-      "warnings": []
-    },
-    {
-      "source": "indeed",
-      "term": "administração",
-      "scope": "rio",
-      "received": 25,
-      "rejected": {
-        "localização ou modalidade fora do recorte/insuficiente": 3,
-        "sem evidência de RI, cursos abertos ou área afim": 2,
-        "link inválido": 1,
-        "data fora da janela": 8
-      },
-      "warnings": []
-    },
-    {
-      "source": "indeed",
-      "term": "administração",
-      "scope": "remote",
-      "received": 25,
-      "rejected": {
-        "sem evidência de RI, cursos abertos ou área afim": 13,
-        "localização ou modalidade fora do recorte/insuficiente": 5,
-        "link inválido": 1
-      },
-      "warnings": []
-    },
-    {
-      "source": "indeed",
-      "term": "comercial",
-      "scope": "rio",
-      "received": 25,
-      "rejected": {
-        "link inválido": 3,
-        "localização ou modalidade fora do recorte/insuficiente": 2,
-        "sem evidência de RI, cursos abertos ou área afim": 5,
-        "data fora da janela": 10
-      },
-      "warnings": []
-    },
-    {
-      "source": "indeed",
-      "term": "comercial",
-      "scope": "remote",
-      "received": 25,
-      "rejected": {
-        "sem evidência de RI, cursos abertos ou área afim": 10,
-        "localização ou modalidade fora do recorte/insuficiente": 6,
-        "link inválido": 3,
-        "data fora da janela": 1
-      },
-      "warnings": []
-    },
-    {
-      "source": "indeed",
-      "term": "sustentabilidade",
-      "scope": "rio",
-      "received": 25,
-      "rejected": {
-        "sem evidência de RI, cursos abertos ou área afim": 21,
         "localização ou modalidade fora do recorte/insuficiente": 1,
-        "não confirmado como estágio": 1,
+        "data fora da janela": 2
+      },
+      "warnings": []
+    },
+    {
+      "source": "indeed",
+      "term": "administração",
+      "scope": "rio",
+      "received": 25,
+      "rejected": {
+        "localização ou modalidade fora do recorte/insuficiente": 7,
+        "sem evidência de RI, cursos abertos ou área afim": 2,
+        "data fora da janela": 7
+      },
+      "warnings": []
+    },
+    {
+      "source": "indeed",
+      "term": "administração",
+      "scope": "remote",
+      "received": 25,
+      "rejected": {
+        "sem evidência de RI, cursos abertos ou área afim": 7,
+        "link inválido": 3,
+        "localização ou modalidade fora do recorte/insuficiente": 4,
+        "data fora da janela": 1
+      },
+      "warnings": []
+    },
+    {
+      "source": "indeed",
+      "term": "comercial",
+      "scope": "rio",
+      "received": 25,
+      "rejected": {
+        "localização ou modalidade fora do recorte/insuficiente": 4,
+        "link inválido": 2,
+        "sem evidência de RI, cursos abertos ou área afim": 7,
+        "data fora da janela": 6
+      },
+      "warnings": []
+    },
+    {
+      "source": "indeed",
+      "term": "comercial",
+      "scope": "remote",
+      "received": 25,
+      "rejected": {
+        "link inválido": 3,
+        "sem evidência de RI, cursos abertos ou área afim": 12,
+        "localização ou modalidade fora do recorte/insuficiente": 5,
+        "data fora da janela": 1
+      },
+      "warnings": []
+    },
+    {
+      "source": "indeed",
+      "term": "sustentabilidade",
+      "scope": "rio",
+      "received": 25,
+      "rejected": {
+        "sem evidência de RI, cursos abertos ou área afim": 19,
+        "não confirmado como estágio": 2,
+        "localização ou modalidade fora do recorte/insuficiente": 2,
         "data fora da janela": 1
       },
       "warnings": []
@@ -525,8 +492,8 @@
       "scope": "remote",
       "received": 25,
       "rejected": {
-        "sem evidência de RI, cursos abertos ou área afim": 12,
-        "não confirmado como estágio": 8,
+        "sem evidência de RI, cursos abertos ou área afim": 8,
+        "não confirmado como estágio": 12,
         "localização ou modalidade fora do recorte/insuficiente": 1,
         "data fora da janela": 1
       },
@@ -538,8 +505,9 @@
       "scope": "rio",
       "received": 25,
       "rejected": {
-        "localização ou modalidade fora do recorte/insuficiente": 2,
-        "sem evidência de RI, cursos abertos ou área afim": 9,
+        "sem evidência de RI, cursos abertos ou área afim": 6,
+        "localização ou modalidade fora do recorte/insuficiente": 4,
+        "link inválido": 1,
         "data fora da janela": 7
       },
       "warnings": []
@@ -548,9 +516,9 @@
       "source": "indeed",
       "term": "internacional",
       "scope": "remote",
-      "received": 21,
+      "received": 22,
       "rejected": {
-        "sem evidência de RI, cursos abertos ou área afim": 14,
+        "sem evidência de RI, cursos abertos ou área afim": 15,
         "não confirmado como estágio": 3,
         "data fora da janela": 2
       },
@@ -562,10 +530,10 @@
       "scope": "rio",
       "received": 25,
       "rejected": {
-        "sem evidência de RI, cursos abertos ou área afim": 4,
-        "link inválido": 1,
-        "localização ou modalidade fora do recorte/insuficiente": 2,
-        "data fora da janela": 8
+        "sem evidência de RI, cursos abertos ou área afim": 3,
+        "link inválido": 2,
+        "localização ou modalidade fora do recorte/insuficiente": 4,
+        "data fora da janela": 6
       },
       "warnings": []
     },
@@ -575,11 +543,11 @@
       "scope": "remote",
       "received": 25,
       "rejected": {
-        "localização ou modalidade fora do recorte/insuficiente": 4,
-        "link inválido": 2,
-        "sem evidência de RI, cursos abertos ou área afim": 9,
+        "sem evidência de RI, cursos abertos ou área afim": 8,
+        "link inválido": 1,
+        "localização ou modalidade fora do recorte/insuficiente": 5,
         "não confirmado como estágio": 1,
-        "data fora da janela": 3
+        "data fora da janela": 4
       },
       "warnings": []
     },
@@ -589,10 +557,9 @@
       "scope": "rio",
       "received": 25,
       "rejected": {
-        "sem evidência de RI, cursos abertos ou área afim": 6,
-        "localização ou modalidade fora do recorte/insuficiente": 7,
-        "link inválido": 1,
-        "data fora da janela": 5
+        "localização ou modalidade fora do recorte/insuficiente": 10,
+        "sem evidência de RI, cursos abertos ou área afim": 1,
+        "data fora da janela": 3
       },
       "warnings": []
     },
@@ -600,10 +567,10 @@
       "source": "indeed",
       "term": "logística",
       "scope": "remote",
-      "received": 12,
+      "received": 14,
       "rejected": {
+        "sem evidência de RI, cursos abertos ou área afim": 4,
         "localização ou modalidade fora do recorte/insuficiente": 2,
-        "sem evidência de RI, cursos abertos ou área afim": 3,
         "data fora da janela": 2
       },
       "warnings": []
@@ -615,6 +582,7 @@
       "received": 10,
       "rejected": {
         "sem evidência de RI, cursos abertos ou área afim": 4,
+        "localização ou modalidade fora do recorte/insuficiente": 1,
         "não confirmado como estágio": 1,
         "data fora da janela": 2
       },
@@ -624,11 +592,13 @@
       "source": "indeed",
       "term": "inteligência de mercado",
       "scope": "remote",
-      "received": 23,
+      "received": 25,
       "rejected": {
-        "sem evidência de RI, cursos abertos ou área afim": 10,
+        "link inválido": 1,
+        "localização ou modalidade fora do recorte/insuficiente": 1,
         "não confirmado como estágio": 3,
-        "data fora da janela": 2
+        "sem evidência de RI, cursos abertos ou área afim": 9,
+        "data fora da janela": 4
       },
       "warnings": []
     }
