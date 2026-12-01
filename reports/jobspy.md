@@ -1,18 +1,474 @@
 # Radar RI · JobSpy
 
-Coleta: 2026-11-24T00:02:04.897713+00:00
+Coleta: 2026-12-01T02:34:02.251666+00:00
 
 Busca limitada às consultas configuradas; não representa todas as vagas disponíveis.
 
 ## Fontes
 
-- gupy: 1 busca\(s\), 226 resultado\(s\), 24 candidato\(s\) ao painel.
-- 99jobs: 1 busca\(s\), 5 resultado\(s\), 2 candidato\(s\) ao painel.
-- ciee: 1 busca\(s\), 1903 resultado\(s\), 104 candidato\(s\) ao painel.
-- linkedin: FALHA — LinkedIn: HTTPSConnectionPool\(host='www.linkedin.com', port=443\): Max retries exceeded with url: /jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=est%C3%A1gio+log%C3%ADstica&location=Rio+de+Janeiro%2C+Brazil&distance=5&pageNum=0&start=0 \(Caused by ResponseError\('too many 429 error responses'\)\)
-- indeed: 26 busca\(s\), 462 resultado\(s\), 123 candidato\(s\) ao painel.
+- gupy: 1 busca\(s\), 226 resultado\(s\), 27 candidato\(s\) ao painel.
+- 99jobs: 1 busca\(s\), 4 resultado\(s\), 2 candidato\(s\) ao painel.
+- ciee: 1 busca\(s\), 1820 resultado\(s\), 102 candidato\(s\) ao painel.
+- linkedin: FALHA — Command '\['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/monitor-estagios-ri/monitor-estagios-ri/collector/worker.py', '\{"source": "linkedin", "term": "com\\\\u00e9rcio exterior", "scope": "rio", "smoke": false, "limit": 10\}'\]' timed out after 120 seconds
+- indeed: 26 busca\(s\), 455 resultado\(s\), 125 candidato\(s\) ao painel.
 
-## Vagas encontradas (207)
+## Vagas encontradas (200)
+
+### [#1 Programa de Estágio Foresea 2027.1 \(Escritório Rio de Janeiro\)](https://foresea.gupy.io/job/eyJqb2JJZCI6MTI5NTU0ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+
+Foresea · Rio de Janeiro, Rio de Janeiro, Brasil · Presencial
+
+RI mencionada no anúncio — conferir requisitos. Fontes: gupy.
+
+… dos cursos de: Administração, Ciências Contábeis, Direito, Comunicação Social, Relações Internacionais Engenharia \(Mecânica, Elétrica, Ambiental e Controle e Automação\), Tecnologia da Informação e áreas correlatas.Consideraremos candidatos de outros cursos para Banco de Talentos;Cursando a partir do 4º período ou previsão de formatura em 02 anos;Residir na cidade do Rio de Janeiro, de acordo com a localidade da vaga;Muita disposição, coragem e v
+
+### [Estágio em Marketing](https://nomus.gupy.io/job/eyJqb2JJZCI6MTI5NjEwMTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+
+Nomus · Brasil · Remoto
+
+Área afim — confirmar se aceita RI. Fontes: gupy.
+
+A equipe de Marketing da Nomus é responsável pelas ações para atrair novos clientes, fortalecer o relacionamento com quem já usa nossas soluções e apoiar a comunicação interna com a equipe.No estágio, você vai começar com foco em design, trabalhando de perto com a designer da Nomus. Vai aprender a aplicar nossa identidade visual e apoiar a criação de peças para redes sociais, e-m
+
+### [Estágio em Pré-Vendas / Comercial \(100% Remoto\)](https://estante-magica.gupy.io/job/eyJqb2JJZCI6MTI5NTQzMTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+
+Estante Mágica · Brasil · Remoto
+
+Área afim — confirmar se aceita RI. Fontes: gupy.
+
+Sobre a Estante Mágica ✨A Estante Mágica é um negócio de impacto social que acredita no poder da educação para transformar o mundo. Nosso objetivo é ambicioso: impactar 1 bilhão de crianças até 2030! E você pode fazer parte dessa missão incrível, ajudando-nos a dar voz às próximas gerações.Você também acredita que a educação pode transformar o mundo? Na Estante Mágica, somos apaixonados por promover a leitura e a escrita na
+
+### [Estagiário\(a\) de relações institucionais\| Holding](https://grupoiter.gupy.io/job/eyJqb2JJZCI6MTI5NjAzOTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+
+Grupo Iter · Rio de Janeiro, Rio de Janeiro, Brasil · Híbrido
+
+RI mencionada no anúncio — conferir requisitos. Fontes: gupy.
+
+…Requisitos e qualificaçõesCursando Ciência Política, Direito, Ciências Sociais, Relações Internacionais ou áreas correlatas.A partir do 5º período.Pacote Office intermediário.Boa comunicação e capacidade de relacionamento.Perfil curioso, analítico, organizado e atento aos detalhes. Diferenciais Conhecimento em Siga Lei ou ferramentas de monitoramento legislativo; Interesse ou conhecimento em Inteligência Artificial, incluindo criação de prompts e
+
+### [Estagiário\(a\) de Inteligência de Gestão Imobiliária](https://gruposaltaedu.gupy.io/job/eyJqb2JJZCI6MTI5NTc0MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+
+Grupo Salta Educação · Rio de Janeiro, Rio de Janeiro, Brasil · Híbrido
+
+Área afim — confirmar se aceita RI. Fontes: gupy.
+
+…essos.Requisitos e qualificações🔎 Para assumir esse desafio, você precisa:Estar cursando Administração, Economia, Engenharias ou áreas afins;Ter Excel avançado \(será testado\);Ter conhecimento em VBA e Power BI \(desejável\);Ter conhecimento em ferramentas Google \(E-mail, Meet, Drive\).🎯 Você vai se destacar se:For criativo\(a\) e tiver sede de aprendizado e desenvolvimento constante;Tiver uma comunicação clara e empática para se conectar com diferente
+
+### [Estagiário\(a\) de Sustentabilidade e ESG](https://sejaelecnordobrasil.gupy.io/job/eyJqb2JJZCI6MTI5NTQ5MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+
+Elecnor do Brasil · Rio de Janeiro, Rio de Janeiro, Brasil · Presencial
+
+RI mencionada no anúncio — conferir requisitos. Fontes: gupy.
+
+…ino superior em andamento em Administração, Gestão Ambiental, Ciências Sociais, Relações Internacionais, Comunicação Social ou áreas correlatas;Conhecimento do Pacote Office ou Google Workspace, especialmente planilhas e apresentações;Boa comunicação oral e escrita;Capacidade de organização e análise de informações;Interesse por sustentabilidade, ESG, responsabilidade social e gestão de projetos.Informações adicionaisVR e/ou VA; Vale-Transporte; 
+
+### [Estagiário Administrativo Financeiro](https://lumis.gupy.io/job/eyJqb2JJZCI6MTI5NTIzNzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+
+Lumis Experience · Rio de Janeiro, Rio de Janeiro, Brasil · Presencial
+
+Área afim — confirmar se aceita RI. Fontes: gupy.
+
+A vaga:Buscamos uma pessoa para atuar em nosso time administrativo financeiro.Você fará parte de um time multidisciplinar prestando o suporte necessário às demandas da área. Responsabilidades e atribuiçõesNo seu dia-a-dia você vai:Atuar com lançamento de títulos no sistema; Auxiliar em faturamentos, cobranças, pagamentos; Responder e-mails da área financeira; Conciliação de movimentação financeira; Garantir suporte a t
+
+### [Estagiário de Inteligência de Mercado](https://vagasdermage.gupy.io/job/eyJqb2JJZCI6MTI5MzE0MTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+
+Dermage · Rio de Janeiro, Rio de Janeiro, Brasil · Presencial
+
+Área afim — confirmar se aceita RI. Fontes: gupy.
+
+A Dermage é sinônimo de qualidade e cuidado. Cuidado ao cuidar da pele de verdade, com ativos de alta concentração. Cuidado ao pensar e desenvolver produtos para a pele brasileira há 30 anos, criando fórmulas nas mais variadas texturas e para suas diversas necessidades.Com criatividade, estudos e muitas pesquisas, a Dermage se tornou uma das marcas de dermocosméticos mais queridinhas das brasileiras. Seus produtos, desenvolvidos com ativos de alt
+
+### [ESTAGIARIO DE MARKETING](https://bancorbras.gupy.io/job/eyJqb2JJZCI6MTI5MzgyMDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+
+Oportunidades · Brasil · Remoto
+
+Área afim — confirmar se aceita RI. Fontes: gupy.
+
+…parceiros;Acompanhar o calendário editorial e apoiar a execução de campanhas de Marketing;Prestar suporte à equipe de Comunicação e Marketing nas demandas diárias da área.Requisitos e qualificaçõesEstar cursando ensino superior em Jornalismo, Publicidade e Propaganda, Relações Públicas, Marketing, Letras ou áreas correlatas;Boa redação e domínio da língua portuguesa;Conhecimento básico ou interesse em marketing de conteúdo, SEO e storytelling;Fam
+
+### [Estágio - Financeiro](https://99jobs.com/clarkemodet/jobs/520292-estagio-financeiro)
+
+Clarke Modet Propriedade Intelectual LTDA · Rio de Janeiro, RJ, Brasil · Híbrido
+
+Área afim — confirmar se aceita RI. Fontes: 99jobs.
+
+Estágio - Financeiro na empresa ClarkeModet \| 99jobs.com ClarkeModet 0.0 Oportunidades 1 Seguidores 5K Avaliações 0 Seguir Estágio - Financeiro Nível Estágio Híbrido , Rio de Janeiro - RJ, Brasil Inscrever-se Faltam 9 dias para encerrar! Estágio - Financeiro Estágio, Híbrido Responsabilidades da Oportunidade Atividades de suporte a área de finanças Preparar e-mails de cobranças
+
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6314780&acesso=VITRINE_VAGA)
+
+LABORATORIO GROSS S A · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Administrativa Fabricação de medicamentos alopáticos para uso humano Acompanhar os indicadores das atividades desenvolvidas pela área e auxiliar na atualização Auxiliar a cotação, contratação de fornecedores e acompanhamento da produção de materiais Auxiliar nas atividades administrativas do setor
+
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6314542&acesso=VITRINE_VAGA)
+
+ADMINISTRADORA SOLID · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Administrativa Outros alojamentos não especificados anteriormente Acompanhar a melhoria e manutenção dos controles das informações da gerência na rede Auxiliar na rotina administrativa Realizar o controle de planilhas Registrar dados em planilhas
+
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6314437&acesso=VITRINE_VAGA)
+
+PERSONALITE RECUPERACAO DE CREDITO LTDA · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Administrativa Atividades de cobranças e informações cadastrais Acessar arquivos diversos e auxiliar na execução de rotinas da área Atuar no atendimento telefônico ao cliente Auxiliar e sugerir melhorias em planilhas de controle desenvolvidas para auxiliar na execução de atividades da área
+
+### [Estágio em RELACOES INTERNACIONAIS](https://ciee.app/login?codigoVaga=6314257&acesso=VITRINE_VAGA)
+
+ABDAN - ASSOCIACAO BRASILEIRA PARA DESENVOLVIMENTO DE ATIVIDADES NUCLEARES · Rio de Janeiro, RJ, Brasil · Não identificado
+
+RI mencionada no anúncio — conferir requisitos. Fontes: ciee.
+
+RELACOES INTERNACIONAIS Atividades de associações de defesa de direitos sociais Conduzir o auxílio na organização de eventos e reuniões da área Realizar suporte no atendimento aos profissionais Auxiliar no acompanhamento de demandas via e-mail do setor
+
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6314239&acesso=VITRINE_VAGA)
+
+KALLAS PORTO MARAVILHA EMPREENDIMENTOS IMOBILIARIOS LTDA · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Administrativa Hotéis Acessar arquivos diversos e auxiliar na execução de rotinas da área Auxiliar no atendimento a clientes Auxiliar no suporte administrativo e operacional
+
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6314030&acesso=VITRINE_VAGA)
+
+LAVE E PEGUE FRANCHISE LTDA · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Administrativa Comércio atacadista especializado em outros produtos intermediários não especificados anteriormente Auxiliar na administração do processo de pedido de compras e no suporte ao controle de verbas Auxiliar no controle de estoques Apoiar e manter contato com os fornecedores
+
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6313790&acesso=VITRINE_VAGA)
+
+AJMARQUES SEGURANCA DO TRABALHO LTDA · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Administrativa Outras atividades profissionais, científicas e técnicas não especificadas anteriormente Apoiar a área de suporte administrativo Atuar no atendimento telefônico ao cliente Auxiliar no suporte administrativo e operacional
+
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6313537&acesso=VITRINE_VAGA)
+
+CONSELHO REGIONAL DE ENGENHARIA E AGRONOMIA DO RIO DE JANEIRO · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Administrativa Atividades de fiscalização profissional na rotina de contas a pagar na tramitação de processos administrativos protocolos lançamentos contábeis
+
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6313313&acesso=VITRINE_VAGA)
+
+MIDI PARTICIPACOES · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Administrativa Outras sociedades de participação, exceto holdings Classificar entrada e saída de materiais Fazer controle de contratos Oferecer suporte ao time comercial na elaboração de propostas comerciais e materiais Realizar atendimento e contato com patrocinadores, clientes e empresas Organizar arquivos de propostas, contratos, etc
+
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6312825&acesso=VITRINE_VAGA)
+
+PROLIFE GESTAO DE QUALIDADE EM SAUDE LTDA · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Administrativa Atividades de fornecimento de infra-estrutura de apoio e assistência a paciente no domicílio Apoiar no atendimento das ligações Auxiliar na rotina administrativa Acompanhar relatórios e planilhas
+
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6311588&acesso=VITRINE_VAGA)
+
+CRD - CENTRO DE REFERENCIA DIGITAL · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Administrativa Acessar arquivos diversos e auxiliar na execução de rotinas da área Participar e apoiar na elaboração de atas de reuniões de trabalho/projetos Realizar a coordenação e organizar todos os conteúdos da área
+
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6311558&acesso=VITRINE_VAGA)
+
+CRD - CENTRO DE REFERENCIA DIGITAL · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Administrativa Acessar arquivos diversos e auxiliar na execução de rotinas da área Apurar as vendas das lojas no mês com clareza e disciplina Auxiliar a reformulação da rotina de geração da base de pendências de escritórios externos Auxiliar na consolidação de metas de resultado da Diretoria de Crédito e cobrança Realizar a formatação de documentos diversos em Word, E
+
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6311501&acesso=VITRINE_VAGA)
+
+CRD - CENTRO DE REFERENCIA DIGITAL · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Administrativa Apurar as vendas das lojas no mês com clareza e disciplina Auxiliar nas atividades de apoio administrativo Auxiliar no apoio administrativo e organização Auxiliar no atendimento à área de clientes Realizar a formatação de documentos diversos em Word, Excel e PowerPoint Auxiliar elaboração de planilhas do Excel/Word
+
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6311180&acesso=VITRINE_VAGA)
+
+GRAU TECNICO ILHA DO GOVERNADOR · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Administrativa Educação profissional de nível técnico Auxiliar a análise de relatórios gerenciais Auxiliar as áreas de suporte Auxiliar na geração e controle de cadastros de fornecedores e clientes Auxiliar na rotina administrativa Auxiliar nas atividades administrativas do setor
+
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6311172&acesso=VITRINE_VAGA)
+
+GRAU TECNICO ILHA DO GOVERNADOR · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Administrativa Educação profissional de nível técnico Auxiliar a análise de relatórios gerenciais Auxiliar as áreas de suporte Auxiliar na rotina administrativa Auxiliar nas atividades administrativas do setor Auxiliar no relacionamento
+
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6310229&acesso=VITRINE_VAGA)
+
+PAVANE CONSULTORIA · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Administrativa Serviços combinados para apoio a edifícios, exceto condomínios prediais Auxiliar nas atividades gerenciais da área Elaborar planilhas para controle da plataforma e relatórios diversos Auxiliar no atendimento ao público
+
+### [Estágio em Comunicação](https://ciee.app/login?codigoVaga=6310172&acesso=VITRINE_VAGA)
+
+TELOS FUND · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Comunicação Previdência complementar fechada Auxiliar na divulgação de informação para a mídia Auxiliar no monitoramento da performance dos conteúdos publicados Elaborar material para atualização diária do site
+
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6310110&acesso=VITRINE_VAGA)
+
+ABS · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Administrativa Atividades auxiliares dos transportes aquaviários não especificadas anteriormente Fazer levantamento estatístico Realizar o apoio na elaboração de relatórios Realizar o auxílio na verificação de documentos
+
+### [Estágio em Marketing](https://ciee.app/login?codigoVaga=6310098&acesso=VITRINE_VAGA)
+
+TAIZ CALMON - ACESSORIOS ESSENCIAIS · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Marketing Auxiliar no atendimento ao cliente Auxiliar no suporte de marketing e vendas Acompanhamento de jobs de comunicação interna junto ao atendimento Auxiliar na força de vendas para atendimento das necessidades de marketing Auxiliar o departamento comercial de marketing Auxiliar o departamento de marketing no plano mensal de metas e prospecção de novos clientes
+
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6309994&acesso=VITRINE_VAGA)
+
+SKILL BLUE ENCOMENDAS URGENTES LTDA · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Administrativa Acompanhamento dos projetos relacionados a produtos, análise dos materiais de comunicação para validação e elaboração de estudos e relatórios Acompanhar o controle de chegada de notas fiscais Acompanhar processos de inventários
+
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6309989&acesso=VITRINE_VAGA)
+
+COMPREV IMOBILIARIA SA · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Administrativa Gestão e administração da propriedade imobiliária Auxiliar nas rotinas administrativas do setor Auxiliar no atendimento ao público Auxiliar no controle de documentos e processos
+
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6309977&acesso=VITRINE_VAGA)
+
+COMPREV IMOBILIARIA SA · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Administrativa Gestão e administração da propriedade imobiliária Auxiliar nas rotinas administrativas Auxiliar no atendimento ao público Auxiliar no controle de documentos e processos
+
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6309545&acesso=VITRINE_VAGA)
+
+PAVANE CONSULTORIA · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Administrativa Serviços combinados para apoio a edifícios, exceto condomínios prediais Ajudar no atendimento de telefone e de público Auxiliar na rotina administrativa Alimentar planilhas
+
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6309143&acesso=VITRINE_VAGA)
+
+COMPANHIA DE PESQUISA DE RECURSOS MINERAIS CPRM · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Administrativa Pesquisa e desenvolvimento experimental em ciências físicas e naturais Ajudar no atendimento de telefone e de público Cadastrar funcionários na folha de pagamento Auxiliar rotinas administrativas
+
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6309048&acesso=VITRINE_VAGA)
+
+LETH FORMACAO PROFISSIONAL LTDA · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Administrativa Treinamento em desenvolvimento profissional e gerencial Acessar arquivos diversos e auxiliar na execução de rotinas da área Acompanhar o atendimento ao cliente Atuar no atendimento telefônico ao cliente Elaborar planejamento de vendas, agendando visitas Fazer agenda de relacionamento com clientes internos
+
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6308147&acesso=VITRINE_VAGA)
+
+WSL SUPRIMENTOS · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Administrativa Comércio varejista de artigos de papelaria Analisar o fluxo dos pedidos Auxiliar no controle de planilhas Auxiliar nas demais atividades administrativas necessárias
+
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6308137&acesso=VITRINE_VAGA)
+
+DOUTOR RESOLVE SOLUCOES EM SERVICOS · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Administrativa Acessar arquivos diversos e auxiliar na execução de rotinas da área Auxiliar no controle de planilhas Auxiliar no suporte administrativo e operacional
+
+### [Estagiário\(a\) de relações institucionais\| Holding](https://www.linkedin.com/jobs/view/4494565187)
+
+Grupo Iter · Rio de Janeiro, Rio de Janeiro, Brazil · Não identificado
+
+RI mencionada no anúncio — conferir requisitos. Fontes: linkedin.
+
+…equisitos e qualificações Cursando Ciência Política, Direito, Ciências Sociais, Relações Internacionais ou áreas correlatas. A partir do 5º período. Pacote Office intermediário. Boa comunicação e capacidade de relacionamento. Perfil curioso, analítico, organizado e atento aos detalhes. Diferenciais Conhecimento em Siga Lei ou ferramentas de monitoramento legislativo; Interesse ou conhecimento em Inteligência Artificial, incluindo criação de promp
+
+### [Estagiário\(a\) de Relações Institucionais \| Grupo Iter](https://www.linkedin.com/jobs/view/4496361103)
+
+Grupo Iter · Rio de Janeiro, Brazil · Não identificado
+
+RI mencionada no anúncio — conferir requisitos. Fontes: linkedin.
+
+…tratégicas do dia a dia. Requisitos e qualificações Cursando ensino superior em Relações Internacionais, Relações Institucionais, Relações Governamentais, Ciência Política, Direito, Ciências Sociais ou áreas correlatas. Estar, preferencialmente, a partir do 5º período da graduação. Previsão de formatura: 2028.1/ 2028.2 Pacote Office em nível intermediário. Boa comunicação verbal e escrita. Perfil curioso, organizado, analítico e com vontade de ap
+
+### [#1 Programa de Estágio Foresea 2027.1 \(Escritório Rio de Janeiro\)](https://foresea.gupy.io/job/eyJqb2JJZCI6MTI5NTU0ODYsInNvdXJjZSI6ImluZGVlZCJ9)
+
+Foresea · Rio de Janeiro, RJ, BR · Não identificado
+
+RI mencionada no anúncio — conferir requisitos. Fontes: indeed.
+
+… dos cursos de: Administração, Ciências Contábeis, Direito, Comunicação Social, Relações Internacionais Engenharia \(Mecânica, Elétrica, Ambiental e Controle e Automação\), Tecnologia da Informação e áreas correlatas. Consideraremos candidatos de outros cursos para Banco de Talentos; Cursando a partir do 4º período ou previsão de formatura em 02 anos ; Residir na cidade do Rio de Janeiro , de acordo com a localidade da vaga; Muita disposição, corag
+
+### [\[Programa de Estágio\] Corporate Rio de Janeiro](https://abcbrasil.gupy.io/job/eyJqb2JJZCI6MTI5MTcwNzMsInNvdXJjZSI6ImluZGVlZCJ9)
+
+BANCO ABC BRASIL · Rio de Janeiro, RJ, BR · Remoto
+
+Área afim — confirmar se aceita RI. Fontes: indeed.
+
+… etc\); Suporte geral aos Gerentes de Relacionamento. Requisitos e qualificações Cursando Administração, Economia ou Engenharias; Disponibilidade de fazer um ano e meio a dois anos de estágio; Inglês intermediário; Bons conhecimentos em Excel; Bons conhecimentos em Power Point \(desejável\); Conhecimento em Matemática Financeira Avançada; Disponibilidade para estagiar 6 horas/dia. Informações adicionais Assistência Médica; Seguro de Vida; Vale Refei
+
+### [Tecnologia \| Analista de Suporte e Automação Pleno \| São Paulo - SP](https://copastur.gupy.io/job/eyJqb2JJZCI6MTI5NDg3NjgsInNvdXJjZSI6ImluZGVlZCJ9)
+
+COPASTUR VIAGENS E TURISMO LTDA · São Paulo, SP, BR · Remoto
+
+Área afim — confirmar se aceita RI. Fontes: indeed.
+
+…complexas, ajustes em rotinas e correções em banco de dados \(MySQL\). Realizar a importação, monitoramento e correção de pedidos provenientes dos OBTs \(Argo, Reserve e Lemontech entre outros\), garantindo a integração adequada com o ERP Benner via módulo Integratur \(REST e SOAP\). Desenvolver e manter macros em Visual Basic \(VB\), além de apoiar e conduzir GMUDs de atualização do sistema nos servidores da infraestrutura. Monitorar e reduzir o backlog
+
+### [Estágio em Suporte Administrativo, 2027](https://jobs.gsk.com/gb/en/job/451818)
+
+GSK · Rio de Janeiro, RJ, BR · Remoto
+
+Área afim — confirmar se aceita RI. Fontes: indeed.
+
+…mento da governança corporativa, apoiando iniciativas estratégicas, projetos de impacto social e os processos que sustentam nosso compromisso com pacientes, pessoas e sociedade. Como estagiário\(a\) neste time, você terá a oportunidade de colaborar de perto com a liderança, contribuindo para atividades-chave que conectam nossa estratégia global ao dia a dia da operação no Brasil. Algumas delas serão: Atualizar planilhas de controle de ordens de com
+
+### [Estágio em Pré-Vendas / Comercial \(100% Remoto\)](https://estante-magica.gupy.io/job/eyJqb2JJZCI6MTI5NTQzMTQsInNvdXJjZSI6ImluZGVlZCJ9)
+
+ESTANTE MÁGICA · Remoto, BR · Remoto
+
+Área afim — confirmar se aceita RI. Fontes: indeed.
+
+Sobre a Estante Mágica A Estante Mágica é um negócio de impacto social que acredita no poder da educação para transformar o mundo. Nosso objetivo é ambicioso: impactar 1 bilhão de crianças até 2030! E você pode fazer parte dessa missão incrível, ajudando-nos a dar voz às próximas gerações. Você também acredita que a educação pode transformar o mundo? Na Estante Mágica, somos apaixonados por promover a leitura e a escrita n
+
+### [SERVIER - ESTÁGIO - FARMÁCIA ADMINISTRAÇÃO ENGENHARIA DE PRODUÇÃO](https://buscas.taqe.com.br/vacancies/servier-estagio-farmacia-administracao-engenharia-de-producao?jobid=v-6b0d8e53e6f99b0ca1b06287-u-68b0567ecfef1f3142fde684&source=Indeed)
+
+Ciee One Rio de Janeiro · Rio de Janeiro, RJ, BR · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: indeed.
+
+Descrição da vaga: O CIEE Rio busca estudantes de Farmácia Administração ou Engenharia de Produção cursando a partir do 4° período para estágio na área de Market Access Jacarepaguá RJ presencial 0830H às 1530H Bolsa R 170000 Benefícios plano de saúde plano odontológico seguro de vida bolsa natalina auxílio refeição R 6000/dia auxílio transporte TotalPass e parceria com o SESC Candidate-se e dê o próximo passo na sua carreira 
+
+### [ESTAGIÁRIO NA ÁREA DE ADMINISTRAÇÃO - Sem experiência \(Motus RH\)](https://www.jobbol.com.br/vaga/182979-estagiario-na-area-de-administracao?cidade=3243)
+
+Jobbol · Rio de Janeiro, RJ, BR · Híbrido
+
+Área afim — confirmar se aceita RI. Fontes: indeed.
+
+Consultoria de recursos humanos busca profissional Estagiário na área de Administração em Rio de Janeiro. A Motus RH é especializada em soluções de Recursos Humanos, oferecendo recrutamento e seleção estratégico, programas de estágio e trainee, outplacement e desenvolvimento profissional. Com mais de 15 anos de experiência em Gestão de Pessoas, conecta estratégia e olhar humano para apoiar empresas na formação de equipes e profissionais em
+
+### [ESTÁGIO EM ECONOMIA, ADMINISTRAÇÃO E CONTABILIDADE - CENTRO, RJ - Centro - Sem experiência \(Super Estágios\)](https://www.jobbol.com.br/vaga/180185-estagiario-em-administracao-de-empresas?cidade=3243)
+
+Jobbol · Rio de Janeiro, RJ, BR · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: indeed.
+
+Agência de integração de estágio busca profissional Estágio em Economia, Administração e Contabilidade - Centro, RJ em Rio de Janeiro \(Centro\). A Super Estágios é uma empresa especializada na gestão de programas de estágio, atuando na integração entre empresas, estudantes e instituições de ensino. Oferece serviços de recrutamento, seleção, administração e acompanhamento de estagiários, utilizando soluções tecnológicas para gerenc
+
+### [Pessoa Estagiária em Gestão de Filantropia](https://abler.in/v384049)
+
+Sitawi · Rio de Janeiro, RJ, BR · Remoto
+
+Área afim — confirmar se aceita RI. Fontes: indeed.
+
+…: Experiência prévia com apoio a projetos, preferencialmente em organizações do terceiro setor, fundações ou iniciativas socioambientais. Vivência com controle financeiro básico, prestação de contas ou acompanhamento orçamentário. Familiaridade com organização de documentos contratuais e administrativos. Experiência de interface com parceiros externos, instituições ou organizações executoras. Conhecimento intermediário de Excel \(filtros, conferên
+
+### [ESTÁGIO ADMINISTRATIVO - República - Sem experiência \(VipCred\)](https://www.jobbol.com.br/vaga/177251-estagiario-administrativo?cidade=3830)
+
+Jobbol · São Paulo, SP, BR · Remoto
+
+Área afim — confirmar se aceita RI. Fontes: indeed.
+
+Empresa especialista em crédito consignado busca profissional Estágio Administrativo em São Paulo \(República\). A VipCred é uma empresa de consultoria, assessoria e intermediação financeira, com atuação voltada principalmente à oferta e ao encaminhamento de operações de crédito consignado. Também divulga serviços relacionados a empréstimos pessoais, refinanciamento e seguros. Responsabilidades: Acompanha diariamente os resultados, Monito
+
+### [ESTÁGIO EM ADMINISTRAÇÃO E GESTÃO COMERCIAL - Centro - Sem experiência \(Super Estágios\)](https://www.jobbol.com.br/vaga/168144-estagiario-em-gestao-comercial?cidade=3243)
+
+Jobbol · Rio de Janeiro, RJ, BR · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: indeed.
+
+Agência de integração de estágio busca profissional Estágio em Administração e Gestão Comercial em Rio de Janeiro \(Centro\). A Super Estágios é uma empresa especializada na gestão de programas de estágio, atuando na integração entre empresas, estudantes e instituições de ensino. Oferece serviços de recrutamento, seleção, administração e acompanhamento de estagiários, utilizando soluções tecnológicas para gerenciar os processos e f
+
+### [ESTÁGIO COMERCIAL - Botafogo - Sem experiência \(HR Solutions - Aline Nascimento\)](https://www.jobbol.com.br/vaga/148090-estagiario-na-area-comercial?cidade=3243)
+
+Jobbol · Rio de Janeiro, RJ, BR · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: indeed.
+
+Empresa de Recursos Humanos busca profissional Estágio Comercial em Rio de Janeiro \(Botafogo\). A HR Solutions - Aline Nascimento é um ambiente vibrante e acolhedor, onde a valorização do talento humano é prioridade. Com atuação sólida no Brasil, a empresa se destaca pela sua abordagem inovadora em recursos humanos, promovendo um clima de colaboração e aprendizado contínuo. Aqui, cada colaborador é incentivado a crescer, c
+
+### [Estágio em Marketing Digital](https://hondariotokio.pandape.com.br/Detail/3967356?ov=5&xtor=AL-366332663&source=Indeed)
+
+Honda · Rio de Janeiro, RJ, BR · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: indeed.
+
+…ontade de colocar a mão na massa para integrar nosso time como Estagiário\(a\) em Marketing Digital . Buscamos uma pessoa curiosa, com boa escrita, senso estético e facilidade com ferramentas digitais, para apoiar na criação de conteúdos para redes sociais \(Reels, Stories, posts\), acompanhamento de métricas, suporte às campanhas de geração de leads e atualização dos canais digitais das nossas marcas. Se você tem energia, proatividade, vontade de ap
+
+### [ESTÁGIO EM MARKETING, MARKETING DIGITAL E COMUNICAÇÃO - Barra da Tijuca - Sem experiência \(Super Estágios\)](https://www.jobbol.com.br/vaga/173833-estagiario-na-area-de-comunicacao-e-marketing?cidade=3243)
+
+Jobbol · Rio de Janeiro, RJ, BR · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: indeed.
+
+Agência de integração de estágio busca profissional Estágio em Marketing, Marketing Digital e Comunicação em Rio de Janeiro \(Barra da Tijuca\). A Super Estágios é uma empresa especializada na gestão de programas de estágio, atuando na integração entre empresas, estudantes e instituições de ensino. Oferece serviços de recrutamento, seleção, administração e acompanhamento de estagiários, utilizando soluções tecnológicas para gerenci
+
+### [ESTÁGIO EM MARKETING - Barra da Tijuca - Sem experiência \(Grupo Kriativa\)](https://www.jobbol.com.br/vaga/159672-estagiario-na-area-de-marketing?cidade=3243)
+
+Jobbol · Rio de Janeiro, RJ, BR · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: indeed.
+
+Consultoria de Recursos Humanos busca profissional Estágio em Marketing em Rio de Janeiro \(Barra da Tijuca\). O Grupo Kriativa é especializado em soluções de mão de obra para empresas, atuando em consultoria nas áreas de RH e Vendas. O objetivo da Kriativa é aumentar a produtividade das suas empresas clientes e diminuir seu custo, através da contratação correta. Responsabilidades: Apoia a gestão de redes sociais, incluindo planej
+
+### [ESTAGIÁRIO NA ÁREA DE MARKETING - Barra da Tijuca - Sem experiência \(Inês Baker Consultoria\)](https://www.jobbol.com.br/vaga/139676-estagiario-na-area-de-marketing?cidade=3243)
+
+Jobbol · Rio de Janeiro, RJ, BR · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: indeed.
+
+Consultora de recursos humanos busca profissional Estagiário na área de Marketing em Rio de Janeiro \(Barra da Tijuca\). A consultoria Inês Baker identifica os talentos que as empresas precisam e oferece soluções de RH personalizadas para o comércio varejista, como: recrutamento estratégico, seleção, entrevistas, onboarding e criação de descrição de vagas. Responsabilidades: Apoiar gestão de redes sociais \(planejamento, criação e agendament
+
+### [Estágio em Marketing](https://equanimus.inhire.app/vagas/8d738ba7-a8ce-43f2-baa1-cbaf1b957a45/estagio-em-marketing?source=indeed)
+
+Equanimus · Remoto, BR · Remoto
+
+Área afim — confirmar se aceita RI. Fontes: indeed.
+
+A Equanimüs está com vaga de estágio em Marketing para apoiar a divulgação dos produtos da plataforma GovOne, das vagas e da marca, em quatro frentes: redes sociais e conteúdo, design de peças, site e landing pages, e vídeos curtos. É uma oportunidade para quem quer começar no marketing de uma empresa de tecnologia para o setor público e aprender na prática a planejar, produzir e medir conteúdo. Remoto · Es
+
+### [ESTÁGIO TÉCNICO EM LOGÍSTICA E ADMINISTRAÇÃO - Vargem Grande - Sem experiência \(Super Estágios\)](https://www.jobbol.com.br/vaga/182372-estagiario-em-logistica?cidade=3243)
+
+Jobbol · Rio de Janeiro, RJ, BR · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: indeed.
+
+Agência de integração de estágio busca profissional Estágio Técnico em Logística e Administração em Rio de Janeiro \(Vargem Grande\). A Super Estágios é uma empresa especializada na gestão de programas de estágio, atuando na integração entre empresas, estudantes e instituições de ensino. Oferece serviços de recrutamento, seleção, administração e acompanhamento de estagiários, utilizando soluções tecnológicas para gerenciar os processos e f
 
 ### [\[Programa de Estágio\] Corporate Rio de Janeiro](https://abcbrasil.gupy.io/job/eyJqb2JJZCI6MTI5MTcwNzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
 
@@ -54,21 +510,13 @@ GRUPO S2 · Rio de Janeiro, Rio de Janeiro, Brasil · Híbrido
 
 …PARTE DO NOSSO TIME!Responsabilidades e atribuiçõesApoio operacional ao time de compras \(Auxiliar na emissão e acompanhamento de pedidos de compra; Atualizar planilhas e sistemas com informações de produtos, preços e fornecedores\);Análise de dados e desempenho \(Acompanhar vendas por coleção, linha e produto\);Identificar itens mais vendidos e os de baixo desempenho - nos 3 canais de vendas - varejo, ecom e atacado;Ajudar na análise de giro de esto
 
-### [Estagiário em Segurança da informação](https://uoledtech.gupy.io/job/eyJqb2JJZCI6MTI4Njk4MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+### [Estagiário de Gestão de Acessos e Identidades \(IAM\)](https://uoledtech.gupy.io/job/eyJqb2JJZCI6MTI4Njk4MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
 
-UOL EdTech · Rio de Janeiro, Rio de Janeiro, Brasil · Presencial
+UOL EdTech · Rio de Janeiro, Rio de Janeiro, Brasil · Híbrido
 
 Área afim — confirmar se aceita RI. Fontes: gupy.
 
-…e revogação de acessos às ferramentas corporativas.Execução das solicitações de exportação de dados e de exclusão em massa.Controle dos acessos temporários.Validação periódica dos acessos concedidos nas ferramentas.Apoio, quando necessário, às revisões de acessos e ao controle de licenças.Apoio à documentação de processos e sugestão de melhorias na rotina operacional. Requisitos e qualificaçõesCursando graduação em Sistemas de Informação, Ciência
-
-### [Estágio - Financeiro](https://99jobs.com/clarkemodet/jobs/520115-estagio-financeiro)
-
-Clarke Modet Propriedade Intelectual LTDA · Rio de Janeiro, RJ, Brasil · Híbrido
-
-Área afim — confirmar se aceita RI. Fontes: 99jobs.
-
-Estágio - Financeiro na empresa ClarkeModet \| 99jobs.com ClarkeModet 0.0 Oportunidades 2 Seguidores 5K Avaliações 0 Seguir Estágio - Financeiro Nível Estágio Híbrido , Rio de Janeiro - RJ, Brasil Inscrever-se Faltam 14 dias para encerrar! Estágio - Financeiro Estágio, Híbrido Responsabilidades da Oportunidade Atividades de suporte a área de finanças Preparar e-mails de cobrança
+…ração e revogação, para uso em auditorias.Executar solicitações sensíveis, como exportação de dados e exclusão em massa, seguindo o fluxo de aprovação e registrando tudo.Apoiar a documentação dos procedimentos de acesso e sugerir melhorias e automações na rotina. Requisitos e qualificaçõesCursando graduação em Sistemas de Informação, Ciência da Computação, Segurança da Informação, Gestão de TI ou áreas afins.Noções de controle de acesso: autentic
 
 ### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6307016&acesso=VITRINE_VAGA)
 
@@ -77,14 +525,6 @@ MINISTERIO · Rio de Janeiro, RJ, Brasil · Não identificado
 Área afim — confirmar se aceita RI. Fontes: ciee.
 
 Administrativa Administração pública em geral AUXILIAR NA TRAMITACAO DE DOCUMENTOS NO SISTEMA MGP AUXILIAR NAS DEMAIS ATIVIDADES COMPATIVEIS COM A AREA DE FORMACAO DO ESTUDANTE AUXILIAR NA AUTUACAO DE PROCESSOS E DOCUMENTOS
-
-### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6306838&acesso=VITRINE_VAGA)
-
-ART LATEX IND E COM DE ARTEFATOS DE LATEX LTDA · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Administrativa Fabricação de artefatos de borracha não especificados anteriormente Auxiliar nas atividades administrativas de recrutamento e seleção de pessoal Auxiliar nas rotinas administrativas no setor de recursos humanos Orientar funcionários sobre benefícios, salários ou cargos Auxiliar no processo de integração de novos colaboradores
 
 ### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6306714&acesso=VITRINE_VAGA)
 
@@ -101,22 +541,6 @@ BWA TRANSPORTES ESPECIALIZADOS LTDA · Rio de Janeiro, RJ, Brasil · Não identi
 Área afim — confirmar se aceita RI. Fontes: ciee.
 
 Administrativa Transporte rodoviário de produtos perigosos Controlar inserção de informações em planilhas e sistemas Elaborar e emitir relatórios pertinentes Apoiar no acompanhamento da chegada das cargas dos clientes do terminal
-
-### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6306337&acesso=VITRINE_VAGA)
-
-CONSELHO R · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Administrativa Administração pública em geral Auxiliar na impressão e envio de boletos Auxiliar na análise diária de documentação
-
-### [Estágio em Recursos Humanos](https://ciee.app/login?codigoVaga=6305971&acesso=VITRINE_VAGA)
-
-LUSO BRASILEIRA SERVICOS LTDA · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Recursos Humanos Seleção e agenciamento de mão-de-obra Acessar arquivos diversos e auxiliar na execução de rotinas da área Auxiliar nas atividades de recrutamento e seleção Realizar atendimento ao público referente a questões de recrutamento e seleção
 
 ### [Estágio em Marketing](https://ciee.app/login?codigoVaga=6305273&acesso=VITRINE_VAGA)
 
@@ -157,14 +581,6 @@ APPEGADAS · Rio de Janeiro, RJ, Brasil · Não identificado
 Área afim — confirmar se aceita RI. Fontes: ciee.
 
 Administrativa Higiene e embelezamento de animais domésticos Acompanhar o atendimento ao cliente Auxiliar documentos administrativos Apoiar em processos de cadastro Auxiliar na organização de agendas e atas de reuniões
-
-### [Estágio em Marketing](https://ciee.app/login?codigoVaga=6303347&acesso=VITRINE_VAGA)
-
-OSMAG-RIO E STOCK FRIO COMER DE REFRIGERACAO LTDA · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Marketing Comércio varejista especializado de eletrodomésticos e equipamentos de áudio e vídeo Auxiliar na conferência de produtos Auxiliar na execução de mídia Fazer pesquisas na internet
 
 ### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6303070&acesso=VITRINE_VAGA)
 
@@ -214,14 +630,6 @@ ENGERADIOS COMERCIO DE SEGURANCA ELETRONICA LTDA · Rio de Janeiro, RJ, Brasil �
 
 Administrativa Comércio varejista especializado de equipamentos de telefonia e comunicação Auxiliar na administração de material Auxiliar no controle das pendências de contratos Auxiliar no controle de entrada e saída de material de expediente
 
-### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6268278&acesso=VITRINE_VAGA)
-
-EDITORA GRUPO RIO BOOK'S EIRELI · RIO DE JANEIRO, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Administrativa Lanchonetes, casas de chá, de sucos e similares Acessar arquivos diversos e auxiliar na execução de rotinas da área Acompanhamento do atendimento ao telefone Acompanhar a revisão de fluxos e procedimentos administrativos
-
 ### [Estagiário na área de Comércio Exterior](https://www.linkedin.com/jobs/view/4491762109)
 
 Jobbol · Rio de Janeiro, Rio de Janeiro, Brazil · Não identificado
@@ -229,70 +637,6 @@ Jobbol · Rio de Janeiro, Rio de Janeiro, Brazil · Não identificado
 Área afim — confirmar se aceita RI. Fontes: linkedin.
 
 Empresa de Logística e Comércio Exterior busca profissional Estagiário na área de Comércio Exterior em Rio de Janeiro \(Centro\). Responsabilidades Apoiar na organização de documentos e informações relacionadas às operações de comércio exterior. Auxiliar no acompanhamento de rotinas administrativas ligadas a processos de importação e exportação. Prestar suporte na comunicação com áreas intern
-
-### [Estágio Almoxarifado Caxias](https://www.linkedin.com/jobs/view/4492747507)
-
-Norsul · Rio de Janeiro, Rio de Janeiro, Brazil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: linkedin.
-
-…acontecer. Venha embarcar nessa jornada com a gente! Requisitos e qualificações Cursando Administração, Engenharia de Produção ou Logística. Informações adicionais 💜 Benefícios que oferecemos Plano de saúde e odonto extensível Wellhub \(atividade física e bem-estar\) Atendimento psicológico \(Telavita\) Nutricionista Ticket alimentação Cultura de desenvolvimento contínuo Programas internos de reconhecimento e cuidado Embarque na Norsul A Norsul é uma
-
-### [Estagiário\(a\) \(511556\)](https://www.linkedin.com/jobs/view/4483603097)
-
-Grupo Travelex Confidence · Rio de Janeiro, Rio de Janeiro, Brazil · Não identificado
-
-RI mencionada no anúncio — conferir requisitos. Fontes: linkedin.
-
-…rencialmente em Economia, Administração, Ciências Contábeis, Comércio Exterior, Relações Internacionais, Engenharia, Matemática, Estatística ou áreas correlatas; Excel intermediário; Conhecimento do Pacote Office; Conhecimentos em Matemática Financeira; Raciocínio lógico; Interesse pelo mercado financeiro e de câmbio; Noções de indicadores econômicos. Diferenciais Conhecimento básico em Power BI; Conhecimento básico em ferramentas de automação, c
-
-### [Estágio - Operador de Câmbio](https://www.linkedin.com/jobs/view/4491619238)
-
-VMB Invest · Rio de Janeiro, Rio de Janeiro, Brazil · Não identificado
-
-RI mencionada no anúncio — conferir requisitos. Fontes: linkedin.
-
-…ção, Economia, Ciências Contábeis, Ciências Atuariais, Engenharia de Produção e Relações Internacionais, tem interesse e toparia o desafio, também pode se inscrever!
-
-### [Estagiario/a em Economia \| Regulação \(Rio de Janeiro\) \(13723\)](https://www.linkedin.com/jobs/view/4491884325)
-
-Naturgy Brasil · Rio de Janeiro, Rio de Janeiro, Brazil · Híbrido
-
-Área afim — confirmar se aceita RI. Fontes: linkedin.
-
-Estagiário/a em Economia \| Regulação \(Rio de Janeiro\) Contamos com você para nosso Plano de Transformação e você poderá promover seu desenvolvimento em ambientes ágeis e colaborativos, dentro de uma cultura de aprendizado contínuo. MISSÃO: Contribuir para a gestão econômico-financeira e regulatória da diretoria, por meio de suporte analítico que favoreça o controle eficiente dos recu
-
-### [Estágio Administrativo USG](https://www.linkedin.com/jobs/view/4492733599)
-
-Prosaúde Serviço Integrado em Medicina · Rio de Janeiro, Rio de Janeiro, Brazil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: linkedin.
-
-…eas correlatas. Entregas e Resultados Esperados Para a Posição Oferecer suporte administrativo e operacional às unidades, garantindo atendimento eficiente aos membros, e contribuições para a melhoria contínua das rotinas da clínica. Sobre a Empresa Somos um grupo de saúde com clínicas próprias, uma rede credenciada e um programa exclusivo de acompanhamento em saúde, que não se limita por barreiras geográficas. Isso nos permite atuar em todas as r
-
-### [PROGRAMA DE ESTÁGIO](https://www.linkedin.com/jobs/view/4492611376)
-
-VMB Invest · Rio de Janeiro, Rio de Janeiro, Brazil · Não identificado
-
-RI mencionada no anúncio — conferir requisitos. Fontes: linkedin.
-
-…, Gestão Comercial, Gestão Financeira, Processos Gerenciais, Ciências Atuariais, Relações Internacionais ou correlatos; Disponibilidade para realizar estágio durante Janeiro e Fevereiro de segunda à \*\*\*\*sexta no Centro do Rio de Janeiro. Turno da aulas noturno ou possiblidade para trocar no curto prazo; Etapas do processo seletivo: Avaliação de currículo/LinkedIn Vídeo-entrevista Ligação com o RH Teste prático Entrevista presencial com o gestor d
-
-### [Estagiário\(a\) de Marketing \(Híbrido\)](https://www.linkedin.com/jobs/view/4491307031)
-
-Catete Apartments · Rio de Janeiro, Rio de Janeiro, Brazil · Híbrido
-
-Área afim — confirmar se aceita RI. Fontes: linkedin.
-
-…nossos valores: Encantar, Entregar, Resolver e Colaborar. Como Estagiário\(a\) de Marketing, você vai atuar nas três contas da empresa \(@amandarestom, @cateteapartments e @catetedesign\), da edição à publicação, junto com a liderança comercial. 📌 Seus principais desafios Montar e manter o cronograma de postagens das três contas. Editar reels e montar carrosséis no CapCut e no Canva. Publicar os conteúdos de acordo com o cronograma. Gravar conteúdos 
-
-### [ESTÁGIO \| MARKETING \| Intertouring Receptivo](https://www.linkedin.com/jobs/view/4491767438)
-
-abler Vagas · Rio de Janeiro, Rio de Janeiro, Brazil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: linkedin.
-
-…rapidamente pelo email: vaga-405238@vagas.abler.in Nível: Estagiário Cursos de: Marketing,Publicidade e Propaganda,Design Escolaridade: Graduação - Design,Marketing,Publicidade e Propaganda - Cursando Tipo de contrato: Estagiário Jornada de trabalho: 6h/dia flexíveis Benefícios: 🚍 Vale Transporte., 🤍 Seguro de Vida Responsabilidades Da Posição Planejamento e desenvolvimento de marketing; Criação e comunicação visual - Experiência com Canva; Campa
 
 ### [Estágio Almoxarifado Caxias](https://norsul.gupy.io/job/eyJqb2JJZCI6MTI5MjQ1OTMsInNvdXJjZSI6ImluZGVlZCJ9)
 
@@ -334,14 +678,6 @@ GSK · Rio de Janeiro, RJ, BR · Híbrido
 
 …rar a saúde da população através de nossa oportunidade de Estágio em Governança Comercial. Educação necessária: Cursando ensino superior em Marketing, Comunicação, Publicidade, Administração ou áreas afins com previsão de Graduação a partir de Junho de 2028. Previsão de data de início: Fevereiro de 2027 Data limite para inscrição: 07 de Dezembro de 2026 Previsão da data de entrevista: Dezembro de 2026 Buscando por uma real experiência de trabalho
 
-### [Estagiário\(a\) Financeiro](https://brivia.inhire.app/vagas/0e400ffd-7d10-40bc-b692-70c32f1fbc74/estagiarioa-financeiro?source=indeed)
-
-Brivia · Remoto, BR · Remoto
-
-Área afim — confirmar se aceita RI. Fontes: indeed.
-
-…ução das rotinas de contas a pagar, contas a receber e organização de controles financeiros. Auxiliar nas conciliações bancárias diárias, garantindo a consistência dos registros e a pronta identificação de divergências. Prestar suporte no relacionamento com fornecedores, respondendo e-mails e esclarecendo dúvidas sobre pagamentos, notas fiscais e documentos. Apoiar na gestão de cobrança de clientes, monitorando títulos em aberto e realizando cont
-
 ### [Estágio de Dados \(Comunicação\)](https://radix.inhire.app/vagas/bf2c2f15-63f1-4362-8370-59dc6a286060/estagio-de-dados-comunicacao?source=indeed)
 
 Radix Engenharia e Software · Remoto, BR · Remoto
@@ -366,14 +702,6 @@ Jaé · Rio de Janeiro, RJ, BR · Não identificado
 
 …rte às operadoras e governança operacional. Requisitos e qualificações Cursando graduação em Administração, Logística, Engenharia Civil, Engenharia de Transportes, Gestão de Processos, Gestão da Qualidade, Engenharia da Produção, Análise e Desenvolvimento de Sistemas, Ciência da Computação, Engenharia da Computação, Sistemas de Informação, Engenharia de Software, Banco de Dados, Segurança da Informação ou áreas correlatas; Formação a partir de 02
 
-### [ESTAGIÁRIO NA ÁREA DE MARKETING - Centro - Sem experiência \(ESPRO\)](https://www.jobbol.com.br/vaga/170639-estagiario-na-area-de-marketing?cidade=3243)
-
-Jobbol · Rio de Janeiro, RJ, BR · Híbrido
-
-Área afim — confirmar se aceita RI. Fontes: indeed.
-
-…Profissionalizante Sem Fins Lucrativos busca profissional Estagiário na área de Marketing em Rio de Janeiro \(Centro\). Associação atuando na inserção de adolescentes e jovens em vulnerabilidade social no mercado de trabalho, por meio da socioaprendizagem, oferecendo uma extensa jornada gratuita, que começa nos Projetos de Formação para o Mundo do Trabalho \(patrocinados ou personalizados para seus parceiros\) e segue no Programa de Aprendizagem Prof
-
 ### [FAPES - ESTÁGIO - ADMINISTRAÇÃO ECONOMIA ENGENHARIAS CIÊNCIAS CONTÁBEIS OU DIREITO](https://buscas.taqe.com.br/vacancies/fapes-estagio-administracao-economia-engenharias-ciencias-contabeis-ou-direito?jobid=v-6afdc122b416f046ebf2e1fc-u-6426e00ab5612764dfa9117a&source=Indeed)
 
 Ciee One Rio de Janeiro · Rio de Janeiro, RJ, BR · Não identificado
@@ -381,14 +709,6 @@ Ciee One Rio de Janeiro · Rio de Janeiro, RJ, BR · Não identificado
 Área afim — confirmar se aceita RI. Fontes: indeed.
 
 Descrição da vaga: pCIEE RIO em parceria com a FAPES busca estudantes de Administração Economia Engenharias Ciências contábeis ou Direito a partir do 3º período para estagiar na área de Controles Internos da empresa /p Grade Horária: 30 horas Semanais e 2 folgas Semanais Atividades: Alimentar e atualizar o sistema de controles internos \(processos, riscos, controles, testes, evidências e planos de ação\);,Apoiar o mapeamento e a modelagem de
-
-### [Estágio em Administração - Antifraude](https://maismobi.gupy.io/job/eyJqb2JJZCI6MTI4NTAwMjksInNvdXJjZSI6ImluZGVlZCJ9)
-
-Maismobi · Rio de Janeiro, RJ, BR · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: indeed.
-
-…dades atendidas pela área. Requisitos e qualificações Graduação em andamento em Administração a partir do 4º período. Conhecimento do Pacote Office. Disponibilidade para estagiar 7h por dia \(6h de trabalho + 1h de almoço\). Informações adicionais Conhecimento no sistema SAP. A Mais Mobi é uma empresa brasileira de tecnologia e soluções para mobilidade urbana. Atua em projetos de bilhetagem eletrônica, como Riocard Mais, Partiu \(Nova Friburgo\) e Ca
 
 ### [Estagiário de Implantação](https://gaudium.gupy.io/job/eyJqb2JJZCI6MTI4ODQxODEsInNvdXJjZSI6ImluZGVlZCJ9)
 
@@ -406,14 +726,6 @@ Enterpriserh · Betim, MG, BR · Remoto
 
 …s da área de Compliance. Requisitos: Estar cursando graduação em Administração, Economia, Engenharia, Finanças ou Ciências Contábeis; Conhecimento intermediário ou avançado em Excel; Afinidade com tecnologia e facilidade no uso de sistemas e softwares; Interesse em desenvolver conhecimentos na área de Compliance, PLD e Prevenção a Fraudes. Escolaridade Mínima: Ensino Superior Formação desejada: Administração de empresas, Ensino Superior Economia,
 
-### [Estágio em Ciências Contábeis - Analise de crédito](https://enterpriserh.pandape.com.br/Detail/3832356?ov=5&xtor=AL-366332663&source=Indeed)
-
-Enterpriserh · Betim, MG, BR · Remoto
-
-Área afim — confirmar se aceita RI. Fontes: indeed.
-
-…lizados, garantindo a qualidade e a organização dos dados. Requisitos: Cursando graduação em Administração, Economia, Ciências Contábeis, Engenharia, Matemática, Estatística ou áreas correlatas. Conhecimento Intermediário/Avançado em Excel; Conhecimento em Power BI será considerado um diferencial. Escolaridade Mínima: Ensino Superior Formação desejada: Administração de empresas, Ensino Superior Economia, Ensino Superior Auxilio Home-Office 130,11
-
 ### [Estágio Trade Marketing \| Rio de Janeiro/RJ](https://supergasbras.gupy.io/job/eyJqb2JJZCI6MTI5MTc1ODAsInNvdXJjZSI6ImluZGVlZCJ9)
 
 Supergasbras · Rio de Janeiro, RJ, BR · Não identificado
@@ -421,14 +733,6 @@ Supergasbras · Rio de Janeiro, RJ, BR · Não identificado
 Área afim — confirmar se aceita RI. Fontes: indeed.
 
 …é ser Super! Responsabilidades e atribuições Descrição da área: A área de trade marketing é responsável por apoiar a força de vendas \(área comercial\) na gestão e desenvolvimento dos revendedores Supergasbras. As iniciativas variam entre gestão de treinamentos, eventos, portais exclusivos, parcerias, campanhas de incentivo, gestão de métricas e outros. Atividades desenvolvidas: Relacionamento com todos os fornecedores da área \(contato geral, pagam
-
-### [Estágio em Marketing](https://fundacaomudes.pandape.com.br/Detail/3946799?ov=5&xtor=AL-366332663&source=Indeed)
-
-FUNDAÇÃO MUDES · Rio de Janeiro, RJ, BR · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: indeed.
-
-Empresa no segmento tecnologia da informação, contrata Estagiário do curso de MARKETING cursando entre os períodos 1° e 3°. Local: Taquara, RJ Horário: 10h às 16h Remuneração: R$1114,17 Benefícios: Auxílio transporte + TotalPass +Day Off no aniversário Requisitos: Habilidades em ferramentas como Canva e CapCut Atividades: Comunicar ações de loja e treinamentos; criar artes para eventos, treinamentos e promoções; alimentar planilha de controle d
 
 ### [Estágio em Marketing](https://bemobi.inhire.app/vagas/e4e798f0-7774-41c7-ad88-ed502cda4647/estagio-em-marketing?source=indeed)
 
@@ -445,22 +749,6 @@ Empresa não informada · Nova Odessa, SP, BR · Remoto
 Área afim — confirmar se aceita RI. Fontes: indeed.
 
 A Bali Móveis Rústicos é uma empresa especializada na importação e comercialização de móveis rústicos e artigos de decoração exclusivos, com sede em Nova Odessa \(SP\). Fundada a partir da paixão pelo design e pela natureza, a empresa trabalha com peças selecionadas diretamente na Indonésia, especialmente na região de Bali, oferecendo produtos como mesas, bancos, aparadores, vasos, esculturas, móveis de madeira maciça e it
-
-### [Estagiário de Logística - Sem experiência - \(Grupo Prontobaby\)](https://cadernonacional.com.br/vagas/estagiario-de-logistica/87192485?source=Indeed)
-
-Caderno Nacional · Rio de Janeiro, RJ, BR · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: indeed.
-
-Estagiário de Logística - Vaga de estágio em Logística na Tijuca, Rio de Janeiro/RJ. Uma vaga. Remuneração e benefícios serão informados durante a entrevista. Requisitos: ensino superior em andamento, com curso obrigatório de graduação em Logística, estando regularmente cursando a graduação exigida. A oportunidade é destinada exclusivamente a estudantes de Logística; candidatos de 
-
-### [Estagiário de Logística](https://yandeh.inhire.app/vagas/d7d9ba8b-9357-4f97-8005-2393b83145ef/estagiario-de-logistica?source=indeed)
-
-Yandeh · Cajamar, SP, BR · Remoto
-
-Área afim — confirmar se aceita RI. Fontes: indeed.
-
-…e vontade de desenvolver conhecimentos sobre operações e tecnologia aplicadas à logística. Responsabilidades Apoiar o acompanhamento e monitoramento de informações e processos logísticos; Auxiliar na atualização e organização de bases de dados; Apoiar a elaboração e atualização de relatórios e indicadores; Realizar análises de dados para identificar inconsistências e oportunidades de melhoria; Apoiar o acompanhamento das informações no sistema WM
 
 ### [Estagiário em Promoções](https://hyperativa.gupy.io/job/eyJqb2JJZCI6MTI5MDY5ODAsInNvdXJjZSI6ImluZGVlZCJ9)
 
@@ -526,22 +814,6 @@ RI mencionada no anúncio — conferir requisitos. Fontes: ciee.
 
 RELACOES INTERNACIONAIS Atividades de consultoria em gestão empresarial, exceto consultoria técnica específica Auxiliar as atividades de controle de área Auxiliar na apresentação de relatórios Auxiliar na área comercial
 
-### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6298665&acesso=VITRINE_VAGA)
-
-ELETROFRIGOR PORTE DEMAIS · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Administrativa Comércio varejista especializado de peças e acessórios para aparelhos eletroeletrônicos para uso doméstico, exceto informática e comunicação Acessar arquivos diversos e auxiliar na execução de rotinas da área Realizar atividades supervisionadas de aprendizado ao auxiliar na análise de relatórios Auxiliar na organização e recebimento de documentos
-
-### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6297531&acesso=VITRINE_VAGA)
-
-GAPAX FACILITIES · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Administrativa Serviços combinados para apoio a edifícios, exceto condomínios prediais Analisar documentos e planilhas Auxiliar no controle de planilhas Auxiliar a digitalizar e organizar documentos
-
 ### [Estágio em Marketing](https://ciee.app/login?codigoVaga=6297491&acesso=VITRINE_VAGA)
 
 VERTZ COMMERCE PERFORMANCE LTDA · RIO DE JANEIRO, RJ, Brasil · Não identificado
@@ -549,14 +821,6 @@ VERTZ COMMERCE PERFORMANCE LTDA · RIO DE JANEIRO, RJ, Brasil · Não identifica
 Área afim — confirmar se aceita RI. Fontes: ciee.
 
 Marketing Acessar a redação e a publicidade de conteúdo para fins em redes sociais Acompanhamento dos resultados das dinâmicas e atividades de inovação frente às áreas de negócios Acompanhamento e controle de demandas da área de negócios para o marketing Acompanhar a implementação e veiculação de campanhas de mídia
-
-### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6294156&acesso=VITRINE_VAGA)
-
-CRD - CENTRO DE REFERENCIA DIGITAL · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Administrativa Acessar arquivos diversos e auxiliar na execução de rotinas da área Acompanhamento de resultados e desenvolvimento de orçamentos Analisar o fluxo dos pedidos
 
 ### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6289866&acesso=VITRINE_VAGA)
 
@@ -573,30 +837,6 @@ TRINITY CONSULTORIA TRIBUTARIA LTDA · Rio de Janeiro, RJ, Brasil · Não identi
 Área afim — confirmar se aceita RI. Fontes: ciee.
 
 Administrativa Outras atividades de serviços prestados principalmente às empresas não especificadas anteriormente Acessar arquivos diversos e auxiliar na execução de rotinas da área Analisar documentos e planilhas Auxiliar na análise de fluxo de caixa
-
-### [Estágio em Economia](https://ciee.app/login?codigoVaga=6219055&acesso=VITRINE_VAGA)
-
-DATAPREV · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Economia Consultoria em tecnologia da informação Apoiar na elaboração de relatórios Atualizar banco de dados
-
-### [DMS LOG \| Ocean Operations Intern \| Operations](https://www.linkedin.com/jobs/view/4488981963)
-
-DMS LOGISTICS · Rio de Janeiro, Rio de Janeiro, Brazil · Híbrido
-
-RI mencionada no anúncio — conferir requisitos. Fontes: linkedin.
-
-…partir de 2028.2; Estar cursando graduação em Administração, Comércio Exterior, Relações Internacionais ou Defesa e Estratégia Internacional; Bons conhecimentos do Microsoft Office, principalmente Excel; Inglês intermediário alto a avançado - será testado; Interesse em freight forwarding e operações logísticas será um diferencial. Informações adicionais Na DMS respiramos inovação e somos fascinados por pessoas! Aqui temos plano de carreira e gest
-
-### [Estagiário de verão \| Summer Job VMB 2027](https://www.linkedin.com/jobs/view/4489045276)
-
-VMB Invest · Rio de Janeiro, Rio de Janeiro, Brazil · Não identificado
-
-RI mencionada no anúncio — conferir requisitos. Fontes: linkedin.
-
-…, Gestão Comercial, Gestão Financeira, Processos Gerenciais, Ciências Atuariais, Relações Internacionais ou correlatos; Disponibilidade para realizar estágio durante Janeiro e Fevereiro de segunda à sexta no Centro do Rio de Janeiro. Turno da aulas noturno ou possiblidade para trocar no curto prazo; Etapas do processo seletivo: Avaliação de currículo/LinkedIn Vídeo-entrevista Ligação com o RH Teste prático Entrevista presencial com o gestor da ár
 
 ### [PROGRAMA DE ESTÁGIO \| PRIMEIRA MILHA](https://interfreight.vagas.solides.com.br/vaga/953536?origem=indeed)
 
@@ -622,22 +862,6 @@ MJV Innovation · Rio de Janeiro, RJ, BR · Não identificado
 
 …ção da Vaga: \\Estamos buscando um\(a\) estagiário\(a\) para apoiar as atividades de marketing e comunicação relacionadas às soluções e iniciativas de Inteligência Artificial da MJV. Procuramos uma pessoa curiosa, comunicativa, organizada e, principalmente, com vontade de aprender e colocar a mão na massa. A oportunidade é voltada a estudantes que desejam desenvolver uma visão abrangente de marketing, participando de atividades que envolvem criação de
 
-### [Estágio em Marketing \(Vacinas\), 2026](https://jobs.gsk.com/gb/en/job/451344)
-
-GSK · Rio de Janeiro, RJ, BR · Híbrido
-
-Área afim — confirmar se aceita RI. Fontes: indeed.
-
-…ças e melhorar a saúde da população através de nossa oportunidade de Estágio em Marketing \(Vacinas\). Educação necessária: Cursando ensino superior em Marketing, Comunicação, Administração ou áreas afins com previsão de graduação a partir de Junho de 2028. Previsão de data de início: Janeiro de 2027 Data limite para inscrição: 22 de Novembro de 2026 Previsão da data de entrevista: Novembro de 2026 Buscando por uma real experiência de trabalho e po
-
-### [Estágio de Performance e Processos](https://equanimus.inhire.app/vagas/28b9bda9-a9be-4f1f-b393-e7f7c262920b/estagio-de-performance-e-processos?source=indeed)
-
-Equanimus · Remoto, BR · Remoto
-
-Área afim — confirmar se aceita RI. Fontes: indeed.
-
-…atividades utilizando ferramentas de Inteligência Artificial. Requisitos: Estar cursando Administração, Gestão, Engenharia de Produção, Sistemas de Informação, Ciência da Computação ou áreas correlatas; Conhecimentos básicos em metodologias ágeis, como Scrum ou Kanban; Excel ou Google Sheets em nível intermediário; Disponibilidade para atuar no período da tarde; Familiaridade com ferramentas de IA, como ChatGPT, Claude ou Gemini. Será um diferenc
-
 ### [FAPES - ESTÁGIO - ADMINISTRAÇÃO ECONOMIA ENGENHARIA OU AREAS CORRELATAS](https://buscas.taqe.com.br/vacancies/fapes-estagio-administracao-economia-engenharia-ou-areas-correlatas?jobid=v-6af5b009453ebcc1867787b3-u-6426e00ab5612764dfa9117a&source=Indeed)
 
 Ciee One Rio de Janeiro · Rio de Janeiro, RJ, BR · Não identificado
@@ -645,6 +869,14 @@ Ciee One Rio de Janeiro · Rio de Janeiro, RJ, BR · Não identificado
 Área afim — confirmar se aceita RI. Fontes: indeed.
 
 Descrição da vaga: O CIEE Rio busca estudantes de Administração Economia Engenharia ou áreas correlatas cursando entre 3º e 5º período para estágio na empresa FAPES com atuação na área Administrativa Financeira Local Centro - RJ Modalidade 4x presencial e 1x homeoffice Bolsa R 209600 Benefícios Auxílio transporte Auxílio Refeição R 84800 mensal Assistência Médica e Wellhub Gympass TotalPass e parceria com o SESC Cand
+
+### [ESTAGIÁRIO NA ÁREA DE ADMINISTRAÇÃO DE EMPRESAS - Barra da Tijuca - Sem experiência \(Super Estágios\)](https://www.jobbol.com.br/vaga/138630-estagiario-na-area-de-administracao-de-empresas?cidade=3243)
+
+Jobbol · Rio de Janeiro, RJ, BR · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: indeed.
+
+Agência de integração de estágio busca profissional Estagiário na área de Administração de Empresas em Rio de Janeiro \(Barra da Tijuca\). A Super Estágios é uma empresa especializada na gestão de programas de estágio, atuando na integração entre empresas, estudantes e instituições de ensino. Oferece serviços de recrutamento, seleção, administração e acompanhamento de estagiários, utilizando soluções tecnológicas para gerenciar os processos e
 
 ### [ESTAGIÁRIO NA ÁREA DE ADMINISTRAÇÃO - Centro - Sem experiência \(Nattasha Regina RH\)](https://www.jobbol.com.br/vaga/138371-estagiario-na-area-de-administracao?cidade=3243)
 
@@ -702,21 +934,13 @@ Arena Ipanema Hotel LTDA · Rio de Janeiro, RJ, BR · Não identificado
 
 Descrição do Posto de Trabalho O estagiário de Logística será responsável por apoiar nas operações diárias do departamento, contribuindo para o fluxo eficiente de mercadorias, controle de estoque, planejamento de transporte e organização de processos logísticos. Este cargo visa o aprendizado e a aplicação de conhecimentos técnicos na área de logística, com foco em otimizar processos e garantir o bom andamento das 
 
-### [ESTAGIÁRIO NA ÁREA DE LOGÍSTICA - Recreio dos Bandeirantes - Sem experiência \(Super Estágios\)](https://www.jobbol.com.br/vaga/137834-estagiario-na-area-de-logistica?cidade=3243)
-
-Jobbol · Rio de Janeiro, RJ, BR · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: indeed.
-
-Agência de Integração de Estágio busca profissional Estagiário na área de Logística em Rio de Janeiro \(Recreio dos Bandeirantes\). A Super Estágios é uma agência que integra empresas, estudantes e instituições de ensino, com o serviço de recrutamento, seleção e gestão dos programas de estágios com o permanente acompanhamento de todos os processos. A empresa é pioneira na implantação de um moderno modelo de gestão, alinhando tecnologia com a 
-
-### [ESTAGIÁRIO NA ÁREA DE LOGÍSTICA - Sem experiência \(DermoSec\)](https://www.jobbol.com.br/vaga/161840-estagiario-na-area-de-logistica?cidade=3243)
+### [ESTAGIÁRIO NA ÁREA DE LOGÍSTICA - Sem experiência \(DermoSec\)](https://www.jobbol.com.br/vaga/161840-estagiario-na-area-de-logistica?cidade=2163)
 
 Jobbol · Remoto, BR · Remoto
 
 Área afim — confirmar se aceita RI. Fontes: indeed.
 
-Cosméticos e cuidados pessoais busca profissional Estagiário na área de Logística em Rio de Janeiro. Na DermoSec, você encontrará um ambiente dinâmico e inovador, onde a paixão por cuidados com a pele se transforma em oportunidades de crescimento profissional. Com operações no Brasil, a empresa valoriza a criatividade e a colaboração, permitindo que cada colaborador contribua para o sucesso coletivo. Aqui, você terá acesso a treinamentos 
+Cosméticos e cuidados pessoais busca profissional Estagiário na área de Logística em Salvador. Na DermoSec, você encontrará um ambiente dinâmico e inovador, onde a paixão por cuidados com a pele se transforma em oportunidades de crescimento profissional. Com operações no Brasil, a empresa valoriza a criatividade e a colaboração, permitindo que cada colaborador contribua para o sucesso coletivo. Aqui, você terá acesso a treinamentos contín
 
 ### [Estágio em Mídias Sociais \| CRM \| Remoto](https://elifegroup.gupy.io/job/eyJqb2JJZCI6MTI4NTE0NDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
 
@@ -733,14 +957,6 @@ Elifegroup · Brasil · Remoto
 Área afim — confirmar se aceita RI. Fontes: gupy.
 
 …gas. Requisitos e qualificaçõesPré-requisitos:Estudantes do 2º ao 6º período da graduação em Administração, Marketing, Jornalismo, Publicidade e Propaganda, Relações Públicas, Ciências Sociais ou áreas correlatas;Disponibilidade para estagiar 6 horas por dia;Estrutura adequada para trabalho remoto;Interesse por redes sociais, comportamento do consumidor, tendências digitais e inteligência de mercado;Familiaridade ou interesse em ferramentas de in
-
-### [Estagiário\(a\) de Tecnologia — Administrativo de TI e Telefonia Móvel](https://gruposaltaedu.gupy.io/job/eyJqb2JJZCI6MTI4NTg5MjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-
-Grupo Salta Educação · Rio de Janeiro, Rio de Janeiro, Brasil · Presencial
-
-Área afim — confirmar se aceita RI. Fontes: gupy.
-
-…tuar no time de Suporte de TI do Grupo Salta, apoiando diretamente o Assistente Administrativo de TI. É a área que garante que os pagamentos de TI estejam em dia, que cada celular corporativo esteja registrado e configurado e que os chamados de telefonia sejam resolvidos no prazo. Se identificou? Venha fazer parte do nosso time!Responsabilidades e atribuições💡 Sua missão será:Apoiar o lançamento e o acompanhamento de pagamentos de TI no sistema d
 
 ### [Programa de Estágio Icatu Seguros 2027.1](https://99jobs.com/icatu-seguros/jobs/518242-programa-de-estagio-icatu-seguros-2027-1)
 
@@ -774,13 +990,13 @@ FEMA SECURITIZADORA S.A. · Rio de Janeiro, RJ, Brasil · Não identificado
 
 Administrativa Analisar documentos e planilhas Auxiliar nas rotinas administrativas Auxiliar no suporte administrativo e operacional
 
-### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6292450&acesso=VITRINE_VAGA)
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6292009&acesso=VITRINE_VAGA)
 
-DATAPREV · Rio de Janeiro, RJ, Brasil · Não identificado
+CRF-RJ · Rio de Janeiro, RJ, Brasil · Não identificado
 
 Área afim — confirmar se aceita RI. Fontes: ciee.
 
-Administrativa Consultoria em tecnologia da informação Acompanhar e atualizar as planilhas de controle das áreas Apoia na atualização de controles e sistema interno a conferir e revisar relatórios elaborados pela área
+Administrativa Atividades de fiscalização profissional Auxiliar nos levantamentos Fornecer suporte no atendimento telefônico Auxiliar nas rotinas administrativas
 
 ### [Estágio em Marketing](https://ciee.app/login?codigoVaga=6291557&acesso=VITRINE_VAGA)
 
@@ -862,14 +1078,6 @@ RI mencionada no anúncio — conferir requisitos. Fontes: indeed.
 
 …a essa vaga, você deve ter: Matrícula ativa em curso superior de Administração, Relações Internacionais, Engenharias ou áreas correlatas; Inglês fluente, oral e escrito, para interagir com o cliente e produzir materiais no idioma; Conhecimento em Microsoft PowerPoint para criar e formatar apresentações; Boa comunicação e habilidade para escrever textos claros e objetivos; Conhecimentos básicos de planilhas para organizar e analisar dados; Organiz
 
-### [FGV - ESTÁGIO - COMUNICAÇÃO SOCIAL JORNALISMO](https://buscas.taqe.com.br/vacancies/fgv-estagio-comunicacao-social-v2?jobid=v-6aea18758292bf6a99c89c22-u-6488593dd0d648118b65a663&source=Indeed)
-
-Ciee One Rio de Janeiro · Rio de Janeiro, RJ, BR · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: indeed.
-
-Descrição da vaga: Estamos em busca de estudantes de Comunicação Social com habilitação em Jornalismo a partir do 4º período para atuar no apoio à produção redação revisão e edição de conteúdos institucionais O estagiário também participará da atualização do portal institucional produção de conteúdos para revista podcast e canais digitais além de auxiliar no planejamento editorial e relacionamento com diferentes áreas d
-
 ### [Desenvolvedor Full Stack - Junior](https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTI4NDQ4NDksInNvdXJjZSI6ImluZGVlZCJ9)
 
 BIP · Remoto, BR · Remoto
@@ -948,15 +1156,7 @@ EQUIPOCLASS · Rio de Janeiro, RJ, Brasil · Não identificado
 
 Área afim — confirmar se aceita RI. Fontes: ciee.
 
-Administrativa Representantes comerciais e agentes do comércio de instrumentos e materiais odonto-médico-hospitalares Acessar arquivos diversos e auxiliar na execução de rotinas da área Auxiliar as áreas de suporte Auxiliar na elaboração de documentos diversos
-
-### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6288282&acesso=VITRINE_VAGA)
-
-SEA1 OFFSHORE DO BRASIL S.A. · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Administrativa Navegação de apoio marítimo Auxiliar no controle e organização de documentos Acompanhar a classificação e descrição de documentos Auxiliar em apuração de impostos
+Administrativa Representantes comerciais e agentes do comércio de instrumentos e materiais odonto-médico-hospitalares Auxiliar na área comercial Auxiliar no contato com clientes Auxiliar na prospecção de clientes
 
 ### [Estágio em Comunicação](https://ciee.app/login?codigoVaga=6287298&acesso=VITRINE_VAGA)
 
@@ -998,22 +1198,6 @@ Freitas, Leite e Avvad Advogados · Rio de Janeiro, Rio de Janeiro, Brazil · N�
 
 …ntas fazem parte do trabalho. Você vai integrar a equipe de Mercado de Capitais Internacional e aprender, na prática, como estruturas jurídicas brasileiras e estrangeiras se conectam ao mercado financeiro. O QUE VOCÊ VAI FAZER Aprender de perto como estruturas jurídicas de países diferentes se conectam. Na rotina da equipe, você vai: • Apoiar o contato com autoridades do mercado de capitais do Brasil, e de jurisdições estrangeiras como Estados Un
 
-### [Estágio em Marketing Digital, Conteúdo e Endomarketing](https://www.linkedin.com/jobs/view/4486320604)
-
-Zoom Entregas Rápidas · Rio de Janeiro, Rio de Janeiro, Brazil · Híbrido
-
-Área afim — confirmar se aceita RI. Fontes: linkedin.
-
-…rtalecer a comunicação interna e apoiar campanhas em parceria com as equipes de marketing, RH e comercial. Principais responsabilidades Redes sociais e produção de conteúdo Pesquisar tendências, formatos e o funcionamento de plataformas como TikTok, Instagram, Facebook, LinkedIn e Google. Planejar, em conjunto com a liderança, a linha editorial e o calendário de publicações. Escrever roteiros, gravar e editar vídeos para redes sociais e comunicaç
-
-### [Estágio em Finanças](https://jobs.quickin.io/hyper/jobs/6ae2011b3cade40013d5a98e?src=Indeed)
-
-hyper · Rio de Janeiro, RJ, BR · Híbrido
-
-Área afim — confirmar se aceita RI. Fontes: indeed.
-
-Quem somos? De forma geral, somos um grupo de negócios. Formado por times multidisciplinares com soluções empresariais em Gestão, Marketing e Tecnologia. Nosso Propósito é criar recursos para escalar empresas. Nosso ambiente é dinâmico e inovador, sempre em busca de novas oportunidades de crescimento. Estamos em busca de um\(a\) estagiário\(a\) para o nosso time financeiro. Responsabilidades: Controle de Contas a Pagar, Contas a Receber através do si
-
 ### [Analista Sênior de Inteligência de Negócios e Performance de Portfólio - PER](https://gruporeal.gupy.io/job/eyJqb2JJZCI6MTI4MjgwNDcsInNvdXJjZSI6ImluZGVlZCJ9)
 
 Grupo Real · Remoto, BR · Remoto
@@ -1030,22 +1214,6 @@ Bemobi · Rio de Janeiro, RJ, BR · Híbrido
 
 …ada vez mais organizadas, seguras e eficientes Requisitos e qualificações Estar cursando Administração, Engenharia de Produção, Gestão de Processos, Gestão Financeira, Economia ou áreas correlatas ; Ser uma pessoa organizada e atenta aos detalhes ; Ter cuidado e senso de responsabilidade com as informações tratadas; Ter boa comunicação e facilidade para interagir com diferentes pessoas e áreas ; Ter iniciativa para buscar informações e tirar dúvi
 
-### [SERVIER - ESTÁGIO - ADMINISTRAÇÃO OU DIREITO](https://buscas.taqe.com.br/vacancies/servier-estagio-administracao-ou-direito?jobid=v-6ad28b4479325d09bb958e74-u-68b0567ecfef1f3142fde684&source=Indeed)
-
-Ciee One Rio de Janeiro · Rio de Janeiro, RJ, BR · Presencial
-
-Área afim — confirmar se aceita RI. Fontes: indeed.
-
-… chance /ppbr/ppO CIEE RIO em parceria com a SERVIER buscam Estudantes de strongAdministração ou Direito cursando a partir do 3° período para Estágio com atuação na área de Compliance/strong/ppO estágio será no modelo presencial das 8h30 às 15h30 e acontecerá em Jacarepaguá/RJ/ppbr/ppBolsa-auxílio strongR170000/strong/ppA empresa também oferecestrong Plano de Saúdenbsp;Plano Odontológico Seguro de Vida Bolsa Natalina Auxílio Refeição R6000 por di
-
-### [TBG - ESTÁGIO - ADMINISTRAÇÃO OU CIÊNCIAS CONTÁBEIS](https://buscas.taqe.com.br/vacancies/tbg-estagio-administracao-e-ciencias-contabeis?jobid=v-6ad2848bc5cefe976b375eab-u-64418305abcfdd7ef3d7aedf&source=Indeed)
-
-Ciee One Rio de Janeiro · Rio de Janeiro, RJ, BR · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: indeed.
-
-…/strong em parceria comstrong TBG/strong busca estudantes cursando do strong de ADMINISTRAÇÃO ou CIÊNCIAS CONTÁBEIS/strong a partir do 4º período com disponibilidade para estagiar 6 horas por dia Grade Horária: 30 horas Semanais e 2 folgas Semanais Atividades: Apoio na revisão das fichas de controles internos;,Apoio na gestão do cadastro de partes relacionadas;,Apoio no ciclo de avaliação de controles internos.. Requisitos: Cursando nível superio
-
 ### [Estágio em Análise de Dados Financeiros](https://enterpriserh.pandape.com.br/Detail/3859141?ov=5&xtor=AL-366332663&source=Indeed)
 
 Enterpriserh · Betim, MG, BR · Remoto
@@ -1054,14 +1222,6 @@ Enterpriserh · Betim, MG, BR · Remoto
 
 …lizados, garantindo a qualidade e a organização dos dados. Requisitos: Cursando graduação em Administração, Economia, Ciências Contábeis, Engenharia, Matemática, Estatística ou áreas correlatas. Conhecimento Intermediário/Avançado em Excel; Conhecimento em Power BI será considerado um diferencial. Escolaridade Mínima: Ensino Superior Formação desejada: Administração de empresas, Ensino Superior Economia, Ensino Superior Auxilio Home-Office 130,11
 
-### [ESTÁGIO - MARKETING RGM - JPGA](https://programadeestagiokoandina.gupy.io/job/eyJqb2JJZCI6MTI3OTkyNzQsInNvdXJjZSI6ImluZGVlZCJ9)
-
-Coca Cola Andina · Rio de Janeiro, RJ, BR · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: indeed.
-
-A sua missão será atuar na área de Marketing. Responsabilidades e atribuições Como será o seu dia-a-dia: Apoiar o controle e acompanhamento de despesas da área, auxiliando na análise de gastos e identificação de oportunidades de otimização. Auxiliar na elaboração e atualização de relatórios gerenciais, garantindo a organização e confiabilidade das informações. Contribuir para a melhoria dos processos d
-
 ### [Estagiário Administrativo](https://winnerrh.gupy.io/job/eyJqb2JJZCI6MTI4MTQyMzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
 
 Winner RH · Rio de Janeiro, Rio de Janeiro, Brasil · Híbrido
@@ -1069,14 +1229,6 @@ Winner RH · Rio de Janeiro, Rio de Janeiro, Brasil · Híbrido
 Área afim — confirmar se aceita RI. Fontes: gupy.
 
 …ira\). Interesse por temas de matriz energética, inovação, transição ecológica e relações institucionais;Inglês fluente ou avançado \(leitura, escrita e conversação;Domínio intermediário a avançado do Pacote Office / Google Workspace \(especialmente Excel/Planilhas para análise de dados e PowerPoint para apresentações executivas\)Informações adicionaisBolsa Auxílio: R$1.700,00Benefícios: VT
-
-### [Estagiário\(a\) de Planejamento Financeiro - Rio de Janeiro](https://rioenergy.gupy.io/job/eyJqb2JJZCI6MTI3OTY0NzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-
-Rio Energy · Rio de Janeiro, Rio de Janeiro, Brasil · Presencial
-
-Área afim — confirmar se aceita RI. Fontes: gupy.
-
-Apoiará a área de Planejamento Financeiro nas rotinas de fechamento mensal, acompanhamento de Realizado x Orçado, atualização de bases e relatórios gerenciais, organização de arquivos de orçamento e estimativas, bem como no suporte operacional aos sistemas de planejamento. Atua na consolidação e conferência de informações financeiras, na preparação de materiais para acompanhamento de resultados e n
 
 ### [ESTAGIARIO DE RECURSOS HUMANOS](https://gruporomabrasil.gupy.io/job/eyJqb2JJZCI6MTI3NjAyNTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
 
@@ -1094,14 +1246,6 @@ Grupo Roma Brasil · Rio de Janeiro, Rio de Janeiro, Brasil · Presencial
 
 Administrativa Acessar arquivos diversos e auxiliar na execução de rotinas da área Acompanhar a liberação de notas fiscais de veiculação para faturamento e contas a pagar Auxiliar nas rotinas de contas a pagar e a receber
 
-### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6283934&acesso=VITRINE_VAGA)
-
-CRD - CENTRO DE REFERENCIA DIGITAL · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Administrativa Acompanhar o atendimento ao cliente Auxiliar no controle de notas fiscais ou documentos Realizar atividade supervisionada de aprendizado ao auxiliar na emissão de notas fiscais
-
 ### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6283905&acesso=VITRINE_VAGA)
 
 CENTRO EDUCACIONAL CULTIVANDO O FUTURO · Rio de Janeiro, RJ, Brasil · Não identificado
@@ -1109,30 +1253,6 @@ CENTRO EDUCACIONAL CULTIVANDO O FUTURO · Rio de Janeiro, RJ, Brasil · Não ide
 Área afim — confirmar se aceita RI. Fontes: ciee.
 
 Administrativa Educação infantil - pré-escola Acessar arquivos diversos Acessar arquivos diversos e auxiliar na execução de rotinas da área Acessar arquivos diversos e distinguir o status de relevância
-
-### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6283777&acesso=VITRINE_VAGA)
-
-AJMARQUES SEGURANCA DO TRABALHO LTDA · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Administrativa Outras atividades profissionais, científicas e técnicas não especificadas anteriormente Apoiar a área de suporte administrativo Atuar no atendimento telefônico ao cliente Auxiliar no suporte administrativo e operacional
-
-### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6283743&acesso=VITRINE_VAGA)
-
-AJMARQUES SEGURANCA DO TRABALHO LTDA · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Administrativa Outras atividades profissionais, científicas e técnicas não especificadas anteriormente Apoiar a área de suporte administrativo Atuar no atendimento telefônico ao cliente Auxiliar no suporte administrativo e operacional
-
-### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6282630&acesso=VITRINE_VAGA)
-
-ASAS · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Administrativa Atividades de organizações associativas ligadas à cultura e à arte Atualizar planilhas de controle Auxiliar nas rotinas de contas a pagar e a receber Apoiar na conciliação bancária
 
 ### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6282575&acesso=VITRINE_VAGA)
 
@@ -1142,30 +1262,6 @@ SUPERMERCADOS FEIRA NOVA · Rio de Janeiro, RJ, Brasil · Não identificado
 
 Administrativa Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios - supermercados Acessar arquivos diversos e auxiliar na execução de rotinas da área Auxiliar no acompanhamento dos registros e relatórios de ponto eletrônico Realizar o suporte de processo de admissão
 
-### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6282490&acesso=VITRINE_VAGA)
-
-CRD - CENTRO DE REFERENCIA DIGITAL · RIO DE JANEIRO, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Administrativa Acompanhar o atendimento ao cliente Auxiliar na geração de base para ações de CRM Auxiliar as áreas nas burocracias de atendimento à força de vendas Acompanhar relatórios e planilhas
-
-### [Estágio em Marketing](https://ciee.app/login?codigoVaga=6282285&acesso=VITRINE_VAGA)
-
-BARRINHAS COMERCIO IMPORTACAO DE BEBIDAS E CEREAIS LTDA · RIO DE JANEIRO, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Marketing Comércio atacadista de produtos alimentícios em geral Acompanhar a criação de materiais para clientes Acompanhar a elaboração de planos de conteúdo Acompanhar e auxiliar a elaboração de apresentações em PowerPoint Auxiliar na criação de relatórios de campanhas
-
-### [Estágio em Marketing](https://ciee.app/login?codigoVaga=6282260&acesso=VITRINE_VAGA)
-
-BARRINHAS COMERCIO IMPORTACAO DE BEBIDAS E CEREAIS LTDA · RIO DE JANEIRO, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Marketing Comércio atacadista de produtos alimentícios em geral Acompanhar a elaboração de planos de conteúdo Acompanhar pedido de material para o departamento Ajudar na elaboração e divulgação de campanhas e peças publicitárias, envolvendo ações de criação e produção Fazer o cronograma semanal das gravações que deverão ser feitas pela equipe de vídeo Auxiliar na cria
-
 ### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6282195&acesso=VITRINE_VAGA)
 
 ECOEMBALA · Rio de Janeiro, RJ, Brasil · Não identificado
@@ -1173,14 +1269,6 @@ ECOEMBALA · Rio de Janeiro, RJ, Brasil · Não identificado
 Área afim — confirmar se aceita RI. Fontes: ciee.
 
 Administrativa Comércio atacadista de embalagens Auxiliar na emissão de documentos Auxiliar no controle de notas fiscais ou documentos Realizar o acompanhamento de pendências de documentos funcionais e/ou contratos, pipeline etc
-
-### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6281957&acesso=VITRINE_VAGA)
-
-SUPERMERCADOS FEIRA NOVA · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Administrativa Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios - supermercados Auxiliar no acompanhamento dos registros e relatórios de ponto eletrônico Realizar o suporte de processo de admissão Prestar suporte nas demais atividades da área
 
 ### [Estágio em Marketing](https://ciee.app/login?codigoVaga=6280983&acesso=VITRINE_VAGA)
 
@@ -1270,14 +1358,6 @@ CENTRAL 24 HORAS · Rio de Janeiro, RJ, Brasil · Não identificado
 
 Administrativa Atividades de teleatendimento Auxiliar na matrícula de alunos Conduzir orientação aos estudantes cadastrados sobre serviços e procedimentos Realizar atividade supervisionada de aprendizado ao atualizar cadastro no sistema
 
-### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6259408&acesso=VITRINE_VAGA)
-
-CRD - CENTRO DE REFERENCIA DIGITAL · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Administrativa Auxiliar no atendimento de emissão de nota fiscal eletrônica Auxiliar no controle de entrada de notas fiscais de ativos Compor com o auxílio nos pagamentos das notas fiscais e boletos
-
 ### [Estágio em Comunicação](https://ciee.app/login?codigoVaga=6258433&acesso=VITRINE_VAGA)
 
 GOLDIE JOIAS · RIO DE JANEIRO, RJ, Brasil · Não identificado
@@ -1293,14 +1373,6 @@ DFINI · Rio de Janeiro, RJ, Brasil · Não identificado
 Área afim — confirmar se aceita RI. Fontes: ciee.
 
 Comunicação Conduzir o auxilio na manutenção de websites Esclarecer duvidas dos clientes sobre produtos e serviços. Fazer divulgação da empresa em sites e blogs Planejar material para atualização diária do site Auxiliar na produção de conteúdo para redes sociais
-
-### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6245031&acesso=VITRINE_VAGA)
-
-CENTRO MEDICO RHK LTDA · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Administrativa Atividade médica ambulatorial com recursos para realização de exames complementares Acessar arquivos diversos e auxiliar na execução de rotinas da área Acompanhamento e pagamento de notas fiscais e acompanhamento orçamentário Auxiliar no controle de planilhas
 
 ### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6243967&acesso=VITRINE_VAGA)
 
@@ -1318,14 +1390,6 @@ SUPER LABEL · Rio de Janeiro, RJ, Brasil · Não identificado
 
 Administrativa Impressão de material para uso publicitário Acessar arquivos diversos Acessar arquivos diversos e auxiliar na execução de rotinas da área Acessar arquivos diversos e distinguir o status de relevância
 
-### [Estágio em Comunicação](https://ciee.app/login?codigoVaga=6241600&acesso=VITRINE_VAGA)
-
-FRIVEL CORRESPONDENTE BANCARIO E REFORMAS EM GERAL LTDA · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Comunicação Correspondentes de instituições financeiras Acompanhar publicações em redes sociais Atuar em pesquisa na Internet Auxiliar na criação de projetos de comunicação visual
-
 ### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6240415&acesso=VITRINE_VAGA)
 
 CRD - CENTRO DE REFERENCIA DIGITAL · Rio de Janeiro, RJ, Brasil · Não identificado
@@ -1341,14 +1405,6 @@ ESPANDI · Rio de Janeiro, RJ, Brasil · Não identificado
 Área afim — confirmar se aceita RI. Fontes: ciee.
 
 Administrativa Atividades de apoio à educação, exceto caixas escolares Auxiliar nas rotinas administrativas Realizar atividades supervisionadas de aprendizado ao organizar documentos, prontuários e/ou registros diversos Realizar o atendimento e orientação ao cliente/paciente Realizar o controle de planilhas Auxiliar em atividades do setor
-
-### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6234286&acesso=VITRINE_VAGA)
-
-CRD - CENTRO DE REFERENCIA DIGITAL · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Administrativa Auxiliar nas rotinas administrativas do setor Elaborar documentos, relatórios, planilhas e formulários diversos Organizar a documentação do processo de admissão dos colaboradores contratados
 
 ### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6233962&acesso=VITRINE_VAGA)
 
@@ -1406,46 +1462,6 @@ EXAME RAPIDO INTEMEDIACAO DIGITAL TECNOLOGIA E MARKETING EM SAUDE LTDA · Rio de
 
 Marketing Treinamento em desenvolvimento profissional e gerencial Analisar veículos de comunicação Atuar no suporte em edição de vídeos Auxiliar nas pesquisas de referencias Auxiliar no acompanhamento de entrevistas e de gravação de vídeos Fazer pesquisas na internet
 
-### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6214755&acesso=VITRINE_VAGA)
-
-CRD - CENTRO DE REFERENCIA DIGITAL · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Administrativa Acessar arquivos diversos e auxiliar na execução de rotinas da área Auxiliar na elaboração de relatórios Auxiliar no suporte administrativo e operacional
-
-### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6212659&acesso=VITRINE_VAGA)
-
-PRA LOG TRANSPORTES E SERVICOS · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Administrativa Transporte rodoviário de carga, exceto produtos perigosos e mudanças, municipal. Atualizar sistemas de controle Auxiliar na organização de documentos Auxiliar nas atividades administrativas do setor Auxiliar no controle de planilhas Auxiliar na elaboracao de relatorios
-
-### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6206655&acesso=VITRINE_VAGA)
-
-PRA LOG TRANSPORTES E SERVICOS · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Administrativa Transporte rodoviário de carga, exceto produtos perigosos e mudanças, municipal. Atualizar sistemas de controle Auxiliar nas atividades administrativas do setor Auxiliar no controle de planilhas Auxiliar na elaboracao de relatorios Auxiliar na organização de documentos
-
-### [Estágio em Comunicação](https://ciee.app/login?codigoVaga=6205457&acesso=VITRINE_VAGA)
-
-ZUL · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Comunicação Comércio varejista de artigos do vestuário e acessórios Acompanhar o planejamento estratégico de mídias sociais Acompanhar publicações em redes sociais Auxiliar na edição de vídeos Auxiliar no gerenciamento de mídias sociais Realizar o acompanhamento de publicações em redes sociais Auxiliar no atendimento ao cliente
-
-### [Estágio - Rio de Janeiro](https://amchamcarreiras.gupy.io/job/eyJqb2JJZCI6MTI1MTk5NTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-
-Amcham Carreiras · Rio de Janeiro, Rio de Janeiro, Brasil · Híbrido
-
-RI mencionada no anúncio — conferir requisitos. Fontes: gupy.
-
-…atrocínio.Requisitos e qualificações Cursando ensino superior em Administração, Relações Internacionais, Comunicação Social, Publicidade e Propaganda, Marketing ou áreas correlatas;Conhecimento intermediário em Excel e familiaridade com o Pacote Office;Inglês intermediário;Conhecimento em Canva;Familiaridade com redes sociais e interesse pela produção de conteúdos e materiais visuais;Disponibilidade para atuar em modelo híbrido, sendo 3 dias pres
-
 ### [Estágio em Supply Chain \(Projects & Innovation\) - Vaga Afirmativa p/pessoas pretas, pardas e/ou indígenas](https://bat.gupy.io/job/eyJqb2JJZCI6MTI3MDkwMTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
 
 BAT Brasil · Rio de Janeiro, Rio de Janeiro, Brasil · Híbrido
@@ -1461,30 +1477,6 @@ DMS Logistics · Rio de Janeiro, Rio de Janeiro, Brasil · Presencial
 RI mencionada no anúncio — conferir requisitos. Fontes: gupy.
 
 … partir de 2028.1;Estar cursando graduação em Administração, Comércio Exterior, Relações Internacionais, Defesa, Estratégia Internacional ou áreas afins;Conhecimentos do Microsoft Office;Inglês intermediário alto a avançado;Interesse em freight forwarding e operações logísticas será um diferencial.Informações adicionaisNa DMS respiramos inovação e somos fascinados por pessoas! Aqui temos plano de carreira e gestão do desempenho, com oportunidades
-
-### [Estágio em Trade Marketing — Canal Varejo / RJ](https://vagasdermage.gupy.io/job/eyJqb2JJZCI6MTI3ODQ0ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-
-Dermage · Rio de Janeiro, Rio de Janeiro, Brasil · Presencial
-
-Área afim — confirmar se aceita RI. Fontes: gupy.
-
-…ibuição de materiais.Apoiar o time de varejo nas demandas operacionais de Trade Marketing.Elaborar apresentações mensais em PowerPoint ou Canva com os registros e destaques das ações implementadas no período.Requisitos e qualificaçõesEnsino superior em andamento em Marketing, Publicidade e Propaganda, Administração ou áreas correlatas.Conhecimento de Canva, PowerPoint e Excel.Organização, atenção aos detalhes, boa comunicação e facilidade para tr
-
-### [Programa de Estágio - Comercial - Rio de Janeiro](https://genteraizen.gupy.io/job/eyJqb2JJZCI6MTI3NzE1ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-
-Raízen · Rio de Janeiro, Rio de Janeiro, Brasil · Híbrido
-
-Área afim — confirmar se aceita RI. Fontes: gupy.
-
-…de negócios que começa com o cultivo da cana-de-açúcar até chegar na produção e comercialização de etanol, açúcar e bioenergia.Atuamos ainda – sob licença da marca Shell – na distribuição de combustíveis, lubrificantes e outras especialidades no Brasil, além de operações de refino na Argentina e distribuição de derivados de combustíveis e lubrificantes na Argentina e no Paraguai.Se identificou?Estamos em busca de Estagiário para atuar no time de 
-
-### [Estágio em Governança de Pagamentos](https://bemobi.gupy.io/job/eyJqb2JJZCI6MTI2ODA5NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-
-Bemobi · Rio de Janeiro, Rio de Janeiro, Brasil · Híbrido
-
-Área afim — confirmar se aceita RI. Fontes: gupy.
-
-… cada vez mais organizadas, seguras e eficientesRequisitos e qualificaçõesEstar cursando Administração, Engenharia de Produção, Gestão de Processos, Gestão Financeira, Economia ou áreas correlatas;Ser uma pessoa organizada e atenta aos detalhes;Ter cuidado e senso de responsabilidade com as informações tratadas;Ter boa comunicação e facilidade para interagir com diferentes pessoas e áreas;Ter iniciativa para buscar informações e tirar dúvidas qua
 
 ### [Estágio em Marketing e Vendas \| Pesados Online](https://bmchyundai.gupy.io/job/eyJqb2JJZCI6MTI3Nzk5NDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
 
@@ -1542,38 +1534,6 @@ Nice Recrutamento e seleção. · Belo Horizonte, MG, BR · Remoto
 
 …ilidades: Horário: 6hs Nível: Estágio Regime de contratação: Estágio ESTÁGIO EM MARKETING E CONTEÚDO DIGITAL- Clínica de Estética Bairro Santo Agostinho/BH ATIVIDADES: Apoiar o planejamento e execução do calendário de conteúdo; Acompanhar e organizar a produção de Reels, Stories e Carrosséis; Criar e adaptar peças utilizando a identidade visual já estabelecida; Produzir conteúdos de antes e depois; Organizar capas e manter o feed visualmente harm
 
-### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6278351&acesso=VITRINE_VAGA)
-
-CRD - CENTRO DE REFERENCIA DIGITAL · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Administrativa Auxiliar na digitação de documentos Acompanhar as demandas do setor Auxiliar na execução de rotinas da área
-
-### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6278180&acesso=VITRINE_VAGA)
-
-COSMOPOLITAN ENTRETENIMENTO E PARTICIPACOES S.A · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Administrativa Artes cênicas, espetáculos e atividades complementares não especificadas anteriormente Acessar arquivos diversos e auxiliar na execução de rotinas da área Analisar propostas de fornecedores Auxiliar na área comercial Auxiliar na confecção e elaboração de propostas e contratos comerciais para clientes Apoiar na elaboração de relatórios e documentos admin
-
-### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6277922&acesso=VITRINE_VAGA)
-
-SERVPLUS SERVICOS E CORRETAGEM DE SEGUROS LTDA · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Administrativa Corretores e agentes de seguros, de planos de previdência complementar e de saúde Acessar arquivos diversos e auxiliar na execução de rotinas da área Acompanhar contratos e processos Atuar no atendimento telefônico ao cliente
-
-### [Estágio Relações Internacionais](https://apply.workable.com/j/A3B5FD5838)
-
-Belmond · Rio de Janeiro, RJ, BR · Não identificado
-
-RI mencionada no anúncio — conferir requisitos. Fontes: indeed.
-
-ESTÁGIO - ESTUDANTES DE RELAÇÕES INTERNACIONAIS Inicie sua jornada na hotelaria de luxo em um dos hotéis mais icônicos do mundo. O Copacabana Palace , a Belmond Hotel, reconhecido entre os melhores hotéis do mundo pelo The World’s 50 Best Hotels 2026 , está com oportunidades abertas para quem deseja encantar, aprender e crescer em um ambiente de excelência. O QUE VOCÊ IRÁ APRENDER E VIVENCIA
-
 ### [Programa de Estágio - Comercial - Rio de Janeiro](https://genteraizen.gupy.io/job/eyJqb2JJZCI6MTI3NzE1ODIsInNvdXJjZSI6ImluZGVlZCJ9)
 
 RAÍZEN · Rio de Janeiro, RJ, BR · Não identificado
@@ -1589,6 +1549,14 @@ bmc hyundai · Remoto, BR · Remoto
 Área afim — confirmar se aceita RI. Fontes: indeed.
 
 …oas de diferentes níveis de senioridade e áreas; E quais as funções? Estágio em Marketing e Vendas \| Pesados Online Principais atividades Apoiar a captação de novos anunciantes e a ampliação do estoque de máquinas do Pesados Online; Desenvolver ações comerciais para atrair proprietários e empresas interessadas em vender seus equipamentos; Apoiar a prospecção de clientes, anunciantes e novas oportunidades de negócios; Promover o engajamento do tim
+
+### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6271697&acesso=VITRINE_VAGA)
+
+RUBBERTEC · Rio de Janeiro, RJ, Brasil · Não identificado
+
+Área afim — confirmar se aceita RI. Fontes: ciee.
+
+Administrativa Auxiliar no atendimento a clientes e fornecedores Conduzir a organização de documentos Receber , atender e orientar clientes internos e externos Auxiliar no acompanhamento de planilhas e controle do setor Auxiliar no setor administrativo
 
 ### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6270244&acesso=VITRINE_VAGA)
 
@@ -1614,14 +1582,6 @@ VERTICE SERVICOS DE ENGENHARIA LTDA · Rio de Janeiro, RJ, Brasil · Não identi
 
 Marketing Construção de edifícios Planejar estratégias de marketing Planejar mapas de mídia Atender ao cliente
 
-### [Estágio Comercial \(Área de Operações\)](https://www.linkedin.com/jobs/view/4476881346)
-
-Monte Carlo Joias · Rio de Janeiro, Rio de Janeiro, Brazil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: linkedin.
-
-Descrição da vaga Buscamos pessoas comunicativas, determinadas, que gostem de gente e tenham ambição de crescer junto com uma das maiores joalherias do país. Responsabilidades e atribuições Responsável pelo acompanhamento e análise dos principais indicadores \(KPIs\) da área. Analisar dados e números para entender o desempenho das lojas e apoiar na tomada de decisões. Montar e divulgar reports de indicadores de venda de loja. Apoiar no acompanhamen
-
 ### [Estágio em Administrativa](https://ciee.app/login?codigoVaga=6257599&acesso=VITRINE_VAGA)
 
 CRD - CENTRO DE REFERENCIA DIGITAL · Rio de Janeiro, RJ, Brasil · Não identificado
@@ -1638,14 +1598,6 @@ N1 GOALKEEPER GLOVES BRASIL EIRELI · Rio de Janeiro, RJ, Brasil · Não identif
 
 Administrativa Comércio varejista de artigos esportivos Acessar arquivos diversos e auxiliar na execução de rotinas da área Ajustar a planilha de controle Analisar documentos e planilhas
 
-### [Estágio em Marketing](https://ciee.app/login?codigoVaga=6249323&acesso=VITRINE_VAGA)
-
-PRISMA ATACADO LTDA · Rio de Janeiro, RJ, Brasil · Não identificado
-
-Área afim — confirmar se aceita RI. Fontes: ciee.
-
-Marketing Comércio atacadista de ferragens e ferramentas Auxiliar a elaboração de documentos, planilhas e apresentações Auxiliar na criação de conteúdos para as redes sociais Oferecer suporte às atividades de marketing relacionadas ao posicionamento de preços e produtos, CRM e comunicação de marketing
-
 ### [Estágio em Marketing](https://ciee.app/login?codigoVaga=6249059&acesso=VITRINE_VAGA)
 
 RTT TELECOM · Rio de Janeiro, RJ, Brasil · Não identificado
@@ -1661,11 +1613,3 @@ CONEXAO RIO TELECOMUNICACOES LTDA · Rio de Janeiro, RJ, Brasil · Não identifi
 Área afim — confirmar se aceita RI. Fontes: ciee.
 
 Marketing Serviços de comunicação multimídia - SCM Auxiliar no atendimento ao cliente Fazer atendimento ao cliente Auxiliar na execução de rotinas da área
-
-### [Wealth Management - Client Account Manager Internship \(Rio de Janeiro\)](https://www.linkedin.com/jobs/view/4434186890)
-
-UBS · Rio de Janeiro, Rio de Janeiro, Brazil · Não identificado
-
-RI mencionada no anúncio — conferir requisitos. Fontes: linkedin.
-
-Job Type Part Time Job Reference # 340548BR City Rio de Janeiro Key Responsibilities Are you a communicative person who would like to help us to enhance our client experience? We’re looking for a Client Account Manager to: assist client daily requests in an agile and efficient manner control the repapering process and all documents required for an account operation coordinate demands between key stakeholders to provide ensure the quality of clien
