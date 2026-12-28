@@ -1,50 +1,674 @@
 {
-  "checkedAt": "2026-12-21T21:10:02.551330+00:00",
+  "checkedAt": "2026-12-28T22:41:56.685281+00:00",
   "engine": "Fontes públicas + LinkedIn e Indeed via JobSpy",
   "partial": false,
   "health": [
     {
       "board": "gupy",
       "ok": true,
-      "listed": 223,
-      "matches": 31,
-      "note": "1 busca(s), 223 resultado(s), 31 candidato(s) ao painel.",
+      "listed": 222,
+      "matches": 32,
+      "note": "1 busca(s), 222 resultado(s), 32 candidato(s) ao painel.",
       "error": null
     },
     {
       "board": "99jobs",
       "ok": true,
-      "listed": 3,
-      "matches": 1,
-      "note": "1 busca(s), 3 resultado(s), 1 candidato(s) ao painel.",
+      "listed": 4,
+      "matches": 2,
+      "note": "1 busca(s), 4 resultado(s), 2 candidato(s) ao painel.",
       "error": null
     },
     {
       "board": "ciee",
       "ok": true,
-      "listed": 1423,
-      "matches": 89,
-      "note": "1 busca(s), 1423 resultado(s), 89 candidato(s) ao painel.",
+      "listed": 1238,
+      "matches": 74,
+      "note": "1 busca(s), 1238 resultado(s), 74 candidato(s) ao painel.",
       "error": null
     },
     {
       "board": "linkedin",
       "ok": false,
-      "listed": 140,
-      "matches": 17,
-      "note": "15 busca(s), 140 resultado(s), 17 candidato(s) ao painel.",
-      "error": "LinkedIn: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=est%C3%A1gio+comercial&location=Rio+de+Janeiro%2C+Brazil&distance=5&pageNum=0&start=0 (Caused by ResponseError('too many 429 error responses'))"
+      "listed": 19,
+      "matches": 5,
+      "note": "2 busca(s), 19 resultado(s), 5 candidato(s) ao painel.",
+      "error": "LinkedIn: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=est%C3%A1gio+rela%C3%A7%C3%B5es+internacionais&location=Brazil&distance=5&f_WT=2&pageNum=0&start=9 (Caused by ResponseError('too many 429 error responses'))"
     },
     {
       "board": "indeed",
       "ok": true,
-      "listed": 452,
-      "matches": 112,
-      "note": "26 busca(s), 452 resultado(s), 112 candidato(s) ao painel.",
+      "listed": 449,
+      "matches": 89,
+      "note": "26 busca(s), 449 resultado(s), 89 candidato(s) ao painel.",
       "error": null
     }
   ],
   "jobs": [
+    {
+      "url": "https://wilsonsons.gupy.io/job/eyJqb2JJZCI6MTMwNzkzMTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+      "board": "gupy",
+      "sources": [
+        "gupy"
+      ],
+      "sourceUrls": [
+        "https://wilsonsons.gupy.io/job/eyJqb2JJZCI6MTMwNzkzMTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+      ],
+      "title": "[Agencia Marítima] Estagio - Adm Financeiro | Rio de Janeiro - RJ",
+      "company": "Wilson Sons",
+      "city": "Rio de Janeiro, Rio de Janeiro, Brasil",
+      "state": "",
+      "mode": "hybrid",
+      "relevance": "Área afim — confirmar se aceita RI",
+      "compatibility": "related",
+      "deadline": null,
+      "published": "2026-12-28T19:17:40.896Z",
+      "evidence": "…s e financeiras do negócio;Organizar e controlar documentos;Atualizar materiais financeiros do negócio;Atualizar cadastros de clientes;Atualizar procurações;Enviar report semanal de faturamento;Acompanhamento de indicadores estratégicos; Gerar relatórios para demais áreas do negócio;Atualizar o acompanhamento mensal das metas dos gestores;Auxiliar em demais demandas solicitadas.Requisitos e qualificaçõesO que você precisa para participar: Cursand",
+      "firstSeen": "2026-12-28T22:41:56.685281+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
+      "searchScopes": [
+        "public"
+      ]
+    },
+    {
+      "url": "https://cnaidiomas.gupy.io/job/eyJqb2JJZCI6MTMwNzY2MTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+      "board": "gupy",
+      "sources": [
+        "gupy"
+      ],
+      "sourceUrls": [
+        "https://cnaidiomas.gupy.io/job/eyJqb2JJZCI6MTMwNzY2MTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+      ],
+      "title": "Estágio em Rotina Escolar - Tijuca Saens Pena",
+      "company": "CNA Idiomas",
+      "city": "Rio de Janeiro, Rio de Janeiro, Brasil",
+      "state": "",
+      "mode": "on-site",
+      "relevance": "Área afim — confirmar se aceita RI",
+      "compatibility": "related",
+      "deadline": null,
+      "published": "2026-12-28T12:13:17.733Z",
+      "evidence": "…os stories das redes sociais da escola.Requisitos e qualificaçõesEstar cursando Graduação em Administração, Gestão Comercial ou áreas afins;Desejável experiência prévia em atendimento ao cliente, preferencialmente em ambientes educacionais ou escolas de cursos livres;Desejável conhecimento em rotinas administrativas e financeiras, incluindo recebimento de pagamentos, controle de caixa e emissão de documentos;Familiaridade com ferramentas de pacot",
+      "firstSeen": "2026-12-28T22:41:56.685281+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
+      "searchScopes": [
+        "public"
+      ]
+    },
+    {
+      "url": "https://dmslog.gupy.io/job/eyJqb2JJZCI6MTI5MzgxMjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+      "board": "gupy",
+      "sources": [
+        "gupy"
+      ],
+      "sourceUrls": [
+        "https://dmslog.gupy.io/job/eyJqb2JJZCI6MTI5MzgxMjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+      ],
+      "title": "DMS LOG | Financial Intern | Financial | Programa de Estágio",
+      "company": "DMS Logistics",
+      "city": "Rio de Janeiro, Rio de Janeiro, Brasil",
+      "state": "",
+      "mode": "hybrid",
+      "relevance": "Área afim — confirmar se aceita RI",
+      "compatibility": "related",
+      "deadline": null,
+      "published": "2026-12-23T12:18:01.107Z",
+      "evidence": "…nacional brasileira de agenciamento de carga, com mais de 35 anos de atuação no comércio exterior e especializada em freight forwarder. Aqui você trabalhará no setor de Financial que é o responsável pelo gerenciamento de todas as transações financeiras nacionais e internacionais da DMS, como pagamento de fornecedores, conciliação bancária, análise de impostos e recebimento de clientes. Responsabilidades e atribuiçõesAuxiliar na elaboração e atual",
+      "firstSeen": "2026-12-28T22:41:56.685281+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
+      "searchScopes": [
+        "public"
+      ]
+    },
+    {
+      "url": "https://cnaidiomas.gupy.io/job/eyJqb2JJZCI6MTMwNjgyMzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+      "board": "gupy",
+      "sources": [
+        "gupy"
+      ],
+      "sourceUrls": [
+        "https://cnaidiomas.gupy.io/job/eyJqb2JJZCI6MTMwNjgyMzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+      ],
+      "title": "Estágio em Recursos Humanos",
+      "company": "CNA Idiomas",
+      "city": "Rio de Janeiro, Rio de Janeiro, Brasil",
+      "state": "",
+      "mode": "on-site",
+      "relevance": "Área afim — confirmar se aceita RI",
+      "compatibility": "related",
+      "deadline": null,
+      "published": "2026-12-22T18:31:54.389Z",
+      "evidence": "O CNA Santa Cruz está com vaga de Estágio em Recursos Humanos para apoiar as rotinas do setor de RH.Vaga: 1 posição.Bolsa-auxílio: R$ 1.600,00.Horário: segunda a sexta, das 09h às 16h (1h de intervalo).Carga horária: 30 horas semanais.Responsabilidades e atribuiçõesAuxiliar nos processos de recrutamento e seleção (divulgação de vagas, triagem de currículos e agendamento de entrevistas);Apoiar na organização de d",
+      "firstSeen": "2026-12-28T22:41:56.685281+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
+      "searchScopes": [
+        "public"
+      ]
+    },
+    {
+      "url": "https://materdei.gupy.io/job/eyJqb2JJZCI6MTMwNzkxNjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+      "board": "gupy",
+      "sources": [
+        "gupy"
+      ],
+      "sourceUrls": [
+        "https://materdei.gupy.io/job/eyJqb2JJZCI6MTMwNzkxNjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+      ],
+      "title": "ESTAGIO NIVEL SUPERIOR | ECONOMIA DA SAUDE",
+      "company": "Hospital Mater Dei S/a",
+      "city": "Brasil",
+      "state": "",
+      "mode": "remote",
+      "relevance": "Área afim — confirmar se aceita RI",
+      "compatibility": "related",
+      "deadline": null,
+      "published": "2026-12-28T18:25:41.322Z",
+      "evidence": "…turo com a Rede Mater Dei de Saúde!Temos uma oportunidade de Estágio em Dados – Economia da Saúde para quem deseja desenvolver seus conhecimentos e vivenciar na prática o universo da análise de dados na área da saúde.Buscamos estudantes curiosos, com perfil analítico, interesse em tecnologia e vontade de aprender e crescer profissionalmente.Responsabilidades e atribuiçõesApoiar a elaboração e execução de consultas (queries);Apoiar a extração, org",
+      "firstSeen": "2026-12-28T22:41:56.685281+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
+      "searchScopes": [
+        "public"
+      ]
+    },
+    {
+      "url": "https://novostalentoslogithink.gupy.io/job/eyJqb2JJZCI6MTMwNjUxODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+      "board": "gupy",
+      "sources": [
+        "gupy"
+      ],
+      "sourceUrls": [
+        "https://novostalentoslogithink.gupy.io/job/eyJqb2JJZCI6MTMwNjUxODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+      ],
+      "title": "Estágio Administrativo",
+      "company": "Novos Talentos",
+      "city": "Brasil",
+      "state": "",
+      "mode": "remote",
+      "relevance": "Área afim — confirmar se aceita RI",
+      "compatibility": "related",
+      "deadline": null,
+      "published": "2026-12-22T14:36:34.363Z",
+      "evidence": "…tas de gestão de projetos;Atuar como ponto focal para dúvidas e prestar suporte administrativo à equipe.Requisitos e qualificaçõesRequisitos e qualificaçõesEnsino superior cursando em Administração, Secretariado ou áreas correlatas;Conhecimento em Pacote Office, especialmente Excel e PowerPoint;Familiaridade com ferramentas do Google, como Gmail, Google Sheets e Google Docs;Boa comunicação escrita e verbal;Organização, proatividade e atenção aos ",
+      "firstSeen": "2026-12-28T22:41:56.685281+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
+      "searchScopes": [
+        "public"
+      ]
+    },
+    {
+      "url": "https://wilsonsons.gupy.io/job/eyJqb2JJZCI6MTMwNjQ1MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+      "board": "gupy",
+      "sources": [
+        "gupy"
+      ],
+      "sourceUrls": [
+        "https://wilsonsons.gupy.io/job/eyJqb2JJZCI6MTMwNjQ1MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+      ],
+      "title": "Estagiário de Seguros | Rio de Janeiro, RJ",
+      "company": "Wilson Sons",
+      "city": "Rio de Janeiro, Rio de Janeiro, Brasil",
+      "state": "",
+      "mode": "on-site",
+      "relevance": "Área afim — confirmar se aceita RI",
+      "compatibility": "related",
+      "deadline": null,
+      "published": "2026-12-22T11:33:37.038Z",
+      "evidence": "…a.Requisitos e qualificaçõesFormação/Escolaridade:Ensino Superior em andamento (cursos de Administração, Economia, Ciências Atuariais, Engenharia de Produção, Direito ou áreas afins)Conhecimento Técnico Obrigatório: 1. Boa comunicação escrita e verbal para contato com corretores e clientes internos2. Noções básicas sobre rotinas administrativas e financeiras3. Inglês IntermediárioConhecimento Técnico Desejável:1. Familiaridade com ferramentas col",
+      "firstSeen": "2026-12-28T22:41:56.685281+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
+      "searchScopes": [
+        "public"
+      ]
+    },
+    {
+      "url": "https://99jobs.com/clarkemodet/jobs/522750-estagio-financeiro",
+      "board": "99jobs",
+      "sources": [
+        "99jobs"
+      ],
+      "sourceUrls": [
+        "https://99jobs.com/clarkemodet/jobs/522750-estagio-financeiro"
+      ],
+      "title": "Estágio - Financeiro",
+      "company": "Clarke Modet Propriedade Intelectual LTDA",
+      "city": "Rio de Janeiro, RJ, Brasil",
+      "state": "",
+      "mode": "hybrid",
+      "relevance": "Área afim — confirmar se aceita RI",
+      "compatibility": "related",
+      "deadline": null,
+      "published": null,
+      "evidence": "Estágio - Financeiro na empresa ClarkeModet | 99jobs.com ClarkeModet 0.0 Oportunidades 2 Seguidores 5K Avaliações 0 Seguir Estágio - Financeiro Nível Estágio Híbrido , Rio de Janeiro - RJ, Brasil Inscrever-se Faltam 12 dias para encerrar! Estágio - Financeiro Estágio, Híbrido Responsabilidades da Oportunidade Atividades de suporte a área de finanças Preparar e-mails de cobrança",
+      "firstSeen": "2026-12-28T22:41:56.685281+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
+      "searchScopes": [
+        "public"
+      ]
+    },
+    {
+      "url": "https://ciee.app/login?codigoVaga=6334493&acesso=VITRINE_VAGA",
+      "board": "ciee",
+      "sources": [
+        "ciee"
+      ],
+      "sourceUrls": [
+        "https://ciee.app/login?codigoVaga=6334493&acesso=VITRINE_VAGA"
+      ],
+      "title": "Estágio em Recursos Humanos",
+      "company": "TORRE E CIA SUPERMERCADOS S/A",
+      "city": "Rio de Janeiro, RJ, Brasil",
+      "state": "",
+      "mode": "unknown",
+      "relevance": "Área afim — confirmar se aceita RI",
+      "compatibility": "related",
+      "deadline": null,
+      "published": null,
+      "evidence": "Recursos Humanos Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios - supermercados Acessar arquivos diversos e auxiliar na execução de rotinas da área Auxiliar na verificação do cumprimento de normas administrativas e operacionais Auxiliar nas rotinas administrativas no setor de recursos humanos",
+      "firstSeen": "2026-12-28T22:41:56.685281+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
+      "searchScopes": [
+        "public"
+      ]
+    },
+    {
+      "url": "https://ciee.app/login?codigoVaga=6334429&acesso=VITRINE_VAGA",
+      "board": "ciee",
+      "sources": [
+        "ciee"
+      ],
+      "sourceUrls": [
+        "https://ciee.app/login?codigoVaga=6334429&acesso=VITRINE_VAGA"
+      ],
+      "title": "Estágio em Administrativa",
+      "company": "DATAPREV",
+      "city": "Rio de Janeiro, RJ, Brasil",
+      "state": "",
+      "mode": "unknown",
+      "relevance": "Área afim — confirmar se aceita RI",
+      "compatibility": "related",
+      "deadline": null,
+      "published": null,
+      "evidence": "Administrativa na organização arquivística da área, tanto física como digital; outras atividades correlatas e compatíveis com a função de estagiário(a). e atualizar as planilhas de controle das áreas",
+      "firstSeen": "2026-12-28T22:41:56.685281+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
+      "searchScopes": [
+        "public"
+      ]
+    },
+    {
+      "url": "https://ciee.app/login?codigoVaga=6333900&acesso=VITRINE_VAGA",
+      "board": "ciee",
+      "sources": [
+        "ciee"
+      ],
+      "sourceUrls": [
+        "https://ciee.app/login?codigoVaga=6333900&acesso=VITRINE_VAGA"
+      ],
+      "title": "Estágio em Administrativa",
+      "company": "MRS SERVICOS ESPECIALIZADOS SC LTDA",
+      "city": "Rio de Janeiro, RJ, Brasil",
+      "state": "",
+      "mode": "unknown",
+      "relevance": "Área afim — confirmar se aceita RI",
+      "compatibility": "related",
+      "deadline": null,
+      "published": null,
+      "evidence": "Administrativa Atividades de consultoria em gestão empresarial, exceto consultoria técnica específica Auxiliar na confecção e atualização de planilhas Efetuar preenchimento e emissão de formulários padronizados Auxiliar a digitalizar e organizar documentos",
+      "firstSeen": "2026-12-28T22:41:56.685281+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
+      "searchScopes": [
+        "public"
+      ]
+    },
+    {
+      "url": "https://ciee.app/login?codigoVaga=6333471&acesso=VITRINE_VAGA",
+      "board": "ciee",
+      "sources": [
+        "ciee"
+      ],
+      "sourceUrls": [
+        "https://ciee.app/login?codigoVaga=6333471&acesso=VITRINE_VAGA"
+      ],
+      "title": "Estágio em Administrativa",
+      "company": "CRD - CENTRO DE REFERENCIA DIGITAL",
+      "city": "Rio de Janeiro, RJ, Brasil",
+      "state": "",
+      "mode": "unknown",
+      "relevance": "Área afim — confirmar se aceita RI",
+      "compatibility": "related",
+      "deadline": null,
+      "published": null,
+      "evidence": "Administrativa Acompanhar o atendimento ao cliente Executar rotinas administrativas do setor Realizar atividade supervisionada de aprendizado ao auxiliar na emissão de notas fiscais",
+      "firstSeen": "2026-12-28T22:41:56.685281+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
+      "searchScopes": [
+        "public"
+      ]
+    },
+    {
+      "url": "https://ciee.app/login?codigoVaga=6333381&acesso=VITRINE_VAGA",
+      "board": "ciee",
+      "sources": [
+        "ciee"
+      ],
+      "sourceUrls": [
+        "https://ciee.app/login?codigoVaga=6333381&acesso=VITRINE_VAGA"
+      ],
+      "title": "Estágio em Administrativa",
+      "company": "CRD - CENTRO DE REFERENCIA DIGITAL",
+      "city": "Rio de Janeiro, RJ, Brasil",
+      "state": "",
+      "mode": "unknown",
+      "relevance": "Área afim — confirmar se aceita RI",
+      "compatibility": "related",
+      "deadline": null,
+      "published": null,
+      "evidence": "Administrativa Auxiliar no controle de documentos recebidos e enviados Auxiliar no planejamento de pagamentos e recebimentos Realizar o atendimento ao cliente Auxiliar na elaboração e preenchimento de planilhas",
+      "firstSeen": "2026-12-28T22:41:56.685281+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
+      "searchScopes": [
+        "public"
+      ]
+    },
+    {
+      "url": "https://ciee.app/login?codigoVaga=6333324&acesso=VITRINE_VAGA",
+      "board": "ciee",
+      "sources": [
+        "ciee"
+      ],
+      "sourceUrls": [
+        "https://ciee.app/login?codigoVaga=6333324&acesso=VITRINE_VAGA"
+      ],
+      "title": "Estágio em Marketing",
+      "company": "SORRIO",
+      "city": "Rio de Janeiro, RJ, Brasil",
+      "state": "",
+      "mode": "unknown",
+      "relevance": "Área afim — confirmar se aceita RI",
+      "compatibility": "related",
+      "deadline": null,
+      "published": null,
+      "evidence": "Marketing Atividade odontológica Atuar no suporte em edição de vídeos Auxiliar na gestão das entregas de calendários de conteúdo Criar layout de imagens, fotos e logomarcas Auxiliar na execução e no gerenciamento de mídias sociais",
+      "firstSeen": "2026-12-28T22:41:56.685281+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
+      "searchScopes": [
+        "public"
+      ]
+    },
+    {
+      "url": "https://windsoradministracaodehoteiseservicossa.pandape.com.br/Detail/4050495?ov=5&xtor=AL-366332663&source=Indeed",
+      "board": "indeed",
+      "sources": [
+        "indeed"
+      ],
+      "sourceUrls": [
+        "https://br.indeed.com/viewjob?jk=855384b4cb198081"
+      ],
+      "title": "Estágio em Reservas (E-COMMERCE)",
+      "company": "WINDSOR ADMINISTRACAO DE HOTEIS E SERVICOS",
+      "city": "Rio de Janeiro, RJ, BR",
+      "state": "",
+      "mode": "unknown",
+      "relevance": "RI mencionada no anúncio — conferir requisitos",
+      "compatibility": "requirements",
+      "deadline": null,
+      "published": "2026-12-22T00:00:00.000",
+      "evidence": "…as. Requisitos: Ensino superior cursando em Turismo, Hotelaria, Administração e Relações Internacionais, a partir do 1º período; Necessário informática nível intermediário. Horário de estágio: (09h - 16h de segunda à sexta) e 09h às 13h (sábado) - Local: Copacabana Escolaridade Mínima: Ensino Superior Formação desejada: Administração de empresas, Ensino Superior Relações Internacionais, Ensino Superior Turismo, Ensino Superior Hotelaria, Ensino S",
+      "firstSeen": "2026-12-28T22:41:56.685281+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
+      "searchScopes": [
+        "rio"
+      ]
+    },
+    {
+      "url": "https://dmslog.gupy.io/job/eyJqb2JJZCI6MTI5MzgxMjgsInNvdXJjZSI6ImluZGVlZCJ9",
+      "board": "indeed",
+      "sources": [
+        "indeed"
+      ],
+      "sourceUrls": [
+        "https://br.indeed.com/viewjob?jk=ef25b1ff1b5123c1"
+      ],
+      "title": "DMS LOG | Financial Intern | Financial | Programa de Estágio",
+      "company": "DMS Logistics",
+      "city": "Rio de Janeiro, RJ, BR",
+      "state": "",
+      "mode": "hybrid",
+      "relevance": "Área afim — confirmar se aceita RI",
+      "compatibility": "related",
+      "deadline": null,
+      "published": "2026-12-23T00:00:00.000",
+      "evidence": "…nacional brasileira de agenciamento de carga, com mais de 35 anos de atuação no comércio exterior e especializada em freight forwarder. Aqui você trabalhará no setor de Financial que é o responsável pelo gerenciamento de todas as transações financeiras nacionais e internacionais da DMS, como pagamento de fornecedores, conciliação bancária, análise de impostos e recebimento de clientes. Responsabilidades e atribuições Auxiliar na elaboração e atua",
+      "firstSeen": "2026-12-28T22:41:56.685281+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
+      "searchScopes": [
+        "rio"
+      ]
+    },
+    {
+      "url": "https://vemsergran.gupy.io/job/eyJqb2JJZCI6MTMwMDI4MDEsInNvdXJjZSI6ImluZGVlZCJ9",
+      "board": "indeed",
+      "sources": [
+        "indeed"
+      ],
+      "sourceUrls": [
+        "https://br.indeed.com/viewjob?jk=2dc274a0ceaf4012"
+      ],
+      "title": "Estágio em Social Media (TikTok) | Brasília/DF",
+      "company": "Gran",
+      "city": "Brasília, DF, BR",
+      "state": "",
+      "mode": "remote",
+      "relevance": "Área afim — confirmar se aceita RI",
+      "compatibility": "related",
+      "deadline": null,
+      "published": "2026-12-22T00:00:00.000",
+      "evidence": "…judar nos relatórios semanais. Requisitos e qualificações O que buscamos: Estar cursando Comunicação Social, Jornalismo, Publicidade, Rádio e TV, Audiovisual ou área afim Ter disponibilidade para aparecer em vídeo e mostrar o rosto no perfil do Gran no TikTok Usar o TikTok todos os dias e conhecer bem a linguagem e as trends da plataforma Saber gravar e editar vídeos verticais (CapCut ou similar) Ter disponibilidade para atuar 6 horas diárias (30",
+      "firstSeen": "2026-12-28T22:41:56.685281+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
+      "searchScopes": [
+        "remote"
+      ]
+    },
+    {
+      "url": "https://jobs.quickin.io/cbre/jobs/6b171383965c060014c8e5c6?src=Indeed",
+      "board": "indeed",
+      "sources": [
+        "indeed"
+      ],
+      "sourceUrls": [
+        "https://br.indeed.com/viewjob?jk=252ed1bc16308398"
+      ],
+      "title": "Estagiário de Administração",
+      "company": "CBRE",
+      "city": "Rio de Janeiro, RJ, BR",
+      "state": "",
+      "mode": "on-site",
+      "relevance": "Área afim — confirmar se aceita RI",
+      "compatibility": "related",
+      "deadline": null,
+      "published": "2026-12-07T00:00:00.000",
+      "evidence": "Você está procurando uma oportunidade de estágio na área de Administração? Então você veio ao lugar certo! Estamos com uma vaga aberta para Estagiário de Administração no modelo presencial. Essa é a chance perfeita para você colocar em prática tudo o que aprendeu na faculdade e ganhar experiência em uma empresa dinâmica e em constante evolução. Como Estagiário de Administração, você terá a oportunidade de atuar em diversas ati",
+      "firstSeen": "2026-12-28T22:41:56.685281+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
+      "searchScopes": [
+        "rio"
+      ]
+    },
+    {
+      "url": "https://oportunidades.mindsight.com.br/pontotel/195",
+      "board": "indeed",
+      "sources": [
+        "indeed"
+      ],
+      "sourceUrls": [
+        "https://br.indeed.com/viewjob?jk=c72223050e45fdff"
+      ],
+      "title": "Estagiário(a) de Retenção (Remoto)",
+      "company": "PONTOTEL",
+      "city": "São Paulo, SP, BR",
+      "state": "",
+      "mode": "remote",
+      "relevance": "Área afim — confirmar se aceita RI",
+      "compatibility": "related",
+      "deadline": null,
+      "published": "2026-12-28T00:00:00.000",
+      "evidence": "…à experiência e retenção de clientes. REQUISITOS E QUALIFICAÇÕES Estar cursando graduação em Administração, Gestão Comercial, Marketing, Comunicação, Gestão de Processos, Recursos Humanos, Psicologia ou áreas correlatas; Conhecimento básico de planilhas e ferramenta como Excel ou Google Sheets; Boa comunicação oral e escrita; Organização e atenção aos detalhes para atualizar registros e acompanhar pendências; Empatia, cordialidade e interesse em ",
+      "firstSeen": "2026-12-28T22:41:56.685281+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
+      "searchScopes": [
+        "remote"
+      ]
+    },
+    {
+      "url": "https://cadernonacional.com.br/vagas/estagio-–-administrativo-e-comercial/87358074?source=Indeed",
+      "board": "indeed",
+      "sources": [
+        "indeed"
+      ],
+      "sourceUrls": [
+        "https://br.indeed.com/viewjob?jk=b65012cb1bdb7cc6"
+      ],
+      "title": "Estágio – Administrativo e Comercial - Sem experiência - (Centro Universitário Celso Lisboa)",
+      "company": "Caderno Nacional",
+      "city": "Rio de Janeiro, RJ, BR",
+      "state": "",
+      "mode": "unknown",
+      "relevance": "Área afim — confirmar se aceita RI",
+      "compatibility": "related",
+      "deadline": null,
+      "published": "2026-12-28T00:00:00.000",
+      "evidence": "Estágio – Administrativo e Comercial - Banco de Talentos para futuras oportunidades da instituição. O perfil ficará disponível para o time de Recursos Humanos avaliar em processos seletivos futuros, conforme o surgimento de vagas compatíveis. Áreas de interesse: administrativo, comercial, atendimento ao aluno, tecnologia da informação, marketing e comunicação, recursos humanos ",
+      "firstSeen": "2026-12-28T22:41:56.685281+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
+      "searchScopes": [
+        "rio"
+      ]
+    },
+    {
+      "url": "https://windsoradministracaodehoteiseservicossa.pandape.com.br/Detail/4050497?ov=5&xtor=AL-366332663&source=Indeed",
+      "board": "indeed",
+      "sources": [
+        "indeed"
+      ],
+      "sourceUrls": [
+        "https://br.indeed.com/viewjob?jk=a6ee895d48e20fda"
+      ],
+      "title": "Estágio em Reservas",
+      "company": "WINDSOR ADMINISTRACAO DE HOTEIS E SERVICOS",
+      "city": "Rio de Janeiro, RJ, BR",
+      "state": "",
+      "mode": "unknown",
+      "relevance": "RI mencionada no anúncio — conferir requisitos",
+      "compatibility": "requirements",
+      "deadline": null,
+      "published": "2026-12-22T00:00:00.000",
+      "evidence": "…as. Requisitos: Ensino superior cursando em Turismo, Hotelaria, Administração e Relações Internacionais, a partir do 1º período; Necessário informática nível intermediário. Horário de estágio: (08:48 - 14:00 de segunda à sexta) e 09h às 13h (sábado) - Local: Barra da Tijca Escolaridade Mínima: Ensino Superior Formação desejada: Administração de empresas, Ensino Superior Relações Internacionais, Ensino Superior Turismo, Ensino Superior Hotelaria, ",
+      "firstSeen": "2026-12-28T22:41:56.685281+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
+      "searchScopes": [
+        "rio"
+      ]
+    },
+    {
+      "url": "https://nadianmelotransportes.pandape.com.br/Detail/4048558?ov=5&xtor=AL-366332663&source=Indeed",
+      "board": "indeed",
+      "sources": [
+        "indeed"
+      ],
+      "sourceUrls": [
+        "https://br.indeed.com/viewjob?jk=49cab12bf3e9858b"
+      ],
+      "title": "Estágio Marketing",
+      "company": "Nadia N. Melo Transportes",
+      "city": "Rio de Janeiro, RJ, BR",
+      "state": "",
+      "mode": "unknown",
+      "relevance": "Área afim — confirmar se aceita RI",
+      "compatibility": "related",
+      "deadline": null,
+      "published": "2026-12-21T00:00:00.000",
+      "evidence": "Estudantes de Design, Publicidade e Propaganda, Marketing, Comunicação ou áreas relacionadas a partir do 5° período. Diferenciais: Familiaridade com ferramentas de design gráfico e edição de vídeo; Noções de arte-final para impressão; Conhecimento em tráfego pago; Conhecimento em Inteligência Artificial (IA). Ter noções de composição, tipografia, hierarquia visual e identidade visual; Descrição do Cargo / Responsab",
+      "firstSeen": "2026-12-28T22:41:56.685281+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
+      "searchScopes": [
+        "rio"
+      ]
+    },
+    {
+      "url": "https://www.jobbol.com.br/vaga/224072-estagiario-na-area-de-ensino-medio?cidade=3243",
+      "board": "indeed",
+      "sources": [
+        "indeed"
+      ],
+      "sourceUrls": [
+        "https://br.indeed.com/viewjob?jk=9cb404312f993064"
+      ],
+      "title": "ESTAGIÁRIO | LOGÍSTICA - Penha e Recreio dos Bandeirantes - Sem experiência (Altese Peças Automotivas)",
+      "company": "Jobbol",
+      "city": "Rio de Janeiro, RJ, BR",
+      "state": "",
+      "mode": "unknown",
+      "relevance": "Área afim — confirmar se aceita RI",
+      "compatibility": "related",
+      "deadline": null,
+      "published": "2026-12-07T00:00:00.000",
+      "evidence": "Loja de autopeças busca profissional Estagiário | Logística em Rio de Janeiro (Penha e Recreio dos Bandeirantes). Desde 1987, a Altese atua no Rio de Janeiro entregando peças automotivas com qualidade, suporte técnico e profundo conhecimento do mercado. Com foco em veículos de linha leve, atendem oficinas, auto centers e o varejo com um portfólio completo e atendimento consultivo. Responsabilidades: Apoiar na organiz",
+      "firstSeen": "2026-12-28T22:41:56.685281+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
+      "searchScopes": [
+        "rio"
+      ]
+    },
+    {
+      "url": "https://mazzatech.inhire.app/vagas/773d9030-1333-474a-b5e1-a3730365d8b7/3824-estagiarioa-administrativo-or-financeiro?source=indeed",
+      "board": "indeed",
+      "sources": [
+        "indeed"
+      ],
+      "sourceUrls": [
+        "https://br.indeed.com/viewjob?jk=b8a4de8c0ede8f83"
+      ],
+      "title": "3824: Estagiário(a) Administrativo | Financeiro",
+      "company": "Mazzatech",
+      "city": "Remoto, BR",
+      "state": "",
+      "mode": "remote",
+      "relevance": "Área afim — confirmar se aceita RI",
+      "compatibility": "related",
+      "deadline": null,
+      "published": "2026-12-21T00:00:00.000",
+      "evidence": "Buscamos um(a) Estagiário(a) Administrativo(a) organizado(a) e proativo(a) para apoiar as rotinas operacionais e administrativas da área. Essa é uma oportunidade para desenvolver uma visão prática de processos internos, gestão de documentos, atendimento e controle de indicadores em um ambiente colaborativo e de aprendizado contínuo. Principais responsabilidades Apoiar nas rotinas administrativas ",
+      "firstSeen": "2026-12-28T22:41:56.685281+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
+      "searchScopes": [
+        "remote"
+      ]
+    },
     {
       "url": "https://redemoura.gupy.io/job/eyJqb2JJZCI6MTI5MTUyNDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
       "board": "gupy",
@@ -65,7 +689,7 @@
       "published": "2026-12-21T12:40:05.826Z",
       "evidence": "Há mais de 65 anos a Moura contribuí com novas ideias e tecnologias para termos as melhores soluções em energia e mover o futuro.Aqui, respeitamos e incentivamos a diversidade, acreditando nas pessoas e em sua capacidade de realização e desenvolvimento.Se você se identifica com um clima inovador que te proporcione desafios contínuos, vem com a gente!Que tal fazer parte dessa energia? #VemSerMoura! 〽️💙Responsabilidades e atribuiçõesComo será seu d",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -91,7 +715,7 @@
       "published": "2026-12-15T13:28:34.781Z",
       "evidence": "… Gestão de cadastro e pagamento de fornecedores.Requisitos e qualificaçõesEstar cursando Comunicação Social, Publicidade e Propaganda, Marketing, Moda, Relações Públicas ou áreas correlatas;Perfil criativo, curioso e antenado no universo da moda, comportamento, cultura e tendências;Senso estético apurado e olhar atento para construção de imagem de marca;Proatividade e autonomia para conduzir demandas e acompanhar projetos;Organização para lidar c",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -117,7 +741,7 @@
       "published": "2026-12-21T14:25:42.904Z",
       "evidence": "…tações e planilhas de acompanhamento. Requisitos e qualificações O que buscamos?Estudantes de Recursos Humanos, Administração, Comunicação, Marketing ou áreas afins.Bom domínio de Excel e PowerPoint.Pessoas organizadas, proativas e com iniciativa.Boas habilidades de comunicação e trabalho em equipe.Capacidade de gerenciar diferentes tarefas, prioridades e prazos.Espanhol fluente, tanto na comunicação oral quanto escrita (requisito obrigatório).In",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -143,7 +767,7 @@
       "published": "2026-12-18T20:11:33.307Z",
       "evidence": "Se você está buscando uma oportunidade para ingressar no time Planejamento Comercial da Bagaggio, chegou sua hora!Contribuir efetivamente com o crescimento dos nossos colaboradores é uma das premissas que temos por aqui. Por isso, buscamos pessoas que tragam novas ideias, energia, e que tenham sede de conhecimento, evolução e que queiram participar ativamente do nosso processo constante de mudanças e expansão. Queremos profissionais versátei",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -169,7 +793,7 @@
       "published": "2026-12-15T13:19:24.379Z",
       "evidence": "…ira). Interesse por temas de matriz energética, inovação, transição ecológica e relações institucionais;Inglês fluente ou avançado (leitura, escrita e conversação;Domínio intermediário a avançado do Pacote Office / Google Workspace (especialmente Excel/Planilhas para análise de dados e PowerPoint para apresentações executivas)Informações adicionaisBolsa Auxílio: R$1.700,00Benefícios: VT",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -195,7 +819,7 @@
       "published": null,
       "evidence": "Administrativa Atuar no atendimento telefônico ao cliente Auxiliar na apresentação aos clientes de produtos e serviços disponíveis Auxiliar na elaboração de estratégias, agendamento de contatos, registro de informações Auxiliar na organização de documentação",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -221,7 +845,7 @@
       "published": null,
       "evidence": "Administrativa Atividades de despachantes aduaneiros no cadastro de produto no sistema Broker no cadastro de informações e uploads de documentos no site. na organização de documentos e lançamento de dados.",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -247,7 +871,7 @@
       "published": null,
       "evidence": "Administrativa Acompanhamento e geração de indicadores de performance de atendimento eletrônico e atualização de relatórios de rotina Acompanhar processos gerenciais e comerciais Analisar situação de clientes e orientá-los sobre serviços e procedimentos",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -273,7 +897,7 @@
       "published": null,
       "evidence": "Administrativa Atividade médica ambulatorial restrita a consultas Atuar no atendimento telefônico ao cliente Auxiliar no controle de notas fiscais ou documentos Acessar no atendimento e balcão Auxiliar na elaboração de consultas",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -299,7 +923,7 @@
       "published": null,
       "evidence": "Marketing Auxiliar na execução de mídia Auxiliar no suporte à área de marketing Fazer pesquisas na internet",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -325,7 +949,7 @@
       "published": null,
       "evidence": "Administrativa Acompanhar o atendimento ao cliente Acompanhar o controle de chegada de notas fiscais Acompanhar os processos de emissão de contratos com fornecedores",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -351,7 +975,7 @@
       "published": null,
       "evidence": "Comunicação Administração pública em geral Produção de conteúdo para os veículos de comunicação, interna e externa, da instituição das principais mídias sociais, dando suporte ao atendimento das demandas Produção de relatórios e clipping de notícias mensais dos canais exclusivos da instituição, como Youtube, TV e Rádio",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -377,7 +1001,7 @@
       "published": null,
       "evidence": "Administrativa Transporte rodoviário de produtos perigosos Acessar arquivos diversos e auxiliar na execução de rotinas da área Controlar inserção de informações em planilhas e sistemas Elaborar e emitir relatórios pertinentes Apoiar no acompanhamento da chegada das cargas dos clientes do terminal",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -404,7 +1028,7 @@
       "evidence": "Administrativa Auxiliar no lançamento de dados em sistema Auxiliar na preparação e emissão de relatórios Acompanhar as demandas do setor",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -429,7 +1053,7 @@
       "published": null,
       "evidence": "Administrativa Acompanhamento com notas explicativas relativas a investimentos Acompanhamento e geração de indicadores de performance de atendimento eletrônico e atualização de relatórios de rotina Acessar no atendimento e balcão",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -455,7 +1079,7 @@
       "published": null,
       "evidence": "Marketing Comércio varejista de produtos farmacêuticos, com manipulação de fórmulas Analisar fluxo de vendas Auxiliar na criação e emissão de relatórios Auxiliar no suporte à área de marketing",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -481,7 +1105,7 @@
       "published": null,
       "evidence": "Administrativa Comércio varejista de móveis Acessar arquivos diversos e auxiliar na execução de rotinas da área Acessar na elaboração de relatórios mensais Atuar no atendimento telefônico ao cliente",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -507,7 +1131,7 @@
       "published": null,
       "evidence": "Administrativa Atividades de consultoria em gestão empresarial, exceto consultoria técnica específica Auxiliar na área comercial Auxiliar no suporte de marketing e vendas Conduzir e prestar suporte na elaboração de propostas comerciais Auxiliar na prospecção de clientes",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -533,7 +1157,7 @@
       "published": null,
       "evidence": "Administrativa Auxiliar na conferência de documentos Auxiliar na organização de documentos Auxiliar a digitalizar e organizar documentos",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -559,7 +1183,7 @@
       "published": null,
       "evidence": "Administrativa Incorporação de empreendimentos imobiliários Desenvolver planilhas e relatórios Fazer controle de planilha de despesas Acompanhar notas fiscais e pagamentos Auxiliar nas rotinas de contas a pagar e a receber Acompanhar e organizar processos e documentos administrativos",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -585,10 +1209,10 @@
       "published": "2026-12-14T00:00:00.000",
       "evidence": "… sua cultura a níveis cada vez mais altos de excelência. Buscamos Estagiário de Comércio Exterior para compor nosso time corporativo. Missão do cargo: Conhecer e aplicar na prática o conhecimento teórico aprendido, desenvolvendo suas habilidades, conhecimentos e atitudes. Capacitando para o exercício técnico da profissão viabilizando experiência no ramo que deseja se desenvolver. ESSA VAGA ABRANGE PESSOAS COM DEFICIÊNCIA Responsabilidades e atrib",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
-        "remote"
+        "rio"
       ]
     },
     {
@@ -611,7 +1235,7 @@
       "published": "2026-12-04T00:00:00.000",
       "evidence": "…negócio. REQUISITOS E QUALIFICAÇÕES Ensino superior cursando Comércio Exterior, Relações Internacionais, Administração ou áreas correlatas. Disponibilidade de estagiar no mínimo de 12 meses. Conhecimento intermediário do Pacote Office, com ênfase em Excel. Desejável conhecimento em processos de importação e exportação. Inglês intermediário será considerado um diferencial. Boa capacidade analítica e organização. Facilidade de comunicação e relacio",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "rio"
@@ -638,7 +1262,7 @@
       "evidence": "Descrição Você está pronto(a) para dar o próximo passo na sua carreira? Estamos em busca de talentos dinâmicos e apaixonados pela área de engenharia para se juntarem à nossa equipe como estagiários(as). Aqui, você terá a oportunidade de trabalhar em projetos desafiadores e inovadores, aprendendo com profissionais experientes que estão dispostos a compartilhar conhecimento e mentorá-lo(a) ao longo de sua jornada. Nosso ambiente de trabalho é colab",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "verificação pendente",
       "searchScopes": [
         "rio"
       ]
@@ -664,7 +1288,7 @@
       "evidence": "…ino superior em andamento em Administração, Gestão Ambiental, Ciências Sociais, Relações Internacionais, Comunicação Social ou áreas correlatas; Conhecimento do Pacote Office ou Google Workspace, especialmente planilhas e apresentações; Boa comunicação oral e escrita; Capacidade de organização e análise de informações; Interesse por sustentabilidade, ESG, responsabilidade social e gestão de projetos. Informações adicionais VR e/ou VA; Vale-Transp",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "verificação pendente",
       "searchScopes": [
         "rio"
       ]
@@ -690,7 +1314,7 @@
       "evidence": "…esenvolver seu potencial, adquirir experiência e construir uma carreira na área comercial? O Programa de Estágio Comercial 2027 | C6 Conexão é o seu próximo passo! Desenvolvido pela MB Finance, em conexão com o mercado financeiro, o programa proporciona uma experiência prática em uma operação comercial de alta performance, aproximando jovens talentos do universo de negócios, relacionamento com empresas e soluções financeiras. Aqui, você terá a op",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "verificação pendente",
       "searchScopes": [
         "rio"
       ]
@@ -716,7 +1340,7 @@
       "evidence": "…ana no escritório. Sobre a oportunidade Apoiar a Diretora da Filial nas rotinas administrativas e de acompanhamento de resultados, com foco na elaboração de planilhas com os números da filial e no acompanhamento dos indicadores de renovação, expansão e novos negócios. O(a) estagiário(a) também será responsável por produzir materiais de apresentação para reportar esses resultados, além de interagir com as diversas áreas da filial para coletar info",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "verificação pendente",
       "searchScopes": [
         "rio"
       ]
@@ -741,7 +1365,7 @@
       "published": "2026-12-18T00:00:00.000",
       "evidence": "…haria Ambiental, Engenharia Elétrica, Engenharia de Produção, Gestão Ambiental, Relações Internacionais, Economia, Direito, Ciência Política ou áreas correlatas. Inglês: Nível intermediário Conhecimento em Pacote Office e Google Workspace (especialmente Google Drive). Familiaridade com ferramentas de Inteligência Artificial (nível intermediário). Noções básicas e interesse genuíno em mudanças climáticas, transição energética, políticas públicas a",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "rio"
@@ -767,7 +1391,7 @@
       "published": "2026-12-17T00:00:00.000",
       "evidence": "…el a partir do 3° ano) em Ciências Econômicas, Economia, Matemática, Marketing, Relações Internacionais, Engenharias, ou cursos relacionados Forte skill analítico Habilidade em análises numéricas. Interesse em desenvolver carreira em posições consultivas na NIQ Pacote Office Intermediário (especialmente Excel) Inglês Intermediário Desejável espanhol avançado Faixa de remuneração 1.400,00 a 1.800,00 reais Nossos Benefícios Ambiente de Trabalho Fle",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "rio"
@@ -793,7 +1417,7 @@
       "published": "2026-12-18T00:00:00.000",
       "evidence": "…tecnologia. Requisitos e qualificações Estar cursando a partir do 3º período de graduação em Administração, Engenharias, Economia Tecnologia da Informação ou áreas correlatas; Pacote Office avançado (especialmente Excel e Powerpoint); Capacidade para atuar em empresas de diversos perfis (porte, segmento, cultura), demonstrando agilidade na execução das tarefas; Interesse e familiaridade em temas como: Gestão de riscos; Mapeamento de processos; KP",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "remote"
@@ -819,7 +1443,7 @@
       "published": "2026-12-17T00:00:00.000",
       "evidence": "…do o Ensino superior em áreas relacionadas a Gestão Estratégica de Suprimentos; Comércio exterior; Logística; Administração e busca uma oportunidade para crescer em uma empresa líder no mercado de produtos médicos e soluções inovadoras, venha fazer parte da nossa equipe. Estamos buscando um Estagiário para apoiar nos processos da área de Suprimentos. Oferecemos um ambiente dinâmico, com aprendizado contínuo e possibilidades de desenvolvimento pro",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "rio"
@@ -846,7 +1470,7 @@
       "evidence": "…ncia, atualização de planilhas de controle, criação e lançamento de Work Order. Comércio Exterior: O estagiário da área de Comércio Exterior irá auxiliar na atualização e controle de dashboards de impostos de importação, acompanhando valores pagos e suspensos, bem como no suporte à identificação de oportunidades de saving dentro das legislações vigentes de cada país. Apoio na aprovação e conferência de invoices de importação para países como Méxi",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "rio"
       ]
@@ -872,7 +1496,7 @@
       "evidence": "…dos voltados às áreas de esporte e saúde , contribuindo para que iniciativas de impacto social saiam do papel e sejam realizadas com organização e qualidade. Responsabilidades: Apoiar a equipe na elaboração, execução e acompanhamento de projetos incentivados; Auxiliar nas demandas operacionais e administrativas relacionadas à execução dos projetos; Apoiar a organização de cronogramas, documentos e materiais dos projetos; Dar suporte na produção e",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "rio"
       ]
@@ -897,7 +1521,7 @@
       "published": "2026-12-15T00:00:00.000",
       "evidence": "…ças e melhorar a saúde da população através de nossa oportunidade de Estágio em Marketing. Educação necessária: Cursando ensino superior em Marketing, Comunicação, Administração, Engenharia, Farmácia ou áreas afins com previsão de Graduação a partir de Junho de 2029. Previsão de Data de início: Março de 2027 Data limite para inscrição: 27 de Dezembro de 2026 Previsão da data de entrevista: Janeiro de 2027 Buscando por uma real experiência de trab",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "remote"
@@ -923,7 +1547,7 @@
       "published": "2026-12-18T00:00:00.000",
       "evidence": "…esenvolver seu potencial, adquirir experiência e construir uma carreira na área comercial? O Programa de Estágio Comercial 2027 | C6 Conexão é o seu próximo passo! Desenvolvido pela MB Finance, em conexão com o mercado financeiro, o programa proporciona uma experiência prática em uma operação comercial de alta performance, aproximando jovens talentos do universo de negócios, relacionamento com empresas e soluções financeiras. Aqui, você terá a op",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "rio"
@@ -949,7 +1573,7 @@
       "published": "2026-12-17T00:00:00.000",
       "evidence": "Auxiliar Na Gestao da Carteira de Seguros de Frota, Controlando Apolices, Inclusoes, Exclusoes, Endossos e Renovacoes. Atualizar Planilhas, Controles de Producao e Cadastros de Clientes e Corretores.,Elaborar Cotacoes de Seguros (auto, Frota e Demais Ramos) Nos Portais das Seguradoras e Montar Comparativos Para os Corretores. ,Atender Corretores Por E-mail e Telefone, Esclarecendo Duvidas e Encaminhando Solicitacoes as Seguradoras. Acompanhar Pro",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "rio"
@@ -976,7 +1600,7 @@
       "evidence": "…e oportunidade para estagiar, então confira abaixo mais detalhes para a área de Finanças: O estagiário da área de Finanças terá diferentes oportunidades de explorar seus conhecimentos dentro da área que for designado, e você pode conferir abaixo quais são as possíveis áreas de atuação para um aluno de Finanças que opte por estagiar na Baker Hughes: Área de Planejamento e Análise Financeira : é responsável por auxiliar o time nas estimativas de re",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "rio"
       ]
@@ -1001,7 +1625,7 @@
       "published": "2026-11-30T00:00:00.000",
       "evidence": "No Copacabana Palace, A Belmond Hotel, eleito um dos melhores hotéis do mundo pelo The World’s 50 Best Hotels 2026, a excelência também está nos bastidores de cada experiência. Buscamos estudantes que tenham interesse em desenvolver seus conhecimentos na área financeira, com perfil analítico, organização e vontade de aprender no universo da hospitalidade de luxo. Setores disponíveis: Suprimentos / Compras Contabilidade O QUE ESPERAMOS DE VOCÊ Aux",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "rio"
@@ -1027,7 +1651,7 @@
       "published": "2026-11-27T00:00:00.000",
       "evidence": "…teen e standup Envio de caixas para metrofile Tratamento de e-mails Requisitos: Cursando Administração, Ciências Contábeis ou áreas correlatas. Conhecimento intermediário em Pacote Office, com foco em Excel. Perfil organizado, atento aos detalhes. Boa comunicação. Perfil proativo e responsável. Escolaridade Mínima: Ensino Superior Formação desejada: Ciências contábeis, Ensino Superior Idiomas: Inglês (Intermediário)",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "rio"
@@ -1053,7 +1677,7 @@
       "published": "2026-12-18T00:00:00.000",
       "evidence": "Comece sua trajetória profissional na MBRF! Na MBRF , o estágio é a oportunidade de aprender na prática, se desenvolver e fazer parte de uma empresa que impacta o dia a dia de milhões de pessoas por meio da alimentação. Aqui, você cresce com desafios reais e constrói uma base sólida para o seu futuro. Descrição do Cargo Acompanhar e auxiliar em atividades desenvolvidas no setor de atuação, com supervisão de um profissional da área. Identificar op",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "rio"
@@ -1079,7 +1703,7 @@
       "published": "2026-12-16T00:00:00.000",
       "evidence": "…1️⃣ Fiscal - Inteligência e compliance para governança de documentos fiscais. 2️⃣ Logística - Tecnologia para automações e transformação digital do transporte. 3️⃣ Dispositivos - Monitoramento e gestão de dispositivos inteligentes corporativos. 4️⃣ Kubo - Plataforma para educação corporativa e gestão do conhecimento organizacional - LMS/LXP 5️⃣ Instituição de Pagamento – Tecnologia para pagamentos, automação financeira e governança transacional. ",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "remote"
@@ -1105,7 +1729,7 @@
       "published": "2026-12-17T00:00:00.000",
       "evidence": "Please note that we will never request payment or bank account information at any stage of the recruitment process. As we continue to grow our teams, we urge you to be cautious of fraudulent job postings or recruitment activities that misuse our company name and information. Please protect your personal information during any recruitment process. While Monks may contact potential candidates via LinkedIn, all applications must be submitted through",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "remote"
@@ -1131,7 +1755,7 @@
       "published": "2026-12-15T00:00:00.000",
       "evidence": "Agência de integração de estágio busca profissional Estágio em Administração, Marketing, Publicidade e Propaganda e Design em Rio de Janeiro (Barra da Tijuca). A Super Estágios é uma empresa especializada na gestão de programas de estágio, atuando na integração entre empresas, estudantes e instituições de ensino. Oferece serviços de recrutamento, seleção, administração e acompanhamento de estagiários, utilizando soluções tecnológ",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "rio"
@@ -1157,7 +1781,7 @@
       "published": "2026-12-15T00:00:00.000",
       "evidence": "…estão de cadastro e pagamento de fornecedores. Requisitos e qualificações Estar cursando Comunicação Social, Publicidade e Propaganda, Marketing, Moda, Relações Públicas ou áreas correlatas; Perfil criativo, curioso e antenado no universo da moda, comportamento, cultura e tendências; Senso estético apurado e olhar atento para construção de imagem de marca; Proatividade e autonomia para conduzir demandas e acompanhar projetos; Organização para lid",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "rio"
@@ -1183,7 +1807,7 @@
       "published": "2026-12-10T00:00:00.000",
       "evidence": "Agência de integração de estágio busca profissional Estágio em Administração e Marketing em Rio de Janeiro (São Conrado). A Super Estágios é uma empresa especializada na gestão de programas de estágio, atuando na integração entre empresas, estudantes e instituições de ensino. Oferece serviços de recrutamento, seleção, administração e acompanhamento de estagiários, utilizando soluções tecnológicas para gerenciar os processos e fac",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "rio"
@@ -1210,7 +1834,7 @@
       "evidence": "Estágio em Logística - Apoio no controle de estoque e inventário; acompanhamento de pedidos e movimentação de mercadorias; elaboração de relatórios; suporte aos processos de melhoria logística. Horário a combinar. Exigências: graduação cursando. Tipo de contrato estágio. Benefícios: vale transporte, vale alimentação, plano odontológico e refeição no local. Salário: R$ 1.000,00 #",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "rio"
       ]
@@ -1236,7 +1860,7 @@
       "evidence": "Buscamos um(a) Estagiário(a) Administrativo(a) organizado(a) e proativo(a) para apoiar as rotinas operacionais e administrativas da área. Essa é uma oportunidade para desenvolver uma visão prática de processos internos, gestão de documentos, atendimento e controle de indicadores em um ambiente colaborativo e de aprendizado contínuo. Principais responsabilidades Apoiar nas rotinas administrativas ",
       "firstSeen": "2026-12-21T21:10:02.551330+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "remote"
       ]
@@ -1261,7 +1885,7 @@
       "published": "2026-12-14T21:01:37.408Z",
       "evidence": "A Dermage é sinônimo de qualidade e cuidado. Cuidado ao cuidar da pele de verdade, com ativos de alta concentração. Cuidado ao pensar e desenvolver produtos para a pele brasileira há 30 anos, criando fórmulas nas mais variadas texturas e para suas diversas necessidades.Com criatividade, estudos e muitas pesquisas, a Dermage se tornou uma das marcas de dermocosméticos mais queridinhas das brasileiras. Seus produtos, desenvolvidos com ativos de alt",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -1288,7 +1912,7 @@
       "evidence": "…os stories das redes sociais da escola.Requisitos e qualificaçõesEstar cursando Graduação em Administração, Gestão Comercial ou áreas afins;Desejável experiência prévia em atendimento ao cliente, preferencialmente em ambientes educacionais ou escolas de cursos livres;Desejável conhecimento em rotinas administrativas e financeiras, incluindo recebimento de pagamentos, controle de caixa e emissão de documentos;Familiaridade com ferramentas de pacot",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -1339,7 +1963,7 @@
       "published": "2026-12-14T20:05:48.746Z",
       "evidence": "…r sua cultura a níveis cada vez mais altos de excelência.Buscamos Estagiário de Comércio Exterior para compor nosso time corporativo.Missão do cargo:Conhecer e aplicar na prática o conhecimento teórico aprendido, desenvolvendo suas habilidades,conhecimentos e atitudes. Capacitando para o exercício técnico da profissão viabilizando experiência no ramoque deseja se desenvolver.ESSA VAGA ABRANGE PESSOAS COM DEFICIÊNCIAResponsabilidades e atribuições",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -1366,7 +1990,7 @@
       "evidence": "Juntos transformamos realidades.Somos a Wilson Sons, há mais de 188 anos conectamos o Brasil ao mundo através de operações portuárias e marítimas. Muito além da logística, somos movidos por pessoas que aceitam o desafio de movimentar e transformar o país todos os dias.Responsabilidades e atribuiçõesApoiar na criação e atualização de planos de projeto, incluindo definição de escopo, cronograma, requisitos e recursos necessários;Utilizar e manter a",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -1391,7 +2015,7 @@
       "published": "2026-12-09T13:15:38.140Z",
       "evidence": "Quem somos?Grupo pioneiro em desenvolver marcas e produtos icônicos de footwear e lifestyle que se conectam com o agora. Trabalhamos para encantar o consumidor e ser o melhor parceiro do lojista. Grupo S2. ﻿Existimos para marcar histórias.FAÇA PARTE DO NOSSO TIME!Responsabilidades e atribuições Dar assistência burocrática ao setor; Enviar o racional para faturamento, realizando o acompanhamento e follow-up; Encaminhar notas fiscais ao Financeiro ",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -1417,7 +2041,7 @@
       "published": "2026-12-08T19:38:39.056Z",
       "evidence": "…ino Superior cursando em Engenharia, Ciência de Dados, Administração, Economia, Relações Internacionais, ou áreas afins - Previsão de Conclusão 2028.2Domínio avançado das ferramentas MS Excel e MS Powerpoint;Inglês avançado.Você se destaca se tiver:Conhecimento prévio do setor de energia.Informações adicionais﻿Oferecemos uma lista completa de benefícios incluindo:Assistência MédicaSeguro de Vida em GrupoVale Alimentação/RefeiçãoAuxílio NatalAuxíl",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -1443,7 +2067,7 @@
       "published": null,
       "evidence": "Administrativa Corretores e agentes de seguros, de planos de previdência complementar e de saúde Acompanhar a elaboração de orçamentos e respectivas documentações Acompanhar o atendimento ao cliente Apoiar a área comercial e demais clientes internos",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -1522,7 +2146,7 @@
       "evidence": "Administrativa Corretores e agentes de seguros, de planos de previdência complementar e de saúde Acessar arquivos diversos e auxiliar na execução de rotinas da área Assessorar nas atividades de seguros Atuar no atendimento telefônico ao cliente",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -1547,7 +2171,7 @@
       "published": null,
       "evidence": "Administrativa Comércio varejista de artigos de papelaria Auxiliar no controle de estoques Auxiliar no controle e emissão de relatórios diários Auxiliar no recebimento, conferência e confirmação de pedidos Auxiliar na elaboração e preenchimento de planilhas",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -1573,7 +2197,7 @@
       "published": null,
       "evidence": "Administrativa Instalações hidráulicas, sanitárias e de gás Acessar arquivos diversos e auxiliar na execução de rotinas da área Auxiliar no atendimento telefônico Auxiliar a digitalizar, copiar e controlar os documentos",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -1599,7 +2223,7 @@
       "published": null,
       "evidence": "Marketing Atuar no suporte em edição de vídeos Auxiliar o desenvolvimento de campanhas de marketing, do planejamento à produção Elaborar conteúdo criativo",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -1625,7 +2249,7 @@
       "published": null,
       "evidence": "Marketing Preparação de documentos e serviços especializados de apoio administrativo não especificados anteriormente Auxiliar no suporte de marketing e vendas Elaborar projetos de mídia digital Realizar atividades administrativas da área, como organização de arquivos, emissão de relatórios e suporte geral à equipe",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -1651,7 +2275,7 @@
       "published": null,
       "evidence": "Marketing Atuar no suporte em edição de vídeos Coordenar a demonstração de produtos da empresa Realizar monitoramento e postagem de conteúdos referentes à marca nas redes sociais Auxiliar na confecção dos posts para as redes sociais",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -1677,7 +2301,7 @@
       "published": null,
       "evidence": "Administrativa Acompanhar a negociação através do sistema eletrônico Organizar processos Apoiar a área comercial e demais clientes internos",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -1703,7 +2327,7 @@
       "published": null,
       "evidence": "Administrativa Corretores e agentes de seguros, de planos de previdência complementar e de saúde Auxiliar no controle de vencimentos de apólices Conduzir o auxílio nas cotações Realizar o acompanhamento de resultados de campanhas e estratégias de social media",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -1729,7 +2353,7 @@
       "published": null,
       "evidence": "Marketing Reparação e manutenção de computadores e de equipamentos periféricos Auxiliar no agendamento e coordenação de reuniões Auxiliar nos processos de parcerias e ações comerciais Realizar pesquisa de potencial de mercado, parceiros e concorrentes",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -1755,7 +2379,7 @@
       "published": null,
       "evidence": "Administrativa Reparação e manutenção de computadores e de equipamentos periféricos Auxiliar no agendamento e coordenação de reuniões Auxiliar no suporte à área de negócios comerciais Realizar pesquisa de potencial de mercado, parceiros e concorrentes",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -1781,7 +2405,7 @@
       "published": null,
       "evidence": "Administrativa Acompanhamento e pagamento de notas fiscais e acompanhamento orçamentário Acompanhar conciliação contábil Acompanhar a entrega de obrigações acessórias",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -1807,7 +2431,7 @@
       "published": null,
       "evidence": "Administrativa Analisar , acompanhar e conciliar as contas contábeis no sistema Fazer lançamentos contábeis Realizar atividades supervisionadas de aprendizado em amortização Realizar o cálculo de fechamento do Simples Nacional",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -1833,7 +2457,7 @@
       "published": null,
       "evidence": "Administrativa Acessar arquivos diversos e auxiliar na execução de rotinas da área Auxiliar na análise do imóvel Auxiliar no desenvolvimento de planejamento de marketing",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -1859,7 +2483,7 @@
       "published": null,
       "evidence": "Recursos Humanos Auxiliar no desenvolvimento organizacional e planejamento estratégico Fazer o acompanhamento e fornecer suporte nos processos de gestão de desempenho e pesquisa de clima, com acompanhamento de etapas, comunicação aos clientes e controle de resultados Realizar o apoio no processo de treinamento e desenvolvimento",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -1912,7 +2536,7 @@
       "evidence": "Administrativa Comércio atacadista de frutas, verduras, raízes, tubérculos, hortaliças e legumes frescos Acompanhar o sistema financeiro e gerencial Apoiar a área de suporte administrativo Auxiliar na rotina administrativa",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -1937,7 +2561,7 @@
       "published": null,
       "evidence": "Administrativa Comércio atacadista de frutas, verduras, raízes, tubérculos, hortaliças e legumes frescos Acompanhar o sistema financeiro e gerencial Apoiar a área de suporte administrativo Auxiliar na rotina administrativa",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -1963,7 +2587,7 @@
       "published": null,
       "evidence": "Administrativa Comércio atacadista de frutas, verduras, raízes, tubérculos, hortaliças e legumes frescos Acompanhar o sistema financeiro e gerencial Apoiar a área de suporte administrativo Auxiliar na rotina administrativa",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -1989,7 +2613,7 @@
       "published": null,
       "evidence": "Administrativa Comércio atacadista de produtos alimentícios em geral Analisar propostas de fornecedores Auxiliar na organização de arquivos e documentos Auxiliar no controle de contas a pagar e a receber",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -2015,7 +2639,7 @@
       "published": null,
       "evidence": "Administrativa Comércio atacadista de produtos alimentícios em geral Analisar propostas de fornecedores Auxiliar na organização de documentos Auxiliar no controle de contas a pagar e a receber",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -2041,7 +2665,7 @@
       "published": null,
       "evidence": "Administrativa Acessar arquivos diversos e auxiliar na execução de rotinas da área Analisar investimentos e custos Auxiliar na confecção e atualização de planilhas",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -2067,7 +2691,7 @@
       "published": null,
       "evidence": "Economia Auxiliar nos documentos administrativos Conduzir o acompanhamento da gestão de carteiras Auxiliar no acompanhamento de planilhas e controle do setor",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -2119,7 +2743,7 @@
       "published": null,
       "evidence": "Administrativa Atividades de cobranças e informações cadastrais Acessar arquivos diversos e auxiliar na execução de rotinas da área Acompanhar o atendimento ao cliente Auxiliar nos procedimentos administrativos do setor",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -2145,7 +2769,7 @@
       "published": null,
       "evidence": "Economia Previdência complementar fechada Realizar atividade supervisionada de aprendizado na análise de dados Auxiliar em atividades do setor",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -2172,7 +2796,7 @@
       "evidence": "… matriculado em cursos de: Engenharias, Administração, Contabilidade, Economia, Relações Internacionais, Engenharia de Produção e relacionados ; Ter interesse e afinidade por áreas de manufatura e rotinas de fábrica; Possuir Inglês de nível Intermediário para Avançado; Ter disponibilidade para estagiar pelo período de 02 anos, 30h por semana; Possuir o direito de estagiar legalmente no Brasil. Linha do Tempo do Processo Seletivo: O nosso Programa",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "rio"
       ]
@@ -2198,7 +2822,7 @@
       "evidence": "… matriculado em cursos de: Engenharias, Administração, Contabilidade, Economia, Relações Internacionais, Engenharia de Produção e relacionados ; Ter interesse e afinidade por áreas de manufatura e rotinas de fábrica; Possuir Inglês de nível Intermediário para Avançado; Ter disponibilidade para estagiar pelo período de 02 anos, 30h por semana; Possuir o direito de estagiar legalmente no Brasil. Linha do Tempo do Processo Seletivo: O nosso Programa",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "rio"
       ]
@@ -2223,7 +2847,7 @@
       "published": "2026-12-09T00:00:00.000",
       "evidence": "…nhias aéreas e marítimas Se você é estudante de Comércio Exterior, Logística ou Relações internacionais e tem interesse em fazer parte do time da ILS Cargo, faça seu cadastro!",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "rio"
@@ -2275,8 +2899,8 @@
       "published": "2026-11-18T00:00:00.000",
       "evidence": "Consultoria de Recursos Humanos busca profissional Estágio em Administração em Rio de Janeiro (Centro). A Vencer RH surgiu em 2007, ela foi fundada por profissionais da área de RH que resolveram juntar conhecimentos e criar uma consultoria que oferecesse um serviço diferenciado, com qualidade, rapidez, eficiência e principalmente, parceria com seus clientes. Juntamente com o compromisso do desenvolvimento profissional e social. ",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-15T10:09:22.527508+00:00",
-      "status": "não encontrada na última coleta",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
       "searchScopes": [
         "rio"
       ]
@@ -2354,7 +2978,7 @@
       "evidence": "…ndo com relatórios, apresentações e discussões estratégicas para a região. Área Comercial : o estagiário da área comercial irá suportar em atividades do uso estratégico de dados de mercado, cliente e competidores e da construção eficiente de dashboards gerenciais como: Construção de estratégias comerciais ganhadoras para as oportunidades identificadas e prospectadas no mercado, Gerenciamento dos processos e stakeholders envolvidos no processo com",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "rio"
       ]
@@ -2379,7 +3003,7 @@
       "published": "2026-12-14T00:00:00.000",
       "evidence": "Agência de Integração de Estágio busca profissional Estagiária em Administração de Empresas em Rio de Janeiro (Jacarepaguá). O Provedor de Talentos iniciou sua trajetória no ano de 2002 como Agente de Integração, desenvolvendo soluções customizadas atendendo aos interesses dos clientes na execução dos Programas de Desenvolvimento de Recursos Humanos, propiciando a capacitação e a qualificação dos jovens para o mercado de trabalho, a",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "rio"
@@ -2405,7 +3029,7 @@
       "published": "2026-12-09T00:00:00.000",
       "evidence": "Agência de integração de estágio busca profissional Estágio em Administração em Rio de Janeiro (Barra da Tijuca). A Super Estágios é uma empresa especializada na gestão de programas de estágio, atuando na integração entre empresas, estudantes e instituições de ensino. Oferece serviços de recrutamento, seleção, administração e acompanhamento de estagiários, utilizando soluções tecnológicas para gerenciar os processos e facilitar a",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "rio"
@@ -2457,7 +3081,7 @@
       "published": "2026-12-10T00:00:00.000",
       "evidence": "…oração, a ética, a diversidade, a transparência e a inovação . Como é Consultor Comercial de Negócios Pleno: Estamos buscando uma pessoa estratégica, consultiva e orientada a resultados para fazer parte do nosso time Comercial, atuando diretamente na gestão e desenvolvimento de contas B2B. Se você gosta de entender o negócio do cliente, identificar oportunidades, construir estratégias comerciais e transformar relacionamento em resultado, essa opo",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "remote"
@@ -2483,7 +3107,7 @@
       "published": "2026-12-09T00:00:00.000",
       "evidence": "Auxiliar no planejamento e na produção de conteúdos para mídias digitais; Realizar captação e edição de fotos e vídeos; Desenvolver roteiros, legendas e materiais gráficos; Apoiar a criação de campanhas publicitárias e conteúdos para e-commerce; Auxiliar no gerenciamento das redes sociais e do calendário de publicações; Acompanhar métricas de desempenho e tendências digitais; Identificar oportunidades de conteúdo relacionadas aos produtos, proces",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "rio"
@@ -2509,7 +3133,7 @@
       "published": "2026-12-10T00:00:00.000",
       "evidence": "…a você. Sua missão: Apoiar as rotinas operacionais e administrativas da área de Logística, contribuindo para o acompanhamento dos pedidos, movimentação de mercadorias, controles e indicadores, garantindo organização, precisão das informações e suporte eficiente aos processos logísticos da empresa. O que você vai fazer no dia a dia: Apoiar o acompanhamento de pedidos, separações, expedições e entregas; Auxiliar no controle de entrada e saída de me",
       "firstSeen": "2026-12-15T10:09:22.527508+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "rio"
@@ -2613,7 +3237,7 @@
       "published": "2026-12-01T20:48:45.474Z",
       "evidence": "….Responsabilidades e atribuiçõesDurante o estágio, você poderá apoiar o time de Marketing em atividades como:Executar campanhas de Marketing B2B a partir de briefing: montagem de e-mails, landing pages e listas no CRM, sob revisão;Programar publicações do calendário editorial e elaborar rascunhos de textos para aprovação;Produzir e adaptar peças digitais, apresentações, one-pagers e materiais comerciais a partir de templates; Apoiar a organização",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -2639,7 +3263,7 @@
       "published": "2026-12-01T19:03:44.921Z",
       "evidence": "…ais das lojas, conforme orientações e padrões definidos.Realizar o cadastro e a importação de produtos, imagens, categorias e demais conteúdos nas plataformas.Apoiar a organização e atualização de informações em planilhas utilizadas durante os projetos de implantação.Executar testes básicos de navegação, funcionalidades, filtros e fluxo de compra, identificando possíveis inconsistências.Apoiar o time de Implantação e Suporte na identificação e re",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -2666,7 +3290,7 @@
       "evidence": "… aos detalhes e com interesse em aprender sobre educação corporativa, processos administrativos e ferramentas digitais. Como será o dia a dia: Organização e acompanhamento dos treinamentos: apoiar o planejamento e o acompanhamento de cronogramas, agendas, checklists e prazos; auxiliar na preparação de materiais e recursos; acompanhar as etapas anteriores, durante e posteriores à realização dos treinamentos.Gestão de informações e controles operac",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -2691,7 +3315,7 @@
       "published": "2026-12-04T22:02:30.837Z",
       "evidence": "…abilidades e atribuiçõesRequisitos e qualificaçõesFormação superior cursando em Logística, Administração, Ciências Contábeis, Engenharia de Produção ou áreas afins;Conhecimento básico no Pacote Office. Requisitos e qualificações- Bolsa Auxílio: R$ 1.300,00- Vale-transporte- Vale refeição OU Vale alimentação- Gympass",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -2717,7 +3341,7 @@
       "published": "2026-12-03T11:20:16.301Z",
       "evidence": "… e iniciativa.#somosGSH #GSHcorpResponsabilidades e atribuições Prestar suporte administrativo e operacional aos processos de Atração e Seleção;Apoio a gestão de pagamentos da área (lançamento de notas fiscais)Suporte na criação e atualização de planilhas ;Criação de relatórios e suporte na atualização de indicadores;Apoio ao programa de indicação de talentos, Jovem aprendiz e EstagioRequisitos e qualificaçõesCursando Ensino Superior em Engenhari",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -2743,7 +3367,7 @@
       "published": "2026-12-02T21:22:40.262Z",
       "evidence": "…ncia que entregamos aos nossos clientes.Estamos buscando um(a) Estagiário(a) de Marketing para fazer parte do nosso time.Responsabilidades e atribuiçõesNesta posição, você terá a oportunidade de contribuir diretamente para os resultados da área, atuando nas principais atividades e desafios relacionados à função.PRINCIPAIS RESPONSABILIDADES:Criação de legendas e conteúdo para redes sociais (instagram, facebook, tiktok e pinterest);Programação de p",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -2769,7 +3393,7 @@
       "published": "2026-12-02T17:34:18.904Z",
       "evidence": "Winner RH contrata para Cliente Responsabilidades e atribuiçõesRealizar pesquisas e identificar oportunidades de aquisição de imóveis em leilões, por meio de plataformas de leiloeiros e sites especializados;Efetuar arrematações de móveis e acompanhar oportunidades relacionadas a leilões;Realizar análises preliminares de oportunidades imobiliárias, avaliando informações iniciais para identificar a viabilidade de prosseguimento;Elaborar materiais d",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -2795,7 +3419,7 @@
       "published": "2026-12-02T18:33:52.050Z",
       "evidence": "…, a pessoa vai trabalhar na criação de campanhas digitais, manter as rotinas de marketing em andamento e desenvolver materiais que dão suporte ao comercial e às demais áreas da empresa. Responsabilidades e atribuiçõesApoiar a criação e o acompanhamento de campanhas no Google Ads e no Meta AdsAtualizar planilhas e relatórios com os resultados das campanhasAjudar a montar e revisar landing pages, formulários de captação e e-mails de nutriçãoConferi",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -2848,7 +3472,7 @@
       "evidence": "Administrativa Administração pública em geral NA AUTUACAO DE PROCESSOS E DOCUMENTOS NA TRAMITACAO DE DOCUMENTOS NO SISTEMA MGP NAS DEMAIS ATIVIDADES COMPATIVEIS COM A AREA DE FORMACAO DO ESTUDANTE",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -2873,7 +3497,7 @@
       "published": null,
       "evidence": "Comunicação Comércio varejista de outros produtos não especificados anteriormente Auxiliar no controle de publicações Conduzir o apoio à edição Auxiliar em atividades do setor",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -2899,7 +3523,7 @@
       "published": null,
       "evidence": "Administrativa Locação de mão-de-obra temporária Acessar arquivos diversos e auxiliar na execução de rotinas da área Auxiliar na programação de treinamentos Auxiliar no controle de planilhas Preparar relatórios financeiros Alimentar planilhas de KPIs mensais",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -2925,7 +3549,7 @@
       "published": null,
       "evidence": "Economia Fabricação de outros produtos químicos não especificados anteriormente Auxiliar a coleta e análise de informações Auxiliar na elaboração de indicadores Criar planilhas para análise e mapas indicadores Desenvolver apresentações Elaborar relatórios de finanças",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -2951,7 +3575,7 @@
       "published": null,
       "evidence": "Administrativa Outras atividades de serviços prestados principalmente às empresas não especificadas anteriormente Acessar arquivos diversos e auxiliar na execução de rotinas da área Acompanhar o atendimento ao cliente Acompanhar o atendimento às redes estratégicas (telefônico e por e-mail) Auxiliar no agendamento de prazos em sistema interno Auxiliar no acompanhamento",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -3003,7 +3627,7 @@
       "published": null,
       "evidence": "Comércio Exterior Conduzir a geração de relatórios Conduzir apoio aos processos de elaboração de propostas Auxiliar no preenchimento de planilhas",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -3029,7 +3653,7 @@
       "published": null,
       "evidence": "Administrativa Administração pública em geral dos procedimentos de regularização fundiária em elaboração de despachos ANÁLISE DE PROCESSOS ADMINISTRATIVOS E JUDICIAIS",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -3107,7 +3731,7 @@
       "published": null,
       "evidence": "Administrativa Comércio atacadista de outros produtos químicos e petroquímicos não especificados anteriormente Acompanhar a entrada e saída de documentos Analisar documentos e planilhas Apoiar no acompanhamento dos processos de etiquetagem das cargas nos armazéns",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -3211,7 +3835,7 @@
       "published": null,
       "evidence": "Administrativa Fornecimento de alimentos preparados preponderantemente para empresas Auxiliar na organização de arquivos e documentos Auxiliar na rotina administrativa Colaborar na elaboração de documentos, relatórios, planilhas e demais documentos administrativos",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -3289,7 +3913,7 @@
       "published": null,
       "evidence": "Administrativa Acessar arquivos diversos e auxiliar na execução de rotinas da área Acompanhar levantamento das necessidades dos clientes Atuar no atendimento telefônico ao cliente",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -3420,7 +4044,7 @@
       "evidence": "Administrativa Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários o time comercial na manutenção da planilha de eventos processos dos eventos",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -3471,7 +4095,7 @@
       "published": "2026-12-02T00:00:00.000",
       "evidence": "…aduação superior em curso em Psicologia, Administração, Engenharia de Produção, Relações Internacionais, Comunicação, Letras ou áreas relacionadas, com previsão de conclusão do curso entre jul/28 e dez/28; 2) Inglês e/ou Espanhol Avançados; 3) Conhecimento em Pacote Office; 4) Disponibilidade para estagiar 30 horas semanais (09h00 às 16h00 com 1h de almoço) em modalidade remota. Benefícios Bolsa-auxílio (valor compatível com o mercado); Recesso r",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "remote"
@@ -3549,7 +4173,7 @@
       "published": "2026-11-30T00:00:00.000",
       "evidence": "Consultoria de Recursos Humanos busca profissional Estagiário na área de Direito em Rio de Janeiro (Centro). A SpeedJob é uma consultoria de recursos humanos especializada em recrutamento e seleção, atuando com processos ágeis e personalizados para conectar empresas aos profissionais ideais. Também oferecem serviços como avaliação grafológica, programas de estágio e trainee, consult",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "rio"
@@ -3601,7 +4225,7 @@
       "published": "2026-12-01T00:00:00.000",
       "evidence": "…Responsabilidades e atribuições Durante o estágio, você poderá apoiar o time de Marketing em atividades como: Executar campanhas de Marketing B2B a partir de briefing: montagem de e-mails, landing pages e listas no CRM, sob revisão; Programar publicações do calendário editorial e elaborar rascunhos de textos para aprovação; Produzir e adaptar peças digitais, apresentações, one-pagers e materiais comerciais a partir de templates; Apoiar a organiza",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "remote"
@@ -3680,7 +4304,7 @@
       "evidence": "Consultoria de recursos humanos busca profissional Estágio Administrativo em Rio de Janeiro (São Cristóvão). A Ultra+ RH é uma consultoria de RH ágil e especializada. Seus serviços são focados em: terceirização da folha de pagamento, recrutamento e seleção e contratação de estagiários. Trazem também soluções personalizadas que atendam às necessidades das empresas. O que importa para a Ultra+ RH é gerar aquisição de talentos p",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "rio"
       ]
@@ -3706,7 +4330,7 @@
       "evidence": "Apoiar as rotinas operacionais do financeiro, atuando no contas a receber (faturamento) e no contas a pagar, para que lançamentos, pagamentos e controles fiquem corretos e em dia. Esse é um estágio com responsabilidades reais: você vai participar ativamente da rotina do time desde o começo. Buscamos alguém com vontade de verdade de aprender e trabalhar. Principais atividades Apoiar o faturamento e aco",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "remote"
       ]
@@ -3731,7 +4355,7 @@
       "published": "2026-12-07T00:00:00.000",
       "evidence": "Se você se identifica com uma empresa jovem, dinâmica e ágil, onde a inquietude e a sede por inovação são princípios, e que tem como objetivo a entrega com foco na qualidade e na superação das expectativas do cliente, seu lugar é na Vertem! Aqui, valorizamos a colaboração e a criatividade, sempre buscando soluções inovadoras para os desafios do mercado. Nossa equipe é composta por profissionais apaixonados e comprometidos, que trabalham em um amb",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "remote"
@@ -3757,8 +4381,8 @@
       "published": "2026-12-02T00:00:00.000",
       "evidence": "Atividades: Apoio na implementação de campanhas de marketing nos diferentes canais, tais como: mídia offline, online, agência de publicidade e design, influenciadores, briefing e aprovação das peças publicitárias; Controle de material promocional e brindes; Atendimento a áreas internas e stakeholders na criação e produção de peças (em parceria com o designer), atuando como \"guardião da marca\"; Acompanhamento dos eventos e ações internas para prod",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
-      "lastSeen": "2026-12-08T02:17:50.576864+00:00",
-      "status": "não encontrada na última coleta",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
       "searchScopes": [
         "rio"
       ]
@@ -3809,7 +4433,7 @@
       "published": "2026-12-05T00:00:00.000",
       "evidence": "…ilidades e atribuições Requisitos e qualificações Formação superior cursando em Logística, Administração, Ciências Contábeis, Engenharia de Produção ou áreas afins; Conhecimento básico no Pacote Office. Requisitos e qualificações Bolsa Auxílio: R$ 1.300,00 Vale-transporte Vale refeição OU Vale alimentação Gympass Somos a Betunel, uma das mais antigas e tradicionais empresas distribuidores de derivados de petróleo do país. Criada em 1967, nossa hi",
       "firstSeen": "2026-12-08T02:17:50.576864+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "rio"
@@ -3887,7 +4511,7 @@
       "published": "2026-11-30T20:03:00.268Z",
       "evidence": "A equipe de Marketing da Nomus é responsável pelas ações para atrair novos clientes, fortalecer o relacionamento com quem já usa nossas soluções e apoiar a comunicação interna com a equipe.No estágio, você vai começar com foco em design, trabalhando de perto com a designer da Nomus. Vai aprender a aplicar nossa identidade visual e apoiar a criação de peças para redes sociais, e-m",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -3913,7 +4537,7 @@
       "published": "2026-11-27T15:34:28.102Z",
       "evidence": "Sobre a Estante Mágica ✨A Estante Mágica é um negócio de impacto social que acredita no poder da educação para transformar o mundo. Nosso objetivo é ambicioso: impactar 1 bilhão de crianças até 2030! E você pode fazer parte dessa missão incrível, ajudando-nos a dar voz às próximas gerações.Você também acredita que a educação pode transformar o mundo? Na Estante Mágica, somos apaixonados por promover a leitura e a escrita na",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -3939,7 +4563,7 @@
       "published": "2026-11-30T14:21:44.922Z",
       "evidence": "…Requisitos e qualificaçõesCursando Ciência Política, Direito, Ciências Sociais, Relações Internacionais ou áreas correlatas.A partir do 5º período.Pacote Office intermediário.Boa comunicação e capacidade de relacionamento.Perfil curioso, analítico, organizado e atento aos detalhes. Diferenciais Conhecimento em Siga Lei ou ferramentas de monitoramento legislativo; Interesse ou conhecimento em Inteligência Artificial, incluindo criação de prompts e",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -3991,7 +4615,7 @@
       "published": "2026-11-27T17:50:01.304Z",
       "evidence": "…ino superior em andamento em Administração, Gestão Ambiental, Ciências Sociais, Relações Internacionais, Comunicação Social ou áreas correlatas;Conhecimento do Pacote Office ou Google Workspace, especialmente planilhas e apresentações;Boa comunicação oral e escrita;Capacidade de organização e análise de informações;Interesse por sustentabilidade, ESG, responsabilidade social e gestão de projetos.Informações adicionaisVR e/ou VA; Vale-Transporte; ",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -4017,7 +4641,7 @@
       "published": "2026-11-27T12:18:42.012Z",
       "evidence": "A vaga:Buscamos uma pessoa para atuar em nosso time administrativo financeiro.Você fará parte de um time multidisciplinar prestando o suporte necessário às demandas da área. Responsabilidades e atribuiçõesNo seu dia-a-dia você vai:Atuar com lançamento de títulos no sistema; Auxiliar em faturamentos, cobranças, pagamentos; Responder e-mails da área financeira; Conciliação de movimentação financeira; Garantir suporte a t",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -4043,7 +4667,7 @@
       "published": "2026-11-24T14:08:34.416Z",
       "evidence": "A Dermage é sinônimo de qualidade e cuidado. Cuidado ao cuidar da pele de verdade, com ativos de alta concentração. Cuidado ao pensar e desenvolver produtos para a pele brasileira há 30 anos, criando fórmulas nas mais variadas texturas e para suas diversas necessidades.Com criatividade, estudos e muitas pesquisas, a Dermage se tornou uma das marcas de dermocosméticos mais queridinhas das brasileiras. Seus produtos, desenvolvidos com ativos de alt",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -4069,7 +4693,7 @@
       "published": "2026-11-25T15:53:38.564Z",
       "evidence": "…parceiros;Acompanhar o calendário editorial e apoiar a execução de campanhas de Marketing;Prestar suporte à equipe de Comunicação e Marketing nas demandas diárias da área.Requisitos e qualificaçõesEstar cursando ensino superior em Jornalismo, Publicidade e Propaganda, Relações Públicas, Marketing, Letras ou áreas correlatas;Boa redação e domínio da língua portuguesa;Conhecimento básico ou interesse em marketing de conteúdo, SEO e storytelling;Fam",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -4122,7 +4746,7 @@
       "evidence": "Administrativa Fabricação de medicamentos alopáticos para uso humano Acompanhar os indicadores das atividades desenvolvidas pela área e auxiliar na atualização Auxiliar a cotação, contratação de fornecedores e acompanhamento da produção de materiais Auxiliar nas atividades administrativas do setor",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -4199,7 +4823,7 @@
       "published": null,
       "evidence": "RELACOES INTERNACIONAIS Atividades de associações de defesa de direitos sociais Conduzir o auxílio na organização de eventos e reuniões da área Realizar suporte no atendimento aos profissionais Auxiliar no acompanhamento de demandas via e-mail do setor",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -4225,7 +4849,7 @@
       "published": null,
       "evidence": "Administrativa Hotéis Acessar arquivos diversos e auxiliar na execução de rotinas da área Auxiliar no atendimento a clientes Auxiliar no suporte administrativo e operacional",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -4329,7 +4953,7 @@
       "published": null,
       "evidence": "Administrativa Outras sociedades de participação, exceto holdings Classificar entrada e saída de materiais Fazer controle de contratos Oferecer suporte ao time comercial na elaboração de propostas comerciais e materiais Realizar atendimento e contato com patrocinadores, clientes e empresas Organizar arquivos de propostas, contratos, etc",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -4382,7 +5006,7 @@
       "evidence": "Administrativa Acessar arquivos diversos e auxiliar na execução de rotinas da área Participar e apoiar na elaboração de atas de reuniões de trabalho/projetos Realizar a coordenação e organizar todos os conteúdos da área",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -4408,7 +5032,7 @@
       "evidence": "Administrativa Acessar arquivos diversos e auxiliar na execução de rotinas da área Apurar as vendas das lojas no mês com clareza e disciplina Auxiliar a reformulação da rotina de geração da base de pendências de escritórios externos Auxiliar na consolidação de metas de resultado da Diretoria de Crédito e cobrança Realizar a formatação de documentos diversos em Word, E",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -4460,7 +5084,7 @@
       "evidence": "Administrativa Educação profissional de nível técnico Auxiliar a análise de relatórios gerenciais Auxiliar as áreas de suporte Auxiliar na geração e controle de cadastros de fornecedores e clientes Auxiliar na rotina administrativa Auxiliar nas atividades administrativas do setor",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -4486,7 +5110,7 @@
       "evidence": "Administrativa Educação profissional de nível técnico Auxiliar a análise de relatórios gerenciais Auxiliar as áreas de suporte Auxiliar na rotina administrativa Auxiliar nas atividades administrativas do setor Auxiliar no relacionamento",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -4590,7 +5214,7 @@
       "evidence": "Marketing Auxiliar no atendimento ao cliente Auxiliar no suporte de marketing e vendas Acompanhamento de jobs de comunicação interna junto ao atendimento Auxiliar na força de vendas para atendimento das necessidades de marketing Auxiliar o departamento comercial de marketing Auxiliar o departamento de marketing no plano mensal de metas e prospecção de novos clientes",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -4616,7 +5240,7 @@
       "evidence": "Administrativa Acompanhamento dos projetos relacionados a produtos, análise dos materiais de comunicação para validação e elaboração de estudos e relatórios Acompanhar o controle de chegada de notas fiscais Acompanhar processos de inventários",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -4642,7 +5266,7 @@
       "evidence": "Administrativa Gestão e administração da propriedade imobiliária Auxiliar nas rotinas administrativas do setor Auxiliar no atendimento ao público Auxiliar no controle de documentos e processos",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -4668,7 +5292,7 @@
       "evidence": "Administrativa Gestão e administração da propriedade imobiliária Auxiliar nas rotinas administrativas Auxiliar no atendimento ao público Auxiliar no controle de documentos e processos",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -4745,7 +5369,7 @@
       "published": null,
       "evidence": "Administrativa Treinamento em desenvolvimento profissional e gerencial Acessar arquivos diversos e auxiliar na execução de rotinas da área Acompanhar o atendimento ao cliente Atuar no atendimento telefônico ao cliente Elaborar planejamento de vendas, agendando visitas Fazer agenda de relacionamento com clientes internos",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -4798,7 +5422,7 @@
       "evidence": "Administrativa Acessar arquivos diversos e auxiliar na execução de rotinas da área Auxiliar no controle de planilhas Auxiliar no suporte administrativo e operacional",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -4823,7 +5447,7 @@
       "published": "2026-11-30T00:00:00.000",
       "evidence": "…equisitos e qualificações Cursando Ciência Política, Direito, Ciências Sociais, Relações Internacionais ou áreas correlatas. A partir do 5º período. Pacote Office intermediário. Boa comunicação e capacidade de relacionamento. Perfil curioso, analítico, organizado e atento aos detalhes. Diferenciais Conhecimento em Siga Lei ou ferramentas de monitoramento legislativo; Interesse ou conhecimento em Inteligência Artificial, incluindo criação de promp",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "remote"
@@ -4849,7 +5473,7 @@
       "published": "2026-11-30T00:00:00.000",
       "evidence": "…tratégicas do dia a dia. Requisitos e qualificações Cursando ensino superior em Relações Internacionais, Relações Institucionais, Relações Governamentais, Ciência Política, Direito, Ciências Sociais ou áreas correlatas. Estar, preferencialmente, a partir do 5º período da graduação. Previsão de formatura: 2028.1/ 2028.2 Pacote Office em nível intermediário. Boa comunicação verbal e escrita. Perfil curioso, organizado, analítico e com vontade de ap",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "remote"
@@ -4927,7 +5551,7 @@
       "published": "2026-11-27T00:00:00.000",
       "evidence": "…complexas, ajustes em rotinas e correções em banco de dados (MySQL). Realizar a importação, monitoramento e correção de pedidos provenientes dos OBTs (Argo, Reserve e Lemontech entre outros), garantindo a integração adequada com o ERP Benner via módulo Integratur (REST e SOAP). Desenvolver e manter macros em Visual Basic (VB), além de apoiar e conduzir GMUDs de atualização do sistema nos servidores da infraestrutura. Monitorar e reduzir o backlog",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "remote"
@@ -4979,7 +5603,7 @@
       "published": "2026-11-27T00:00:00.000",
       "evidence": "Sobre a Estante Mágica A Estante Mágica é um negócio de impacto social que acredita no poder da educação para transformar o mundo. Nosso objetivo é ambicioso: impactar 1 bilhão de crianças até 2030! E você pode fazer parte dessa missão incrível, ajudando-nos a dar voz às próximas gerações. Você também acredita que a educação pode transformar o mundo? Na Estante Mágica, somos apaixonados por promover a leitura e a escrita n",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "remote"
@@ -5031,8 +5655,8 @@
       "published": "2026-11-27T00:00:00.000",
       "evidence": "Consultoria de recursos humanos busca profissional Estagiário na área de Administração em Rio de Janeiro. A Motus RH é especializada em soluções de Recursos Humanos, oferecendo recrutamento e seleção estratégico, programas de estágio e trainee, outplacement e desenvolvimento profissional. Com mais de 15 anos de experiência em Gestão de Pessoas, conecta estratégia e olhar humano para apoiar empresas na formação de equipes e profissionais em",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
-      "lastSeen": "2026-12-15T10:09:22.527508+00:00",
-      "status": "não encontrada na última coleta",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
       "searchScopes": [
         "rio"
       ]
@@ -5057,7 +5681,7 @@
       "published": "2026-11-26T00:00:00.000",
       "evidence": "Agência de integração de estágio busca profissional Estágio em Economia, Administração e Contabilidade - Centro, RJ em Rio de Janeiro (Centro). A Super Estágios é uma empresa especializada na gestão de programas de estágio, atuando na integração entre empresas, estudantes e instituições de ensino. Oferece serviços de recrutamento, seleção, administração e acompanhamento de estagiários, utilizando soluções tecnológicas para gerenc",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "rio"
@@ -5110,7 +5734,7 @@
       "evidence": "Empresa especialista em crédito consignado busca profissional Estágio Administrativo em São Paulo (República). A VipCred é uma empresa de consultoria, assessoria e intermediação financeira, com atuação voltada principalmente à oferta e ao encaminhamento de operações de crédito consignado. Também divulga serviços relacionados a empréstimos pessoais, refinanciamento e seguros. Responsabilidades: Acompanha diariamente os resultados, Monito",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "remote"
       ]
@@ -5214,7 +5838,7 @@
       "evidence": "Agência de integração de estágio busca profissional Estágio em Marketing, Marketing Digital e Comunicação em Rio de Janeiro (Barra da Tijuca). A Super Estágios é uma empresa especializada na gestão de programas de estágio, atuando na integração entre empresas, estudantes e instituições de ensino. Oferece serviços de recrutamento, seleção, administração e acompanhamento de estagiários, utilizando soluções tecnológicas para gerenci",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "rio"
       ]
@@ -5291,7 +5915,7 @@
       "published": "2026-11-30T00:00:00.000",
       "evidence": "A Equanimüs está com vaga de estágio em Marketing para apoiar a divulgação dos produtos da plataforma GovOne, das vagas e da marca, em quatro frentes: redes sociais e conteúdo, design de peças, site e landing pages, e vídeos curtos. É uma oportunidade para quem quer começar no marketing de uma empresa de tecnologia para o setor público e aprender na prática a planejar, produzir e medir conteúdo. Remoto · Es",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "remote"
@@ -5318,7 +5942,7 @@
       "evidence": "Agência de integração de estágio busca profissional Estágio Técnico em Logística e Administração em Rio de Janeiro (Vargem Grande). A Super Estágios é uma empresa especializada na gestão de programas de estágio, atuando na integração entre empresas, estudantes e instituições de ensino. Oferece serviços de recrutamento, seleção, administração e acompanhamento de estagiários, utilizando soluções tecnológicas para gerenciar os processos e f",
       "firstSeen": "2026-12-01T02:34:02.251666+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "rio"
       ]
@@ -5473,7 +6097,7 @@
       "published": "2026-11-16T23:10:22.577Z",
       "evidence": "…ração e revogação, para uso em auditorias.Executar solicitações sensíveis, como exportação de dados e exclusão em massa, seguindo o fluxo de aprovação e registrando tudo.Apoiar a documentação dos procedimentos de acesso e sugerir melhorias e automações na rotina. Requisitos e qualificaçõesCursando graduação em Sistemas de Informação, Ciência da Computação, Segurança da Informação, Gestão de TI ou áreas afins.Noções de controle de acesso: autentic",
       "firstSeen": "2026-11-24T00:02:04.897713+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -5629,7 +6253,7 @@
       "published": null,
       "evidence": "Administrativa Administração pública em geral Auxiliar na impressão e envio de boletos Auxiliar na análise diária de documentação",
       "firstSeen": "2026-11-24T00:02:04.897713+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -5941,8 +6565,8 @@
       "published": null,
       "evidence": "Administrativa Educação infantil - pré-escola Controlar materiais Controlar os agendamentos de reuniões e atividades da coordenação Manter agenda atualizada Elaborar e atualizar relatórios Auxiliar rotinas administrativas",
       "firstSeen": "2026-11-24T00:02:04.897713+00:00",
-      "lastSeen": "2026-12-15T10:09:22.527508+00:00",
-      "status": "não encontrada na última coleta",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -6513,8 +7137,8 @@
       "published": "2026-11-18T00:00:00.000",
       "evidence": "Descrição da vaga: pCIEE RIO em parceria com a FAPES busca estudantes de Administração Economia Engenharias Ciências contábeis ou Direito a partir do 3º período para estagiar na área de Controles Internos da empresa /p Grade Horária: 30 horas Semanais e 2 folgas Semanais Atividades: Alimentar e atualizar o sistema de controles internos (processos, riscos, controles, testes, evidências e planos de ação);,Apoiar o mapeamento e a modelagem de",
       "firstSeen": "2026-11-24T00:02:04.897713+00:00",
-      "lastSeen": "2026-12-15T10:09:22.527508+00:00",
-      "status": "não encontrada na última coleta",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
       "searchScopes": [
         "rio"
       ]
@@ -6592,7 +7216,7 @@
       "evidence": "…s da área de Compliance. Requisitos: Estar cursando graduação em Administração, Economia, Engenharia, Finanças ou Ciências Contábeis; Conhecimento intermediário ou avançado em Excel; Afinidade com tecnologia e facilidade no uso de sistemas e softwares; Interesse em desenvolver conhecimentos na área de Compliance, PLD e Prevenção a Fraudes. Escolaridade Mínima: Ensino Superior Formação desejada: Administração de empresas, Ensino Superior Economia,",
       "firstSeen": "2026-11-24T00:02:04.897713+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "remote"
       ]
@@ -6670,7 +7294,7 @@
       "evidence": "Empresa no segmento tecnologia da informação, contrata Estagiário do curso de MARKETING cursando entre os períodos 1° e 3°. Local: Taquara, RJ Horário: 10h às 16h Remuneração: R$1114,17 Benefícios: Auxílio transporte + TotalPass +Day Off no aniversário Requisitos: Habilidades em ferramentas como Canva e CapCut Atividades: Comunicar ações de loja e treinamentos; criar artes para eventos, treinamentos e promoções; alimentar planilha de controle d",
       "firstSeen": "2026-11-24T00:02:04.897713+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "rio"
       ]
@@ -6799,7 +7423,7 @@
       "published": "2026-11-17T00:00:00.000",
       "evidence": "…a contínua nos processos. Requisitos e qualificações Requisitos e Qualificações Cursando Administração, Comunicação Social, Relações Públicas, Marketing, Publicidade e Propaganda ou áreas correlatas. Pacote Office: Excel intermediário. Boa redação e comunicação verbal clara, formal e empática. Familiaridade ou interesse prático no uso de ferramentas de Inteligência Artificial para produtividade no dia a dia. Perfil Comportamental (O que buscamos ",
       "firstSeen": "2026-11-24T00:02:04.897713+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "remote"
@@ -6825,7 +7449,7 @@
       "published": "2026-11-16T21:00:48.293Z",
       "evidence": "Se você está buscando uma oportunidade para ingressar no time do Comercial da Bagaggio, chegou sua hora!Contribuir efetivamente com o crescimento dos nossos colaboradores é uma das premissas que temos por aqui. Por isso, buscamos pessoas que tragam novas ideias, energia, e que tenham sede de conhecimento, evolução e que queiram participar ativamente do nosso processo constante de mudanças e expansão. Queremos profissionais versátei",
       "firstSeen": "2026-11-16T22:17:28.899456+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -6904,7 +7528,7 @@
       "evidence": "… automatização de tarefas e processos operacionais;Aplicação de IA na rotina da logística;Desenvolvimento de análises e indicadores para suporte à tomada de decisão;Participação em projetos de melhoria contínua e iniciativas de dados;Apresentação periódica de resultados e indicadores da área;Interface com áreas como Operações, Comercial, FP&A, FH e S&OP.Requisitos e qualificaçõesEnsino superior cursando;Conhecimento em Excel;Conhecimento em Power",
       "firstSeen": "2026-11-16T22:17:28.899456+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -7527,7 +8151,7 @@
       "published": "2026-11-16T00:00:00.000",
       "evidence": "…e. Requisitos Ensino superior em andamento em Administração, Comércio Exterior, Relações Internacionais, engenharia de produção ou áreas correlatas; Conhecimento do Pacote Office; Boa comunicação, organização e interesse em aprender; Disponibilidade para estagiar 6 horas diárias.",
       "firstSeen": "2026-11-16T22:17:28.899456+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "rio"
@@ -7554,7 +8178,7 @@
       "evidence": "…alta complexidade. Requisitos e qualificações Estar regularmente matriculado em qualquer curso de Ensino Superior; Possuir previsão de formatura a partir de 2028.2 ; Ter disponibilidade para estagiar presencialmente 6 horas por dia , em horário comercial; Ter interesse em desenvolvimento profissional e aprendizado contínuo; Identificação com os valores e comportamentos da Eneva. Benefícios Bolsa-auxílio compatível com o mercado; Vale-refeição e/o",
       "firstSeen": "2026-11-16T22:17:28.899456+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "rio"
       ]
@@ -7814,7 +8438,7 @@
       "evidence": "…SOBRE A VAGA Estamos em busca de um(a) Estagiário(a) para atuar como Assistente Comercial em nossa operação de planos de saúde empresariais e seguros. Esta é uma oportunidade para quem deseja desenvolver carreira na área comercial, aprendendo na prática sobre vendas consultivas, relacionamento com clientes, CRM, pós venda e organização de uma operação de Inside Sales. Mais do que experiência, valorizamos atitude, responsabilidade e disposição par",
       "firstSeen": "2026-11-16T22:17:28.899456+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "rio"
       ]
@@ -7892,7 +8516,7 @@
       "evidence": "…e qualificações O que esperamos de você: Formação acadêmica: universitários dos cursos de Economia, Administração, Ciências Contábeis, Matemática, Estatística, Engenharias, Publicidade e Propaganda, Marketing e áreas correlatas, com vínculo ativo em universidades internacionais; Conhecimento técnico: domínio avançado do Pacote Office; Idioma: inglês em nível avançado. A fluência será considerada um diferencial; Perfil analítico: interesse pelo me",
       "firstSeen": "2026-11-16T22:17:28.899456+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "rio"
       ]
@@ -7944,7 +8568,7 @@
       "evidence": "Atividades: Apoio na elaboração e criação de peças de marketing Apoio na edição de vídeos simples Apoio na reprodução e fechamento de campanhas Apoio no manuseio dos programas de marketing digital Apoio e suporte em atividades administrativas Horário de atuação: 08h às 14h (Zona Sul) Ensino Superior em áreas de Comunicação, Marketing, Publicidade e Propaganda, e áreas correlatas . Escolaridade Mínima: Ensino Superior For",
       "firstSeen": "2026-11-16T22:17:28.899456+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "rio"
       ]
@@ -8048,7 +8672,7 @@
       "evidence": "Cursos aceitos: Marketing, Comunicação Social, Publicidade e Propaganda ou áreas correlatas (a partir do 3º semestre). Requisitos Gerais: Estar matriculado em curso superior relacionado à área de atuação; Disponibilidade para estágio (30 horas semanais); Boa comunicação escrita e verbal; Proatividade, vontade de aprender e se desenvolver; Facilidade para trabalhar em equipe (ambiente",
       "firstSeen": "2026-11-16T22:17:28.899456+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "remote"
       ]
@@ -8204,7 +8828,7 @@
       "evidence": "…eto. Requisitos e qualificaçõesPré-requisitos:Estudantes do 2º ao 6º período da graduação em Administração, Marketing, Jornalismo, Publicidade e Propaganda, Relações Públicas e áreas de comunicação correlatas;Disponibilidade para estagiar 6 horas por dia;Estrutura adequada para trabalho remoto;Boa comunicação escrita e interesse por redação para ambientes digitais;Interesse por redes sociais, comportamento do consumidor e relacionamento entre mar",
       "firstSeen": "2026-11-09T22:30:06.640272+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -8230,7 +8854,7 @@
       "evidence": "…gas. Requisitos e qualificaçõesPré-requisitos:Estudantes do 2º ao 6º período da graduação em Administração, Marketing, Jornalismo, Publicidade e Propaganda, Relações Públicas, Ciências Sociais ou áreas correlatas;Disponibilidade para estagiar 6 horas por dia;Estrutura adequada para trabalho remoto;Interesse por redes sociais, comportamento do consumidor, tendências digitais e inteligência de mercado;Familiaridade ou interesse em ferramentas de in",
       "firstSeen": "2026-11-09T22:30:06.640272+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -8281,7 +8905,7 @@
       "published": null,
       "evidence": "…eiro/RJ, com quatro dias presenciais e um dia remoto. São aceitos estudantes de todas as graduações, conforme as condições de formação e disponibilidade do programa. Não é necessário ter experiência profissional anterior. Conhecimentos em inglês não são obrigatórios, mas podem ser considerados um diferencial. BOLSA-AUXÍLIO E BENEFÍCIOS A Icatu oferece uma bolsa-auxílio de R$ 2.100,00 por mês, além de um pacote de benefícios voltado ao bem-estar e",
       "firstSeen": "2026-11-09T22:30:06.640272+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -8359,8 +8983,8 @@
       "published": null,
       "evidence": "Administrativa Auxiliar nas rotinas administrativas Auxiliar no controle de documentos e processos Elaborar e fazer controle de planilhas",
       "firstSeen": "2026-11-09T22:30:06.640272+00:00",
-      "lastSeen": "2026-12-01T02:34:02.251666+00:00",
-      "status": "não encontrada na última coleta",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -8464,7 +9088,7 @@
       "evidence": "Administrativa Atividades de fiscalização profissional Auxiliar nos levantamentos Fornecer suporte no atendimento telefônico Auxiliar nas rotinas administrativas",
       "firstSeen": "2026-11-09T22:30:06.640272+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -8594,7 +9218,7 @@
       "evidence": "Administrativa Atividades de apoio à educação, exceto caixas escolares Acessar arquivos diversos Acessar arquivos diversos e auxiliar na execução de rotinas da área Acessar arquivos diversos e distinguir o status de relevância",
       "firstSeen": "2026-11-09T22:30:06.640272+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -8619,7 +9243,7 @@
       "published": null,
       "evidence": "Administrativa Aluguel de objetos do vestuário, jóias e acessórios Atuar no atendimento telefônico ao cliente Auxiliar nas atividades administrativas do setor Acessar no atendimento e balcão",
       "firstSeen": "2026-11-09T22:30:06.640272+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -8645,7 +9269,7 @@
       "published": null,
       "evidence": "Comunicação Aluguel de objetos do vestuário, jóias e acessórios Apoiar em todas as atividades de atendimento Auxiliar na produção de conteúdo e gestão das redes sociais da empresa Auxiliar a edição de vídeos para serem publicados nas plataformas digitais",
       "firstSeen": "2026-11-09T22:30:06.640272+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -8671,7 +9295,7 @@
       "published": null,
       "evidence": "Administrativa Acompanhamento supervisionado na elaboração de relatórios da área administrativa Auxiliar na rotina administrativa Auxiliar nas atividades administrativas do setor Auxiliar no suporte administrativo e operacional",
       "firstSeen": "2026-11-09T22:30:06.640272+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -8697,7 +9321,7 @@
       "published": null,
       "evidence": "Administrativa Reparação e manutenção de equipamentos de comunicação Acessar arquivos diversos Acessar arquivos diversos e auxiliar na execução de rotinas da área Organizar e arquivar documentos",
       "firstSeen": "2026-11-09T22:30:06.640272+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -8775,7 +9399,7 @@
       "published": null,
       "evidence": "Marketing Acompanhamento e controle de demandas da área de negócios para o marketing Acompanhar , levantar e participar das reuniões relacionadas às atividades de marketing Aplicar estratégias de marketing de incentivo Auxiliar no suporte à área de marketing",
       "firstSeen": "2026-11-09T22:30:06.640272+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -9166,7 +9790,7 @@
       "evidence": "… demais demandas da área de Compliance. Requisitos: Estar cursando graduação em Administração, Economia, Engenharia, Finanças ou Ciências Contábeis; Conhecimento intermediário ou avançado em Excel; Afinidade com tecnologia e facilidade no uso de sistemas e softwares; Interesse em desenvolver conhecimentos na área de Compliance, PLD e Prevenção a Fraudes. Escolaridade Mínima: Ensino Superior Formação desejada: Administração de empresas, Ensino Sup",
       "firstSeen": "2026-11-09T22:30:06.640272+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "remote"
       ]
@@ -9192,7 +9816,7 @@
       "evidence": "…o. Requisitos e qualificações Pré-requisitos: Estudantes do 2º ao 6º período da graduação em Administração, Marketing, Jornalismo, Publicidade e Propaganda, Relações Públicas e áreas de comunicação correlatas; Disponibilidade para estagiar 6 horas por dia; Estrutura adequada para trabalho remoto; Boa comunicação escrita e interesse por redação para ambientes digitais; Interesse por redes sociais, comportamento do consumidor e relacionamento entre",
       "firstSeen": "2026-11-09T22:30:06.640272+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "remote"
       ]
@@ -9451,7 +10075,7 @@
       "published": null,
       "evidence": "Administrativa Representantes comerciais e agentes do comércio de instrumentos e materiais odonto-médico-hospitalares Auxiliar na área comercial Auxiliar no contato com clientes Auxiliar na prospecção de clientes",
       "firstSeen": "2026-11-04T21:06:14.437819+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -9529,7 +10153,7 @@
       "published": null,
       "evidence": "Comunicação Laboratórios clínicos Auxiliar a criação de identidade visual para projetos institucionais Elaborar apresentações institucionais e corporativas Elaborar trabalhos gráficos",
       "firstSeen": "2026-11-04T21:06:14.437819+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -9686,7 +10310,7 @@
       "evidence": "Comunicação Atividades de organizações sindicais Auxiliar na divulgação de informação para a mídia Auxiliar no monitoramento da performance dos conteúdos publicados Elaborar textos de divulgação para sites",
       "firstSeen": "2026-11-04T21:06:14.437819+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -11662,7 +12286,7 @@
       "evidence": "Administrativa Acessar arquivos diversos e auxiliar na execução de rotinas da área Acompanhar a liberação de notas fiscais de veiculação para faturamento e contas a pagar Auxiliar nas rotinas de contas a pagar e a receber",
       "firstSeen": "2026-11-03T02:34:53.982354+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -11739,7 +12363,7 @@
       "published": null,
       "evidence": "Administrativa Educação infantil - pré-escola Acessar arquivos diversos Acessar arquivos diversos e auxiliar na execução de rotinas da área Acessar arquivos diversos e distinguir o status de relevância",
       "firstSeen": "2026-11-03T02:34:53.982354+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -11947,7 +12571,7 @@
       "published": null,
       "evidence": "Administrativa Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios - supermercados Acessar arquivos diversos e auxiliar na execução de rotinas da área Auxiliar no acompanhamento dos registros e relatórios de ponto eletrônico Realizar o suporte de processo de admissão",
       "firstSeen": "2026-11-03T02:34:53.982354+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -12103,7 +12727,7 @@
       "published": null,
       "evidence": "Administrativa Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios - supermercados Auxiliar no acompanhamento dos registros e relatórios de ponto eletrônico Realizar o suporte de processo de admissão Prestar suporte nas demais atividades da área",
       "firstSeen": "2026-11-03T02:34:53.982354+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -12233,7 +12857,7 @@
       "published": null,
       "evidence": "Marketing Outras atividades de telecomunicações não especificadas anteriormente Cadastrar novos clientes Acompanhar as atividades externas para produção de conteúdo para redes sociais e websites Auxiliar na classificação dos conteúdos enviados e recebidos nas redes sociais, de acordo com os assuntos tratados",
       "firstSeen": "2026-11-03T02:34:53.982354+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -12259,7 +12883,7 @@
       "published": null,
       "evidence": "Administrativa Outras atividades de telecomunicações não especificadas anteriormente Auxiliar no contato com clientes Conduzir auditoria de processos Auxiliar rotinas administrativas",
       "firstSeen": "2026-11-03T02:34:53.982354+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -12285,7 +12909,7 @@
       "published": null,
       "evidence": "Marketing Apoiar a equipe de marketing nos assuntos relacionados aos meios de comunicação Auxiliar a equipe de produção na organização dos materiais e equipamentos da área Auxiliar na execução de mídia Apoiar na assessoria à equipe em questões de layout gráfico e no planejamento e implementação de projetos gráficos (publicações, folders, pôsteres etc)",
       "firstSeen": "2026-11-03T02:34:53.982354+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -12546,7 +13170,7 @@
       "evidence": "Marketing Comércio varejista de produtos alimentícios em geral ou especializado em produtos alimentícios não especificados anteriormente Acompanhar a criação, desenvolvimento, produção e divulgação das atividades de marketing Acompanhar as ações que envolvam a imagem da empresa Auxiliar na execução de mídia",
       "firstSeen": "2026-11-03T02:34:53.982354+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -12728,7 +13352,7 @@
       "evidence": "Marketing Atuar no suporte em edição de vídeos Auxiliar na execução de mídia Auxiliar no suporte à área de marketing Apoiar na edição da infoletter digital",
       "firstSeen": "2026-11-03T02:34:53.982354+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -12779,8 +13403,8 @@
       "published": null,
       "evidence": "Administrativa Auxiliar na avaliação de processos e apólices de seguros Auxiliar no controle de planilhas Auxiliar no suporte administrativo e operacional Fazer cotações de seguros",
       "firstSeen": "2026-11-03T02:34:53.982354+00:00",
-      "lastSeen": "2026-12-15T10:09:22.527508+00:00",
-      "status": "não encontrada na última coleta",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
+      "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -12988,7 +13612,7 @@
       "evidence": "Comunicação Comércio varejista de artigos de joalheria Auxiliar a divulgação de ações e moderação das redes sociais Acompanhar as redes sociais Auxiliar na criação de roteiros e storyboards Auxiliar na produção de conteúdo para redes sociais",
       "firstSeen": "2026-11-03T02:34:53.982354+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -13092,7 +13716,7 @@
       "evidence": "Comunicação Fazer divulgação da empresa em sites e blogs Auxiliar na produção de conteúdo para redes sociais Auxiliar em atividades do setor",
       "firstSeen": "2026-11-03T02:34:53.982354+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -13144,7 +13768,7 @@
       "evidence": "Administrativa Apoiar na digitação das notas fiscais de pagamento Auxiliar no atendimento ao cliente Acompanhar notas fiscais e pagamentos",
       "firstSeen": "2026-11-03T02:34:53.982354+00:00",
       "lastSeen": "2026-12-21T21:10:02.551330+00:00",
-      "status": "encontrada na última coleta",
+      "status": "não encontrada na última coleta",
       "searchScopes": [
         "public"
       ]
@@ -14547,7 +15171,7 @@
       "published": null,
       "evidence": "Administrativa Aluguel de outras máquinas e equipamentos comerciais e industriais não especificados anteriormente, sem operador Ajudar no atendimento de telefone e de público Auxiliar na rotina administrativa Auxiliar nas negociações com os fornecedores",
       "firstSeen": "2026-11-02T21:47:06.785802+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
@@ -16185,7 +16809,7 @@
       "published": null,
       "evidence": "Administrativa Comércio varejista de artigos esportivos Acessar arquivos diversos e auxiliar na execução de rotinas da área Ajustar a planilha de controle Analisar documentos e planilhas",
       "firstSeen": "2026-10-05T20:40:58.763034+00:00",
-      "lastSeen": "2026-12-21T21:10:02.551330+00:00",
+      "lastSeen": "2026-12-28T22:41:56.685281+00:00",
       "status": "encontrada na última coleta",
       "searchScopes": [
         "public"
